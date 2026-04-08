@@ -21,8 +21,6 @@ if (!defined('ABSPATH')) {
  *   - extenderx_mod_ui         (autoload=no)
  *   - extenderx_mod_utilities  (autoload=no)
  *   - extenderx_mod_marketing  (autoload=no)
- *   - extenderx_mod_accessibility (autoload=no)
- *   - extenderx_mod_save_and_go (autoload=no)
  *   - extenderx_mod_builders   (autoload=no)
  *
  * The REST API and React admin panel continue to work with the full
@@ -48,9 +46,6 @@ class SettingsCache {
         'ui_enhancements'    => 'extenderx_mod_ui',
         'utility_protection' => 'extenderx_mod_utilities',
         'marketing'          => 'extenderx_mod_marketing',
-        'custom_code'        => 'extenderx_mod_custom_code',
-        'accessibility'      => 'extenderx_mod_accessibility',
-        'save_and_go'        => 'extenderx_mod_save_and_go',
     ];
 
     /** Core settings option (autoloaded — small) */
@@ -66,7 +61,7 @@ class SettingsCache {
     const MIGRATION_KEY = 'extenderx_settings_version';
 
     /** Current settings schema version */
-    const SETTINGS_VERSION = 6;
+    const SETTINGS_VERSION = 2;
 
     /**
      * Per-module lazy-loaded cache.
@@ -124,161 +119,9 @@ class SettingsCache {
             return;
         }
 
-        // v0/v1 → v2: split the legacy single option into per-module options.
-        // Only runs for installs that have never been sharded. Re-running this
-        // on an already-migrated site would wipe settings, so it is version-gated.
-        if ($version < 2) {
-            $this->migrate_from_legacy();
-        }
-
-        // v2 → v3: introduce the Custom Code module option.
-        if ($version < 3) {
-            $this->migrate_to_v3();
-        }
-
-        // v3 → v4: carry the legacy site-wide entrance engine settings over to
-        // the rebuilt `site_wide` engine, so upgrading users keep their reveal.
-        if ($version < 4) {
-            $this->migrate_to_v4();
-        }
-
-        // v4 → v5: introduce the Accessibility module option.
-        if ($version < 5) {
-            $this->migrate_to_v5();
-        }
-
-        // v5 → v6: introduce the Save & Go module option.
-        if ($version < 6) {
-            $this->migrate_to_v6();
-        }
-
+        $this->migrate_from_legacy();
         update_option(self::MIGRATION_KEY, self::SETTINGS_VERSION, true);
         $this->clear_cache();
-    }
-
-    /**
-     * v3 → v4 migration: legacy `entrance_effects` → rebuilt `site_wide`.
-     *
-     * Only carries settings across when the user was actually running the old
-     * engine (`entrance_effects.enabled`) and has not already adopted the new
-     * one (`site_wide.enabled`), preserving their live front-end reveal on the
-     * rebuilt engine. The legacy subtree is then disabled (its code is removed
-     * in this release anyway). Values are not license-clamped here — the runtime
-     * (`SiteWide::get_config`) re-enforces the free/pro boundary at render.
-     *
-     * @return void
-     */
-    private function migrate_to_v4() {
-        $all  = $this->get_all_settings();
-        $anim = $all['global']['animations'] ?? null;
-        if (!is_array($anim)) {
-            return;
-        }
-
-        $ent = isset($anim['entrance_effects']) && is_array($anim['entrance_effects'])
-            ? $anim['entrance_effects'] : [];
-        $sw  = isset($anim['site_wide']) && is_array($anim['site_wide'])
-            ? $anim['site_wide'] : [];
-
-        if (empty($ent['enabled']) || !empty($sw['enabled'])) {
-            return;
-        }
-
-        // Map legacy preset keys → rebuilt style keys (unknown → fadeUp).
-        $style_map = [
-            'fadeInUp' => 'fadeUp', 'fadeInDown' => 'fadeDown',
-            'fadeInLeft' => 'fadeLeft', 'fadeInRight' => 'fadeRight',
-            'slideInUp' => 'slideUp', 'slideInDown' => 'slideDown',
-            'slideInLeft' => 'slideLeft', 'slideInRight' => 'slideRight',
-            'scaleIn' => 'scaleIn', 'fadeScaleUp' => 'fadeScale',
-            'rotateInLeft' => 'rotateIn', 'rotateInRight' => 'rotateIn',
-            'flipYIn' => 'flipY', 'flipXIn' => 'flipX', 'zoomInRight' => 'zoomIn',
-        ];
-        $old_preset = isset($ent['preset']) ? (string) $ent['preset'] : 'fadeInUp';
-        $style      = $style_map[$old_preset] ?? 'fadeUp';
-
-        $stagger = 0;
-        if (!empty($ent['stagger']['enabled'])) {
-            $stagger = (int) ($ent['stagger']['amount'] ?? 100);
-        }
-
-        $migrated = [
-            'enabled'     => true,
-            'style'       => $style,
-            'duration'    => isset($ent['duration']) ? (int) $ent['duration'] : 500,
-            'delay'       => isset($ent['delay']) ? (int) $ent['delay'] : 0,
-            'easing'      => isset($ent['easing']) ? (string) $ent['easing'] : 'ease-out',
-            'distance'    => isset($ent['distance']) ? (int) $ent['distance'] : 24,
-            'threshold'   => isset($ent['threshold']) ? (float) $ent['threshold'] : 0.15,
-            'target_mode' => (isset($ent['target_mode']) && 'specific' === $ent['target_mode']) ? 'specific' : 'auto',
-            'targets'     => (isset($ent['targets']) && is_array($ent['targets'])) ? $ent['targets'] : ($sw['targets'] ?? []),
-            // Offset semantics differ (legacy px threshold vs rootMargin) — keep
-            // the new default rather than mis-map.
-            'offset'      => $sw['offset'] ?? 120,
-            'stagger'     => $stagger,
-            'replay'      => isset($ent['animate_once']) ? !$ent['animate_once'] : false,
-            'selectors'   => isset($ent['selectors']) ? (string) $ent['selectors'] : '',
-            'mobile'      => [
-                'enabled' => isset($ent['mobile_enabled']) ? (bool) $ent['mobile_enabled'] : true,
-                'reduce'  => $sw['mobile']['reduce'] ?? false,
-            ],
-        ];
-
-        // Merge onto any existing site_wide so unmapped keys keep their defaults.
-        $all['global']['animations']['site_wide']                  = array_merge($sw, $migrated);
-        $all['global']['animations']['entrance_effects']['enabled'] = false;
-
-        $this->save_all_settings($all);
-    }
-
-    /**
-     * v4 → v5 migration: ensure the Accessibility module option exists.
-     *
-     * The module master switch defaults to enabled so its features are ready
-     * to turn on, but every individual feature ships off — nothing changes on
-     * the front end until an admin opts in.
-     *
-     * @return void
-     */
-    private function migrate_to_v5() {
-        if (get_option('extenderx_mod_accessibility', null) === null) {
-            update_option('extenderx_mod_accessibility', ['enabled' => true], false);
-        }
-    }
-
-    /**
-     * v5 → v6 migration: ensure the Save & Go module option exists.
-     *
-     * The module master switch defaults to enabled and its free actions ship
-     * on, so the editor control is useful the moment someone looks for it.
-     * Nothing on the front end changes — Save & Go has no front-end side.
-     *
-     * @return void
-     */
-    private function migrate_to_v6() {
-        if (get_option('extenderx_mod_save_and_go', null) === null) {
-            update_option(
-                'extenderx_mod_save_and_go',
-                \WPXERO\ExtenderX\Modules\SiteEnhancement\SaveAndGo\SaveAndGoCatalog::defaults(),
-                false
-            );
-        }
-    }
-
-    /**
-     * v2 → v3 migration: ensure the Custom Code module option exists.
-     *
-     * Snippets themselves live in the dedicated `extenderx_snippets` table
-     * (see SnippetTable); this option only stores the module's master enabled
-     * flag. Defaults to enabled so the header/footer injector is ready to use
-     * once a snippet is added.
-     *
-     * @return void
-     */
-    private function migrate_to_v3() {
-        if (get_option('extenderx_mod_custom_code', null) === null) {
-            update_option('extenderx_mod_custom_code', ['enabled' => true], false);
-        }
     }
 
     /**

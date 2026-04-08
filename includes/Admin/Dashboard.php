@@ -18,8 +18,6 @@ class Dashboard {
         add_action('admin_init', [$this, 'redirect_to_welcome_screen']);
         add_filter('plugin_action_links_extenderx/extenderx.php', [$this, 'extenderx_settings_link']);
         add_action('in_admin_header', [$this, 'disable_admin_notices'], PHP_INT_MAX);
-        ReviewPrompt::instance();
-        EditorNotice::instance();
         Enqueue::instance();
         Menu::instance();
     }
