@@ -87,7 +87,7 @@ class ScrollProgress {
         // 6. URL pattern exclusions
         $exclude_url_patterns = $this->settings['exclude_url_patterns'] ?? [];
         if (is_array($exclude_url_patterns) && !empty($exclude_url_patterns)) {
-            $current_url = $_SERVER['REQUEST_URI'] ?? '';
+            $current_url = isset($_SERVER['REQUEST_URI']) ? sanitize_text_field(wp_unslash($_SERVER['REQUEST_URI'])) : '';
             foreach ($exclude_url_patterns as $pattern) {
                 $pattern = trim($pattern);
                 if (empty($pattern)) continue;

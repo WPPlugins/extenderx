@@ -1,13 +1,13 @@
 === ExtenderX – Block Animations, Dark Mode, Content Protection & 60+ Site Enhancements ===
-Version: 1.6.3
+Version: 1.6.4
 Author: WPXERO
 Author URI: https://wpxero.com/plugins/extenderx
 Donate link: https://wpxero.com/plugins/extenderx/pricing
 Contributors: wpxero
 Tags: dark mode, disable right click, content protection, block animation, scroll effects
 Requires at least: 6.0
-Tested up to: 6.9
-Stable tag: 1.6.3
+Tested up to: 7.0
+Stable tag: 1.6.4
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -286,6 +286,10 @@ Click the **Upgrade** or **Pricing** link in the ExtenderX dashboard within your
 
 == Changelog ==
 
+= 1.6.4 – April 11, 2026 =
+* Improved: Compatibility with latest WordPress and PHP versions.
+* Fixed: Issues with some features not working properly.
+
 = 1.6.3 – April 08, 2026 =
 * Improved: Optimized memory management for enhanced plugin performance and reduced server resource consumption.
 * Improved: Redesigned settings page interface for a more intuitive and streamlined user experience.
@@ -401,8 +405,8 @@ Click the **Upgrade** or **Pricing** link in the ExtenderX dashboard within your
 
 == Upgrade Notice ==
 
-= 1.6.3 =
-Redesigned settings interface, optimized memory management for better performance.
+= 1.6.4 =
+Compatibility with latest WordPress and PHP versions, fixed issues with some features not working properly.
 
 == License & Disclaimer ==
 

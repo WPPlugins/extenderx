@@ -4,7 +4,7 @@
  * Plugin Name:       ExtenderX – Block Animations & 60+ Site Enhancements
  * Plugin URI:        https://wpxero.com/extenderx
  * Description:       All-in-one WordPress plugin for block animations, dark mode, content protection, and website security.
- * Version:           1.6.3
+ * Version:           1.6.4
  * Author:            WPXERO
  * Author URI:        https://wpxero.com
  * Requires at least: 6.0
@@ -71,7 +71,7 @@ class XERO_EXTENDERX {
             define('XERO_EXTENDERX_SLUG', 'extenderx');
         }
         if (!defined('XERO_EXTENDERX_VERSION')) {
-            define('XERO_EXTENDERX_VERSION', '1.6.3');
+            define('XERO_EXTENDERX_VERSION', '1.6.4');
         }
         if (!defined('XERO_EXTENDERX_DIR_PATH')) {
             define('XERO_EXTENDERX_DIR_PATH', plugin_dir_path(__FILE__));
@@ -108,6 +108,14 @@ class XERO_EXTENDERX {
      */
     private function init_freemius() {
         if (!isset($this->freemius)) {
+
+            // Skip Freemius init during plugin upgrade/install to prevent memory exhaustion.
+            if (
+                (defined('WP_INSTALLING') && WP_INSTALLING) ||
+                (isset($_REQUEST['action']) && in_array($_REQUEST['action'], array('upload-plugin', 'update-plugin', 'delete-plugin'), true))
+            ) {
+                return $this->freemius;
+            }
             // Include Freemius SDK
             if (file_exists(dirname(__FILE__) . '/vendor/freemius/wordpress-sdk/start.php')) {
                 require_once dirname(__FILE__) . '/vendor/freemius/wordpress-sdk/start.php';
@@ -140,10 +148,8 @@ class XERO_EXTENDERX {
                     // Signal that Freemius SDK is initiated
                     do_action('xero_extenderx_fs_loaded');
                 } catch (Exception $e) {
-                    // Log error but don't break the plugin
-                    if (defined('WP_DEBUG') && WP_DEBUG) {
-                        error_log('ExtenderX Freemius Error: ' . $e->getMessage());
-                    }
+                    // Silently fail - Freemius is optional
+
                 }
             }
         }

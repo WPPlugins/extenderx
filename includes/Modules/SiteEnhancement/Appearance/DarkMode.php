@@ -67,7 +67,7 @@ class DarkMode {
             return true;
         }
 
-        $current_url = $_SERVER['REQUEST_URI'] ?? '';
+        $current_url = isset($_SERVER['REQUEST_URI']) ? sanitize_text_field(wp_unslash($_SERVER['REQUEST_URI'])) : '';
         $current_id = get_queried_object_id();
 
         foreach ($exclude_pages as $exclusion) {

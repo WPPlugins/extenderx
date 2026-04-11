@@ -1,18 +1,20 @@
 {
-    "name": "wpxero/extenderx",
-    "license": "MIT",
-    "autoload": {
-        "psr-4": {
-            "WPXERO\\ExtenderX\\": "includes/"
-        }
-    },
-    "authors": [
-        {
-            "name": "WPXERO"
-        }
-    ],
-    "minimum-stability": "dev",
-    "require": {
-        "freemius/wordpress-sdk": "dev-master"
+  "name": "wpxero/extenderx",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "WPXERO"
     }
+  ],
+  "autoload": {
+    "psr-4": {
+      "WPXERO\\ExtenderX\\": "includes/"
+    }
+  },
+  "config": {
+    "allow-plugins": true
+  },
+  "require": {
+    "freemius/wordpress-sdk": "^2.13"
+  }
 }
