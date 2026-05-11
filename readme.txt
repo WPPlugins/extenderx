@@ -1,29 +1,29 @@
-=== ExtenderX – Block Animations, Dark Mode, Content Protection & 60+ Site Enhancements ===
-Version: 1.6.4
+=== ExtenderX – Motion, Interactions & UX Enhancements for WordPress ===
+Version: 1.6.5
 Author: WPXERO
 Author URI: https://wpxero.com/plugins/extenderx
 Donate link: https://wpxero.com/plugins/extenderx/pricing
 Contributors: wpxero
-Tags: dark mode, disable right click, content protection, block animation, scroll effects
+Tags: motion effects, interactions, UX enhancements, block animation, scroll effects
 Requires at least: 6.0
 Tested up to: 7.0
-Stable tag: 1.6.4
+Stable tag: 1.6.5
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Animate blocks, enable dark mode & protect content. 60+ tools: disable right-click, copy & inspect. Works with any theme or builder. Fast & no-code!
+Add motion effects, interactive animations & UX enhancements to WordPress. 60+ tools: scroll animations, dark mode, content protection. Works with any theme!
 
 == Description ==
 
-ExtenderX is the **ultimate all-in-one WordPress enhancement plugin** that brings together **Gutenberg block animations**, **dark mode**, **content protection**, **scroll effects**, **sticky header**, **back to top**, and **60+ powerful site enhancements** — all from a single, lightweight plugin. Whether you want to **animate blocks on scroll**, **protect your content from copying**, **enable dark mode**, or add **professional UI features** like scroll progress bars and smooth scrolling — ExtenderX does it all without slowing down your website.
+ExtenderX is the **ultimate motion, interactions & UX enhancements plugin for WordPress** that brings together **Gutenberg block animations**, **interactive effects**, **dark mode**, **content protection**, **scroll effects**, **sticky header**, **back to top**, and **60+ powerful site enhancements** — all from a single, lightweight plugin. Whether you want to **add motion effects**, **create interactive experiences**, or implement **UX enhancements** like smooth scrolling and progress bars — ExtenderX does it all without slowing down your website.
 
-ExtenderX combines two powerful feature sets: **Gutenberg Block Animations** that extend every core and third-party block with animation controls, visibility options, tooltips, and wrapper links — directly from the block settings sidebar. Plus **60+ site-wide enhancements** including dark mode, content protection, scroll effects, and UI tools that work seamlessly with **any WordPress theme, page builder, or plugin** — including Elementor, Divi, Beaver Builder, and more. No shortcodes, no conflicts, no bloat.
+ExtenderX combines two powerful feature sets: **Motion & Interaction Controls** that extend every core and third-party block with animation controls, visibility options, tooltips, and wrapper links — directly from the block settings sidebar. Plus **60+ UX enhancements** including dark mode, content protection, scroll effects, and UI tools that work seamlessly with **any WordPress theme, page builder, or plugin** — including Elementor, Divi, Beaver Builder, and more. No shortcodes, no conflicts, no bloat.
 
 
 ### 🎯 What Makes ExtenderX Different?
 
-Most WordPress plugins solve one problem. ExtenderX solves dozens — **block animations**, **website appearance**, **content security**, **UI enhancements**, **marketing tools**, and **seasonal effects** — all managed from a single, beautifully designed dashboard. Enable only what you need. Every feature loads conditionally, so your site stays fast.
+Most WordPress plugins solve one problem. ExtenderX solves dozens — **motion effects**, **interactive animations**, **UX enhancements**, **website appearance**, **content security**, **marketing tools**, and **seasonal effects** — all managed from a single, beautifully designed dashboard. Enable only what you need. Every feature loads conditionally, so your site stays fast.
 
 - One-click activation from the dashboard
 - Automatic dark theme generation for your entire site
@@ -52,12 +52,12 @@ Prevent unauthorized copying by **disabling right click** on your WordPress site
 **✅ Disable Image Drag**
 Prevent **image downloading** by disabling drag-and-drop functionality on all images across your site. Stop visitors from saving your photos, graphics, and illustrations by simply dragging them to their desktop or another application. Combined with disable right click, this provides robust image protection.
 
-### Gutenberg Block Animations & Effects
+### Motion Effects & Block Interactions
 
-Transform static WordPress pages into engaging, interactive experiences. ExtenderX adds powerful animation and interaction controls to **every Gutenberg block** — core blocks and third-party blocks alike.
+Transform static WordPress pages into engaging, interactive experiences. ExtenderX adds powerful motion and interaction controls to **every Gutenberg block** — core blocks and third-party blocks alike.
 
-**✅ Entrance Animations (Animate on Scroll)**
-Make blocks **animate on scroll** with smooth, eye-catching entrance effects. Choose from multiple animation presets — fade in, slide up, zoom in, flip, bounce, and more. Each entrance animation includes full customization options:
+**✅ Entrance Animations (Motion on Scroll)**
+Make blocks **animate on scroll** with smooth, eye-catching entrance effects. Choose from multiple animation presets — fade in, slide up, zoom in, flip, bounce, and more. Each motion effect includes full customization options:
 
 - Multiple animation presets to choose from
 - Customizable animation duration and delay
@@ -65,12 +65,12 @@ Make blocks **animate on scroll** with smooth, eye-catching entrance effects. Ch
 - Trigger animations when blocks scroll into the viewport
 - Perfect for landing pages, portfolios, and storytelling layouts
 
-**✅ Floating Animations**
+**✅ Floating Motion Effects**
 Add subtle, continuous **floating motion effects** to any Gutenberg block. Floating animations create a sense of depth and liveliness on your page — perfect for hero sections, testimonials, feature highlights, and promotional banners. Make your **interactive WordPress designs** stand out.
-**Note:** Floating animations do not work simultaneously with Entrance or Tilt animations.
+**Note:** Floating animations do not work simultaneously with Entrance or Tilt interactions.
 
-**✅ 3D Tilt Effect**
-Apply a stunning **3D tilt effect** to any block. Blocks respond dynamically to cursor movement, creating an immersive sense of depth and interactivity. This feature uses the VanillaTilt.js library for smooth, GPU-accelerated performance. Great for cards, images, pricing tables, and portfolio items.
+**✅ 3D Tilt Interaction**
+Apply a stunning **3D tilt interaction** to any block. Blocks respond dynamically to cursor movement, creating an immersive sense of depth and interactivity. This feature uses the VanillaTilt.js library for smooth, GPU-accelerated performance. Great for cards, images, pricing tables, and portfolio items.
 
 - Responds to mouse/cursor movement in real-time
 - Adjustable tilt intensity and perspective
@@ -85,25 +85,25 @@ Control exactly which blocks appear on which devices. Show or hide any Gutenberg
 - No duplicate content needed
 - Clean CSS-based visibility (no JavaScript overhead)
 
-**✅ Tooltips**
+**✅ Interactive Tooltips**
 Add informative **tooltips to any Gutenberg block** to display additional context, explanations, or guidance without cluttering your design. Tooltips appear on hover, powered by the Tippy.js library for smooth, accessible tooltip rendering. Perfect for feature comparisons, technical documentation, and interactive content.
 
 **✅ Wrapper Links**
 Turn **any Gutenberg block into a clickable link**. Wrapper Links let you wrap entire block containers (images, groups, columns, cards) with a custom URL — enabling better navigation, improved click-through rates, and more intuitive user flows. No need for extra HTML or custom code.
 
-### Additional Free Features
+### UX Enhancements
 
 **✅ Hide Admin Bar on Frontend**
 Remove the WordPress admin bar from the frontend for a cleaner, more professional visitor experience. Perfect for membership sites, client websites, and when you want a distraction-free frontend view for logged-in users.
 
 **✅ Centralized Dashboard**
-Manage all 60+ ExtenderX features from one comprehensive, beautifully designed dashboard. Toggle features on and off, configure settings, and monitor everything from a single admin page. No hunting through multiple menu items — everything is organized by category: Appearance, Animations, Content Protection, UI Enhancements, Marketing, Seasonal Effects, and Site Modes.
+Manage all 60+ ExtenderX features from one comprehensive, beautifully designed dashboard. Toggle features on and off, configure settings, and monitor everything from a single admin page. No hunting through multiple menu items — everything is organized by category: Appearance, Motion, Interactions, Content Protection, UX Enhancements, Marketing, Seasonal Effects, and Site Modes.
 
 ---
 
 ### FREEMIUM FEATURES
 **✅ Dark Mode for WordPress**
-Enable **dark mode** on your WordPress website with a single click. Give your visitors the option to switch between light and dark themes for a comfortable browsing experience — especially in low-light environments. Dark mode is one of the most requested features by modern website visitors. ExtenderX uses the powerful DarkReader engine to deliver a smooth, reliable **dark theme** that works with any WordPress theme.
+Enable **dark mode** on your WordPress website with a single click. Give your visitors the option to switch between light and dark themes for a comfortable browsing experience — especially in low-light environments. Dark mode is one of the most requested UX enhancements by modern website visitors. ExtenderX uses the powerful DarkReader engine to deliver a smooth, reliable **dark theme** that works with any WordPress theme.
 
 **✅ Preloader (coming soon)**
 Display a stylish **loading animation** while your pages load to create a polished first impression. Preloaders mask content loading, prevent layout shifts, and give visitors visual feedback that your site is responsive. Choose from multiple animation styles and customize colors to match your brand.
@@ -133,7 +133,7 @@ Customize your website's **scrollbar appearance** to match your brand design. Re
 
 ### 🏅 Why WordPress Users Choose ExtenderX
 
-- **All-in-One Solution** – 60+ features replacing multiple plugins: animations, dark mode, content protection, scroll effects, marketing tools, and more.
+- **All-in-One Solution** – 60+ features replacing multiple plugins: motion effects, interactions, UX enhancements, dark mode, content protection, and more.
 - **Zero Coding Required** – Every feature is toggle-based. Beginners can set up advanced features in minutes.
 - **Universal Block Compatibility** – Works with all core Gutenberg blocks and 12+ popular third-party block libraries.
 - **Performance Optimized** – Conditional asset loading ensures only active features load. No unused CSS/JS bloat.
@@ -286,6 +286,11 @@ Click the **Upgrade** or **Pricing** link in the ExtenderX dashboard within your
 
 == Changelog ==
 
+= 1.6.5 – May 11, 2026 =
+* Improved: Floating animations block wrapper and editor panel for a clearer setup flow.
+* Improved: Toggle control visuals and reset button styling in block extension panels.
+* Improved: Tooltip behavior and shared extension helpers.
+
 = 1.6.4 – April 11, 2026 =
 * Improved: Compatibility with latest WordPress and PHP versions.
 * Fixed: Issues with some features not working properly.
@@ -404,6 +409,9 @@ Click the **Upgrade** or **Pricing** link in the ExtenderX dashboard within your
 * Initial Release: First official release of the plugin with core functionalities.
 
 == Upgrade Notice ==
+
+= 1.6.5 =
+Floating animations and block extension UI improvements; recommended update for all sites.
 
 = 1.6.4 =
 Compatibility with latest WordPress and PHP versions, fixed issues with some features not working properly.

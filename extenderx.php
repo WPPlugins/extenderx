@@ -1,10 +1,10 @@
 <?php
 
 /**
- * Plugin Name:       ExtenderX – Block Animations & 60+ Site Enhancements
+ * Plugin Name:       ExtenderX – Motion, Interactions & UX Enhancements for WordPress
  * Plugin URI:        https://wpxero.com/extenderx
  * Description:       All-in-one WordPress plugin for block animations, dark mode, content protection, and website security.
- * Version:           1.6.4
+ * Version:           1.6.5
  * Author:            WPXERO
  * Author URI:        https://wpxero.com
  * Requires at least: 6.0
@@ -71,7 +71,7 @@ class XERO_EXTENDERX {
             define('XERO_EXTENDERX_SLUG', 'extenderx');
         }
         if (!defined('XERO_EXTENDERX_VERSION')) {
-            define('XERO_EXTENDERX_VERSION', '1.6.4');
+            define('XERO_EXTENDERX_VERSION', '1.6.5');
         }
         if (!defined('XERO_EXTENDERX_DIR_PATH')) {
             define('XERO_EXTENDERX_DIR_PATH', plugin_dir_path(__FILE__));

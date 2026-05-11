@@ -1,3 +1,8 @@
+= 1.6.5 – May 11, 2026 =
+* Improved: Floating animations block wrapper and editor panel for a clearer setup flow.
+* Improved: Toggle control visuals and reset button styling in block extension panels.
+* Improved: Tooltip behavior and shared extension helpers.
+
 = 1.6.4 – April 11, 2026 =
 * Improved: Compatibility with latest WordPress and PHP versions.
 * Fixed: Issues with some features not working properly.
