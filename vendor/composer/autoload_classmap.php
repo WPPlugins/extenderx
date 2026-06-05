@@ -8,8 +8,10 @@ $baseDir = dirname($vendorDir);
 return array(
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
     'WPXERO\\ExtenderX\\Admin\\Dashboard' => $baseDir . '/includes/Admin/Dashboard.php',
+    'WPXERO\\ExtenderX\\Admin\\EditorNotice' => $baseDir . '/includes/Admin/EditorNotice.php',
     'WPXERO\\ExtenderX\\Admin\\Enqueue' => $baseDir . '/includes/Admin/Enqueue.php',
     'WPXERO\\ExtenderX\\Admin\\Menu' => $baseDir . '/includes/Admin/Menu.php',
+    'WPXERO\\ExtenderX\\Admin\\ReviewPrompt' => $baseDir . '/includes/Admin/ReviewPrompt.php',
     'WPXERO\\ExtenderX\\Core\\ModuleBase' => $baseDir . '/includes/Core/ModuleBase.php',
     'WPXERO\\ExtenderX\\Core\\ProFeatures' => $baseDir . '/includes/Core/ProFeatures.php',
     'WPXERO\\ExtenderX\\Core\\RegisterAssets' => $baseDir . '/includes/Core/RegisterAssets.php',

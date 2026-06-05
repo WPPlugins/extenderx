@@ -27,8 +27,10 @@ class ComposerStaticInitbc99d3f1ce0c2a2344b9e6dd5dced9ff
     public static $classMap = array (
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
         'WPXERO\\ExtenderX\\Admin\\Dashboard' => __DIR__ . '/../..' . '/includes/Admin/Dashboard.php',
+        'WPXERO\\ExtenderX\\Admin\\EditorNotice' => __DIR__ . '/../..' . '/includes/Admin/EditorNotice.php',
         'WPXERO\\ExtenderX\\Admin\\Enqueue' => __DIR__ . '/../..' . '/includes/Admin/Enqueue.php',
         'WPXERO\\ExtenderX\\Admin\\Menu' => __DIR__ . '/../..' . '/includes/Admin/Menu.php',
+        'WPXERO\\ExtenderX\\Admin\\ReviewPrompt' => __DIR__ . '/../..' . '/includes/Admin/ReviewPrompt.php',
         'WPXERO\\ExtenderX\\Core\\ModuleBase' => __DIR__ . '/../..' . '/includes/Core/ModuleBase.php',
         'WPXERO\\ExtenderX\\Core\\ProFeatures' => __DIR__ . '/../..' . '/includes/Core/ProFeatures.php',
         'WPXERO\\ExtenderX\\Core\\RegisterAssets' => __DIR__ . '/../..' . '/includes/Core/RegisterAssets.php',

@@ -1,10 +1,10 @@
 <?php
 
 /**
- * Plugin Name:       ExtenderX – Motion, Interactions & UX Enhancements for WordPress
- * Plugin URI:        https://wpxero.com/extenderx
- * Description:       All-in-one WordPress plugin for block animations, dark mode, content protection, and website security.
- * Version:           1.6.5
+ * Plugin Name:       Block Animations, Scroll & Motion Effects by ExtenderX
+ * Plugin URI:        https://wpxero.com/plugins/extenderx
+ * Description:       Add gutenberg block animations, scroll effects, and motion effects to any block — entrance, floating, 3D tilt, visibility, tooltips, and wrapper links. No extra blocks required.
+ * Version:           1.6.6
  * Author:            WPXERO
  * Author URI:        https://wpxero.com
  * Requires at least: 6.0
@@ -71,7 +71,7 @@ class XERO_EXTENDERX {
             define('XERO_EXTENDERX_SLUG', 'extenderx');
         }
         if (!defined('XERO_EXTENDERX_VERSION')) {
-            define('XERO_EXTENDERX_VERSION', '1.6.5');
+            define('XERO_EXTENDERX_VERSION', '1.6.6');
         }
         if (!defined('XERO_EXTENDERX_DIR_PATH')) {
             define('XERO_EXTENDERX_DIR_PATH', plugin_dir_path(__FILE__));
@@ -174,6 +174,10 @@ class XERO_EXTENDERX {
 
         // Set welcome redirect transient
         set_transient('_extenderx_welcome_screen_activation_redirect', true, 30);
+
+        // Track activation for review prompt timing
+        update_option('extenderx_activated_at', time(), false);
+        delete_option('extenderx_review_prompt_dismissed');
     }
 
     public function xero_extenderx_deactivate() {

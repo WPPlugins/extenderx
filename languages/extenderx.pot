@@ -2,31 +2,31 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ExtenderX – Block Animations & 60+ Site Enhancements 1.6.5\n"
+"Project-Id-Version: Block Animations, Scroll & Motion Effects by ExtenderX 1.6.6\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/extenderx\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-05-11T15:22:31+00:00\n"
+"POT-Creation-Date: 2026-06-05T23:37:32+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: extenderx\n"
 
 #. Plugin Name of the plugin
 #: extenderx.php
-msgid "ExtenderX – Block Animations & 60+ Site Enhancements"
+msgid "Block Animations, Scroll & Motion Effects by ExtenderX"
 msgstr ""
 
 #. Plugin URI of the plugin
 #: extenderx.php
-msgid "https://wpxero.com/extenderx"
+msgid "https://wpxero.com/plugins/extenderx"
 msgstr ""
 
 #. Description of the plugin
 #: extenderx.php
-msgid "All-in-one WordPress plugin for block animations, dark mode, content protection, and website security."
+msgid "Add gutenberg block animations, scroll effects, and motion effects to any block — entrance, floating, 3D tilt, visibility, tooltips, and wrapper links. No extra blocks required."
 msgstr ""
 
 #. Author of the plugin
@@ -39,8 +39,20 @@ msgstr ""
 msgid "https://wpxero.com"
 msgstr ""
 
-#: includes/Admin/Enqueue.php:156
-#: includes/Admin/Enqueue.php:174
+#: includes/Admin/EditorNotice.php:65
+msgid "ExtenderX block animations are active."
+msgstr ""
+
+#: includes/Admin/EditorNotice.php:66
+msgid "Select any block, open the right sidebar, and look for the ExtenderX panel to add entrance, floating, or tilt effects."
+msgstr ""
+
+#: includes/Admin/EditorNotice.php:68
+msgid "Got it"
+msgstr ""
+
+#: includes/Admin/Enqueue.php:157
+#: includes/Admin/Enqueue.php:175
 msgid "(no title)"
 msgstr ""
 
@@ -48,9 +60,25 @@ msgstr ""
 #: includes/Admin/Menu.php:21
 #: dist/admin/admin.js:1
 #: dist/extensions/editor.js:1
-#: packages/admin/src/index.js:204
+#: packages/admin/src/index.js:209
 #: packages/extensions/src/index.js:55
 msgid "ExtenderX"
+msgstr ""
+
+#: includes/Admin/ReviewPrompt.php:77
+msgid "Enjoying ExtenderX block animations?"
+msgstr ""
+
+#: includes/Admin/ReviewPrompt.php:78
+msgid "A quick WordPress.org review helps other site owners discover Gutenberg animation tools."
+msgstr ""
+
+#: includes/Admin/ReviewPrompt.php:80
+msgid "Leave a review"
+msgstr ""
+
+#: includes/Admin/ReviewPrompt.php:84
+msgid "Maybe later"
 msgstr ""
 
 #: includes/Core/Settings.php:150
@@ -98,7 +126,7 @@ msgstr ""
 #: packages/admin/src/pages/PageGlobalEffects.js:588
 #: packages/admin/src/pages/PageGlobalEffects.js:671
 #: packages/admin/src/pages/PageGlobalEffects.js:2134
-#: packages/admin/src/pages/PageGutenberg.js:162
+#: packages/admin/src/pages/PageGutenberg.js:156
 #: packages/extensions/components/ToggleButton/index.js:96
 msgid "Coming Soon"
 msgstr ""
@@ -165,7 +193,7 @@ msgstr ""
 
 #: includes/Modules/SiteEnhancement/SiteModes/MaintenanceMode.php:35
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:13
+#: packages/admin/src/pages/PageComingSoon.js:8
 msgid "Maintenance Mode"
 msgstr ""
 
@@ -182,115 +210,150 @@ msgid "Back to top"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:14
-msgid "Put your site in maintenance mode while you make updates, showing visitors a custom message"
+#: packages/admin/src/pages/PageComingSoon.js:9
+msgid "Custom maintenance page while you update your site"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:22
+#: packages/admin/src/pages/PageComingSoon.js:14
 msgid "Coming Soon Mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:23
-msgid "Display a beautiful coming soon page to build anticipation before your site launches"
+#: packages/admin/src/pages/PageComingSoon.js:15
+msgid "Launch teaser page for new sites"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:31
-msgid "Age Verification Popup"
+#: packages/admin/src/pages/PageComingSoon.js:20
+msgid "Age Verification"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageComingSoon.js:21
+msgid "Age gate for restricted content"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageComingSoon.js:26
+msgid "Cookie Consent"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageComingSoon.js:27
+msgid "GDPR-friendly cookie banner"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/pages/PageComingSoon.js:32
-msgid "Require visitors to confirm their age before accessing age-restricted content"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:40
-msgid "Cookie Consent Bar"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:41
-msgid "Display a customizable cookie consent banner to comply with privacy regulations"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:49
 msgid "GDPR Notice"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:50
-msgid "Show GDPR-compliant privacy notices and manage user data consent preferences"
+#: packages/admin/src/pages/PageComingSoon.js:33
+msgid "Privacy notice and consent tools"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:58
+#: packages/admin/src/pages/PageComingSoon.js:38
 msgid "Exit Intent Popup"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:59
-msgid "Capture leaving visitors with targeted popups triggered when they move to exit"
+#: packages/admin/src/pages/PageComingSoon.js:39
+msgid "Capture visitors before they leave"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:67
+#: packages/admin/src/pages/PageComingSoon.js:44
 #: packages/admin/src/pages/PageGlobalEffects.js:668
 #: packages/admin/src/pages/PageGlobalEffects.js:692
 msgid "Preloader"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:68
-msgid "Display a stylish loading animation while your page content loads in the background"
+#: packages/admin/src/pages/PageComingSoon.js:45
+msgid "Branded page load animation"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:76
-msgid "Scroll-triggered Animations"
+#: packages/admin/src/pages/PageComingSoon.js:50
+msgid "Advanced Scroll Effects"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:77
-msgid "Animate elements as they enter the viewport for engaging scroll experiences"
+#: packages/admin/src/pages/PageComingSoon.js:51
+msgid "Pro scroll-linked block motion"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:85
+#: packages/admin/src/pages/PageComingSoon.js:56
 msgid "Skeleton Loader"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:86
-msgid "Show placeholder content shapes while actual content loads for better perceived performance"
+#: packages/admin/src/pages/PageComingSoon.js:57
+msgid "Placeholder shapes while content loads"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:97
+#: packages/admin/src/pages/PageComingSoon.js:67
 msgid "In Development"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:98
+#: packages/admin/src/pages/PageComingSoon.js:67
 msgid "Planned"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:132
+#: packages/admin/src/pages/PageComingSoon.js:99
 msgid "Want to Request a Feature?"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:134
-msgid "Have an idea for a new feature? Let us know! We love hearing from our users."
+#: packages/admin/src/pages/PageComingSoon.js:101
+msgid "Tell us what you'd like to see next on the ExtenderX roadmap."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageComingSoon.js:145
+#: packages/admin/src/pages/PageComingSoon.js:113
 msgid "Submit Feature Request"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:36
+msgid "Enable Gutenberg Extensions"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:38
+msgid "Turn on Gutenberg Blocks in Quick Actions below"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:42
+msgid "Block animations are active"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:46
+msgid "Enable Entrance Animations"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:48
+msgid "Open Gutenberg Editor tab and enable Entrance Animation"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:52
+msgid "Scroll effects are ready"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:54
+msgid "Gutenberg settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
@@ -305,7 +368,7 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/ProControlLock.js:114
-#: packages/admin/src/index.js:250
+#: packages/admin/src/index.js:256
 #: packages/extensions/src/index.js:68
 msgid "Upgrade to Pro"
 msgstr ""
@@ -1757,64 +1820,317 @@ msgid "Quick Start"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:39
+#: packages/admin/src/pages/PageDashboard.js:88
 #: packages/admin/src/pages/PageGlobalEffects.js:87
 #: packages/admin/src/pages/PageGutenberg.js:40
 msgid "Failed to save settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:46
+#: packages/admin/src/pages/PageDashboard.js:95
 #: packages/admin/src/pages/PageGlobalEffects.js:94
 #: packages/admin/src/pages/PageGutenberg.js:47
 msgid "Settings saved successfully!"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:100
+#: packages/admin/src/pages/PageDashboard.js:224
+msgid "Animate a block in the editor"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:230
+msgid "Select any block → ExtenderX panel → choose Fade Up or Slide Up"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:242
+msgid "Open editor"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:257
+msgid "Setup complete — ready to animate"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:263
+msgid "Open the block editor, select a block, and use the ExtenderX panel."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:276
+msgid "Open Block Editor"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:282
+msgid "Gutenberg Settings"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:290
+msgid "Getting Started"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:293
+msgid "Set Up Block Animations"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:296
+msgid "Complete the steps below to enable Gutenberg scroll effects and motion on any block."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:319
+msgid "Setup"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:328
 msgid "Quick Actions"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/index.js:57
-#: packages/admin/src/pages/PageDashboard.js:109
+#: packages/admin/src/pages/PageDashboard.js:330
+msgid "Toggle features or jump to detailed settings."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:351
+msgid "Gutenberg Blocks"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:361
+#: packages/admin/src/pages/PageDashboard.js:429
+msgid "Active"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:365
+#: packages/admin/src/pages/PageDashboard.js:433
+msgid "Off"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:370
+msgid "Entrance, floating, tilt, visibility, tooltips & links"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:385
+msgid "Toggle Gutenberg block extensions"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:397
+msgid "Configure extensions"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/index.js:63
+#: packages/admin/src/pages/PageDashboard.js:419
 #: packages/admin/src/pages/PageGlobalEffects.js:3262
 msgid "Site Enhancements"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:110
-msgid "Enable site-wide effects"
+#: packages/admin/src/pages/PageDashboard.js:438
+msgid "Dark mode, UI tools & content protection"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:130
-msgid "Elementor (coming)"
+#: packages/admin/src/pages/PageDashboard.js:453
+msgid "Toggle site enhancements"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:131
-msgid "Enable Elementor widgets"
+#: packages/admin/src/pages/PageDashboard.js:467
+msgid "Manage enhancements"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:155
-msgid "Gutenberg Blocks"
+#: packages/admin/src/pages/PageDashboard.js:478
+msgid "Setup Checklist"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:156
-msgid "Enable block extensions"
+#: packages/admin/src/pages/PageDashboard.js:480
+msgid "Complete these steps to enable block animations."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:244
-msgid "Coming Soon Modules"
+#: packages/admin/src/pages/PageDashboard.js:499
+msgid "Show setup guide"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageDashboard.js:519
+msgid "Roadmap & upcoming features"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/pages/index.js:53
 msgid "Main dashboard overview"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/index.js:57
+msgid "Gutenberg Editor"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageElementor.js:8
+#: packages/admin/src/pages/PageGutenberg.js:97
+#: packages/admin/src/pages/PageShortcodes.js:23
+msgid "Entrance Animation"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:98
+msgid "Scroll-triggered entrance effects when blocks enter the viewport"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageElementor.js:14
+#: packages/admin/src/pages/PageGutenberg.js:103
+#: packages/admin/src/pages/PageShortcodes.js:17
+msgid "Floating Animation"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageElementor.js:15
+#: packages/admin/src/pages/PageGutenberg.js:104
+msgid "Create smooth floating motion effects"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: dist/extensions/editor.js:1
+#: packages/admin/src/pages/PageElementor.js:20
+#: packages/admin/src/pages/PageGutenberg.js:109
+#: packages/extensions/src/tilt/controls.js:231
+msgid "Tilt Animation"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageElementor.js:21
+#: packages/admin/src/pages/PageGutenberg.js:110
+msgid "3D tilt effects on hover"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: dist/extensions/editor.js:1
+#: packages/admin/src/pages/PageElementor.js:26
+#: packages/admin/src/pages/PageGutenberg.js:115
+#: packages/extensions/src/visibility/controls.js:27
+msgid "Visibility Control"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:116
+msgid "Control block visibility based on conditions"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: dist/extensions/editor.js:1
+#: packages/admin/src/pages/PageElementor.js:32
+#: packages/admin/src/pages/PageGutenberg.js:121
+#: packages/extensions/src/wrapperlink/controls.js:29
+msgid "Wrapper Link"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:122
+msgid "Make entire blocks clickable"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: dist/extensions/editor.js:1
+#: packages/admin/src/pages/PageElementor.js:38
+#: packages/admin/src/pages/PageGutenberg.js:127
+#: packages/extensions/src/tooltip/controls.js:79
+msgid "Tooltip"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:128
+msgid "Add tooltips to blocks"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageElementor.js:45
+#: packages/admin/src/pages/PageGutenberg.js:133
+msgid "Custom CSS/JS"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:134
+msgid "Add custom code to blocks (Pro)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:182
+msgid "Extensions"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:212
+msgid "Gutenberg Block Editor Enhancements"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:218
+msgid "All Gutenberg Block Editor Enhancements are active on your site"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:222
+msgid "Enable to activate Gutenberg Block Editor Enhancements on your site"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:239
+msgid "Gutenberg Block Editor Enhancements Disabled"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:240
+msgid "The Gutenberg Block Editor Enhancements master switch is currently disabled. Enable it to activate Gutenberg Block Editor Enhancements on your site."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageElementor.js:100
+#: packages/admin/src/pages/PageGutenberg.js:262
+msgid "How to Use"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageElementor.js:103
+#: packages/admin/src/pages/PageGutenberg.js:265
+msgid "Enable the extensions you want to use above"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:271
+msgid "Edit any page or post in the Block Editor"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:274
+msgid "Select a block and open the block settings sidebar"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGutenberg.js:280
+msgid "Look for the \"ExtenderX\" panel to configure effects"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/index.js:59
+msgid "Gutenberg block editor extensions"
 msgstr ""
 
 #: dist/admin/admin.js:1
@@ -2071,180 +2387,12 @@ msgid "Reset to Defaults"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/index.js:59
+#: packages/admin/src/pages/index.js:65
 msgid "Configure global animation effects"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/index.js:63
-msgid "Gutenberg Editor"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageElementor.js:8
-#: packages/admin/src/pages/PageGutenberg.js:97
-#: packages/admin/src/pages/PageShortcodes.js:23
-msgid "Entrance Animation"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:98
-msgid "Add entrance effects to Gutenberg blocks"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageElementor.js:14
-#: packages/admin/src/pages/PageGutenberg.js:103
-#: packages/admin/src/pages/PageShortcodes.js:17
-msgid "Floating Animation"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageElementor.js:15
-#: packages/admin/src/pages/PageGutenberg.js:104
-msgid "Create smooth floating motion effects"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: dist/extensions/editor.js:1
-#: packages/admin/src/pages/PageElementor.js:20
-#: packages/admin/src/pages/PageGutenberg.js:109
-#: packages/extensions/src/tilt/controls.js:231
-msgid "Tilt Animation"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageElementor.js:21
-#: packages/admin/src/pages/PageGutenberg.js:110
-msgid "3D tilt effects on hover"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: dist/extensions/editor.js:1
-#: packages/admin/src/pages/PageElementor.js:26
-#: packages/admin/src/pages/PageGutenberg.js:115
-#: packages/extensions/src/visibility/controls.js:27
-msgid "Visibility Control"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:116
-msgid "Control block visibility based on conditions"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: dist/extensions/editor.js:1
-#: packages/admin/src/pages/PageElementor.js:32
-#: packages/admin/src/pages/PageGutenberg.js:121
-#: packages/extensions/src/wrapperlink/controls.js:29
-msgid "Wrapper Link"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:122
-msgid "Make entire blocks clickable"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: dist/extensions/editor.js:1
-#: packages/admin/src/pages/PageElementor.js:38
-#: packages/admin/src/pages/PageGutenberg.js:127
-#: packages/extensions/src/tooltip/controls.js:79
-msgid "Tooltip"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:128
-msgid "Add tooltips to blocks"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageElementor.js:45
-#: packages/admin/src/pages/PageGutenberg.js:133
-msgid "Custom CSS/JS"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:134
-msgid "Add custom code to blocks"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageElementor.js:51
-#: packages/admin/src/pages/PageGutenberg.js:140
-msgid "Scroll Effects"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageElementor.js:52
-#: packages/admin/src/pages/PageGutenberg.js:141
-msgid "Trigger animations on scroll"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:188
-msgid "Extensions"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:218
-msgid "Gutenberg Block Editor Enhancements"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:224
-msgid "All Gutenberg Block Editor Enhancements are active on your site"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:228
-msgid "Enable to activate Gutenberg Block Editor Enhancements on your site"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:245
-msgid "Gutenberg Block Editor Enhancements Disabled"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:246
-msgid "The Gutenberg Block Editor Enhancements master switch is currently disabled. Enable it to activate Gutenberg Block Editor Enhancements on your site."
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageElementor.js:100
-#: packages/admin/src/pages/PageGutenberg.js:268
-msgid "How to Use"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageElementor.js:103
-#: packages/admin/src/pages/PageGutenberg.js:271
-msgid "Enable the extensions you want to use above"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:277
-msgid "Edit any page or post in the Block Editor"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:280
-msgid "Select a block and open the block settings sidebar"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGutenberg.js:286
-msgid "Look for the \"ExtenderX\" panel to configure effects"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/index.js:65
-msgid "Gutenberg block editor extensions"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/pages/index.js:87
+#: packages/admin/src/pages/index.js:88
 msgid "System Info"
 msgstr ""
 
@@ -2379,7 +2527,7 @@ msgid "WP_DEBUG_LOG"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/index.js:89
+#: packages/admin/src/pages/index.js:90
 msgid "System diagnostic information"
 msgstr ""
 
@@ -2394,7 +2542,12 @@ msgid "Something went wrong, please, try again…"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/index.js:241
+#: packages/admin/src/index.js:239
+msgid "Leave a Review"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/index.js:247
 msgid "Support"
 msgstr ""
 
@@ -2769,6 +2922,14 @@ msgstr ""
 
 #: packages/admin/src/pages/PageElementor.js:46
 msgid "Add custom code to widgets"
+msgstr ""
+
+#: packages/admin/src/pages/PageElementor.js:51
+msgid "Scroll Effects"
+msgstr ""
+
+#: packages/admin/src/pages/PageElementor.js:52
+msgid "Trigger animations on scroll"
 msgstr ""
 
 #: packages/admin/src/pages/PageElementor.js:62

@@ -225,7 +225,12 @@ class ProFeatures {
             'type' => 'premium'
         ],
 
-        // Gutenberg Extensions
+        // Gutenberg Extensions — advanced scroll motion (entrance animations are free)
+        'scroll_effects' => [
+            'title' => 'Advanced Scroll Effects',
+            'category' => 'gutenberg',
+            'type' => 'premium'
+        ],
         'custom_css_js' => [
             'title' => 'Custom CSS & JS',
             'category' => 'gutenberg',

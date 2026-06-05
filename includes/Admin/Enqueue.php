@@ -89,6 +89,7 @@ class Enqueue {
                     'ajax_url' => admin_url('admin-ajax.php'),
                     'nonce' => wp_create_nonce('extenderx-admin-nonce'),
                     'rest_url' => rest_url('wpxero/extenderx/v1'),
+                    'adminUrl' => admin_url(),
                     'system_info' => $system_info,
                     'site_data' => $this->get_cached_site_data(),
                 ]

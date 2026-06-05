@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpxero/extenderx',
-        'pretty_version' => '1.6.5',
-        'version' => '1.6.5.0',
-        'reference' => '8eb751422067e8ef95b0fda22a687f5b0a59d8e1',
+        'pretty_version' => '1.6.6',
+        'version' => '1.6.6.0',
+        'reference' => '929ceec0ef76004eb12c99e866043a99c2677a99',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'wpxero/extenderx' => array(
-            'pretty_version' => '1.6.5',
-            'version' => '1.6.5.0',
-            'reference' => '8eb751422067e8ef95b0fda22a687f5b0a59d8e1',
+            'pretty_version' => '1.6.6',
+            'version' => '1.6.6.0',
+            'reference' => '929ceec0ef76004eb12c99e866043a99c2677a99',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

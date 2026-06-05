@@ -1,3 +1,11 @@
+= 1.6.6 – June 06, 2026 =
+* Improved: Animation-first WordPress.org listing, readme, and plugin metadata for Gutenberg block animation discoverability.
+* Added: Quick Start animation checklist and editor deep-link in the admin dashboard.
+* Added: Review prompt and one-time block editor onboarding notice for new users.
+* Added: Documentation hub with block-library compatibility guides.
+* Improved: Aligned free vs Pro feature messaging across readme and licensing.
+* Removed: Scroll Effects "Coming Soon" placeholder — use Entrance Animations for scroll-triggered block motion.
+
 = 1.6.5 – May 11, 2026 =
 * Improved: Floating animations block wrapper and editor panel for a clearer setup flow.
 * Improved: Toggle control visuals and reset button styling in block extension panels.
