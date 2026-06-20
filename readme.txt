@@ -1,18 +1,18 @@
 === Block Animations, Scroll & Motion Effects by ExtenderX  ===
-Version: 1.6.6
+Version: 1.7.0
 Author: WPXERO
 Author URI: https://wpxero.com/plugins/extenderx
 Donate link: https://wpxero.com/plugins/extenderx/pricing
 Contributors: wpxero
 Tags: block animation, gutenberg blocks, scroll effects, css animation, motion effects
-Requires at least: 6.0
+Requires at least: 6.2
 Tested up to: 7.0
-Stable tag: 1.6.6
+Stable tag: 1.7.0
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Add Gutenberg block animations and scroll effects to any block — entrance, floating, 3D tilt, visibility, tooltips, and wrapper links. No extra blocks required.
+Animate any Gutenberg block — entrance scroll effects, floating motion, 3D tilt, visibility, tooltips & wrapper links. No extra blocks needed.
 
 == Description ==
 
@@ -98,13 +98,30 @@ ExtenderX also includes optional site-wide tools you can enable from the dashboa
 
 **UI Enhancements** — back to top, sticky header, sticky footer, scroll progress bar, smooth scrolling, scrollspy, hide admin bar.
 
+**Insert Headers & Footers + Custom Code Snippets** — add HTML, CSS, and JavaScript to your site's header, body, or footer without editing theme files. Manage reusable code snippets from one dashboard — perfect for analytics, tracking pixels, verification tags, and custom styles.
+
 Enable only what you need. Each feature loads conditionally.
+
+---
+
+### Insert Headers and Footers + Code Snippets (Free)
+
+ExtenderX includes a built-in **headers and footers** manager and **custom code snippet** library — no separate plugin required.
+
+**✅ Insert Header & Footer Code**
+Add scripts and meta tags to the `<head>`, after the opening `<body>`, or before the closing `</body>` — ideal for **Google Analytics**, **Google Tag Manager**, **Meta Pixel**, **site verification**, and other third-party code.
+
+**✅ HTML, CSS & JavaScript Snippets**
+Create, organize, and toggle reusable **code snippets** from a clean dashboard table. Enable or disable each snippet instantly — your code stays saved even when switched off.
+
+**✅ Safe & Conditional Output**
+Snippets only run where you allow them. **Custom PHP snippets, conditional display logic, and scheduling** are available in **ExtenderX Pro**.
 
 ---
 
 ### ExtenderX Pro
 
-**Pro unlocks advanced motion and site tools:** parallax effects, custom CSS/JS per block, scrollbar styler, custom cursor effects, seasonal visual effects (14), marketing tools, site modes (maintenance, coming soon, cookie consent, GDPR), and advanced appearance modes.
+**Pro unlocks advanced motion and site tools:** parallax effects, custom CSS/JS per block, PHP code snippets with conditional logic and scheduling, scrollbar styler, custom cursor effects, seasonal visual effects (14), marketing tools, site modes (maintenance, coming soon, cookie consent, GDPR), and advanced appearance modes.
 
 [View Pro pricing →](https://wpxero.com/plugins/extenderx/pricing)
 
@@ -158,6 +175,12 @@ Enable **Disable Right Click**, **Disable Copy Paste**, **Disable Inspect Elemen
 = Can I disable right click on my WordPress site? =
 Yes. Go to **ExtenderX > Site Enhancements > Utility & Protection** and enable **Disable Right Click**.
 
+= How do I insert header and footer code in WordPress? =
+Go to **ExtenderX > Custom Code**, create a new snippet, paste your code, and choose where it loads — the **header** (`<head>`), **body open** (after `<body>`), or **footer** (before `</body>`). It's perfect for Google Analytics, Google Tag Manager, Meta Pixel, and site verification tags — no theme file editing required.
+
+= Can I add custom CSS, HTML, or JavaScript snippets? =
+Yes. The **Custom Code** screen lets you create and manage reusable HTML, CSS, and JavaScript snippets, each with its own on/off toggle. Disabled snippets stay saved but stop running. **PHP snippets, conditional display logic, and scheduling** are available in **ExtenderX Pro**.
+
 = How do I add a back to top button to my WordPress site? =
 Enable **Back to Top** from **Site Enhancements > UI Enhancements**.
 
@@ -168,7 +191,7 @@ Enable **Scroll Progress Bar** from **Site Enhancements > UI Enhancements**.
 Enable **Sticky Header** from **Site Enhancements > UI Enhancements**. Your navigation stays fixed at the top of the viewport as visitors scroll. Sticky Header is included in the **free version**.
 
 = What is the difference between free and Pro? =
-The **free version** includes all 6 Gutenberg block extensions (entrance, floating, tilt, visibility, tooltip, wrapper link), dark mode, all content protection features, back to top, scroll progress bar, smooth scrolling, scrollspy, sticky header, sticky footer, and hide admin bar. **ExtenderX Pro** unlocks parallax effects, custom CSS/JS per block, scrollbar styler, custom cursor effects, seasonal effects, marketing tools, site modes, and advanced appearance modes.
+The **free version** includes all 6 Gutenberg block extensions (entrance, floating, tilt, visibility, tooltip, wrapper link), the Insert Headers & Footers + HTML/CSS/JS code snippet manager, dark mode, all content protection features, back to top, scroll progress bar, smooth scrolling, scrollspy, sticky header, sticky footer, and hide admin bar. **ExtenderX Pro** unlocks parallax effects, custom CSS/JS per block, PHP code snippets with conditional logic and scheduling, scrollbar styler, custom cursor effects, seasonal effects, marketing tools, site modes, and advanced appearance modes.
 
 = How do I upgrade to ExtenderX Pro? =
 Click **Upgrade to Pro** in the ExtenderX dashboard or visit [wpxero.com/plugins/extenderx/pricing](https://wpxero.com/plugins/extenderx/pricing).
@@ -196,6 +219,18 @@ Yes, with **ExtenderX Pro** — Cookie Consent and GDPR Notice features are incl
 10. **Content Protection** – Optional disable right click, copy, inspect, and image drag tools.
 
 == Changelog ==
+
+= 1.7.0 – June 20, 2026 =
+* New: Insert Headers & Footers + Custom Code Snippets — add HTML, CSS & JavaScript to your site's header, body, or footer and manage reusable code snippets from one dashboard. Perfect for Google Analytics, Google Tag Manager, Meta Pixel, and site verification — no theme file editing.
+* New: Site Modes section in Site Enhancements — maintenance mode, coming soon page, age verification, cookie consent, GDPR notice, and exit intent, all toggleable from the dashboard.
+* New: Redesigned admin dashboard with a cleaner, faster card-based layout for browsing block animations and site enhancement features at a glance.
+* Improved: Removed decorative emoji icons across the dashboard for a more professional, accessible interface.
+* Improved: Settings now save in a single batched request when you toggle several options quickly, with a cleaner, non-duplicating "saved" notice.
+* Improved: Consistent notification styling across every dashboard screen, including Custom Code snippets.
+* Improved: The "Upgrade to Pro" button now reflects your license — Pro users see a "Pro active" badge instead.
+* Improved: Admin dashboard accessibility — ARIA labels on feature toggles and a current-page indicator in the sidebar navigation.
+* Improved: Cleaner Gutenberg Editor and Site Enhancements screens with friendlier wording for disabled states.
+* Performance: Removed unused code from the settings dashboard for a lighter, faster admin interface.
 
 = 1.6.6 – June 06, 2026 =
 * Improved: Animation-first WordPress.org listing, readme, and plugin metadata for Gutenberg block animation discoverability.
@@ -328,6 +363,9 @@ Yes, with **ExtenderX Pro** — Cookie Consent and GDPR Notice features are incl
 * Initial Release: First official release of the plugin with core functionalities.
 
 == Upgrade Notice ==
+
+= 1.7.0 =
+Major free update: Insert Headers & Footers with HTML/CSS/JS code snippets, new Site Modes (maintenance, coming soon, GDPR & more), and a redesigned, faster admin dashboard. Recommended for all users.
 
 = 1.6.6 =
 Animation-first listing update, onboarding checklist, and documentation hub. Recommended for all sites targeting Gutenberg block animations.

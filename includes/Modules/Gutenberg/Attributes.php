@@ -28,6 +28,13 @@ class Attributes {
             return $block_content;
         }
 
+// WP_HTML_Tag_Processor was introduced in WordPress 6.2. Guard against
+// older installs so the plugin degrades gracefully instead of fataling
+// when a block carries ExtenderX attributes.
+        if ( ! class_exists( '\WP_HTML_Tag_Processor' ) ) {
+            return $block_content;
+        }
+
         $tag_processor = new \WP_HTML_Tag_Processor( $block_content );
 
 // If there's no top-level tag (text-only or empty markup) there's

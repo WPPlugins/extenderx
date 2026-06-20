@@ -3,6 +3,7 @@
 namespace WPXERO\ExtenderX\Modules\Gutenberg;
 
 use WPXERO\ExtenderX\Core\SettingsCache;
+use WPXERO\ExtenderX\Core\ProFeatures;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -109,7 +110,14 @@ class Register {
             return false;
         }
 
-        return !empty( $settings['gutenberg']['extensions'][$extension_key] );
+        if ( empty( $settings['gutenberg']['extensions'][$extension_key] ) ) {
+            return false;
+        }
+
+        // Premium extensions additionally require a valid license.
+        // can_use_premium_feature() returns true for free extensions,
+        // so this is a no-op for them.
+        return ProFeatures::instance()->can_use_premium_feature( $extension_key );
     }
 
     /**

@@ -46,6 +46,7 @@ class SettingsCache {
         'ui_enhancements'    => 'extenderx_mod_ui',
         'utility_protection' => 'extenderx_mod_utilities',
         'marketing'          => 'extenderx_mod_marketing',
+        'custom_code'        => 'extenderx_mod_custom_code',
     ];
 
     /** Core settings option (autoloaded — small) */
@@ -61,7 +62,7 @@ class SettingsCache {
     const MIGRATION_KEY = 'extenderx_settings_version';
 
     /** Current settings schema version */
-    const SETTINGS_VERSION = 2;
+    const SETTINGS_VERSION = 3;
 
     /**
      * Per-module lazy-loaded cache.
@@ -119,9 +120,36 @@ class SettingsCache {
             return;
         }
 
-        $this->migrate_from_legacy();
+        // v0/v1 → v2: split the legacy single option into per-module options.
+        // Only runs for installs that have never been sharded. Re-running this
+        // on an already-migrated site would wipe settings, so it is version-gated.
+        if ($version < 2) {
+            $this->migrate_from_legacy();
+        }
+
+        // v2 → v3: introduce the Custom Code module option.
+        if ($version < 3) {
+            $this->migrate_to_v3();
+        }
+
         update_option(self::MIGRATION_KEY, self::SETTINGS_VERSION, true);
         $this->clear_cache();
+    }
+
+    /**
+     * v2 → v3 migration: ensure the Custom Code module option exists.
+     *
+     * Snippets themselves live in the dedicated `extenderx_snippets` table
+     * (see SnippetTable); this option only stores the module's master enabled
+     * flag. Defaults to enabled so the header/footer injector is ready to use
+     * once a snippet is added.
+     *
+     * @return void
+     */
+    private function migrate_to_v3() {
+        if (get_option('extenderx_mod_custom_code', null) === null) {
+            update_option('extenderx_mod_custom_code', ['enabled' => true], false);
+        }
     }
 
     /**

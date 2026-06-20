@@ -44,6 +44,7 @@ class RegisterAssets {
         wp_register_script('xero-cursor-hover-effects', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/cursor-hover-effects/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-cursor-grab-mode', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/cursor-grab-mode/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-smooth-scrolling', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/smooth-scrolling/index.js', array(), XERO_EXTENDERX_VERSION, true);
+        wp_register_script('xero-scrollspy', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/scrollspy/index.js', array(), XERO_EXTENDERX_VERSION, true);
 
         // Seasonal effects scripts
         wp_register_script('xero-christmas-lights', XERO_EXTENDERX_DIST_URL . 'modules/global/seasonal/christmas-lights/index.js', array(), XERO_EXTENDERX_VERSION, true);
@@ -108,6 +109,7 @@ class RegisterAssets {
         $this->register_style_with_rtl('xero-cursor-grab-mode', 'modules/global/ui-enhancements/cursor-grab-mode/style-style.css');
         $this->register_style_with_rtl('xero-scrollbar-styler', 'modules/global/ui-enhancements/scrollbar-styler/style-style.css');
         $this->register_style_with_rtl('xero-smooth-scrolling', 'modules/global/ui-enhancements/smooth-scrolling/style-style.css');
+        $this->register_style_with_rtl('xero-scrollspy', 'modules/global/ui-enhancements/scrollspy/style-style.css');
 
         // Seasonal effects styles with RTL support
         $this->register_style_with_rtl('xero-christmas-lights', 'modules/global/seasonal/christmas-lights/style-style.css');

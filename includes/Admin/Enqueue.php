@@ -31,6 +31,16 @@ class Enqueue {
             return;
         }
 
+        // CodeMirror assets for the Custom Code snippet editor. Each call is
+        // additive, so requesting several types loads every mode the editor
+        // needs (HTML/mixed, CSS, JavaScript and PHP) plus the editor styles.
+        if (function_exists('wp_enqueue_code_editor')) {
+            wp_enqueue_code_editor(['type' => 'text/html']);
+            wp_enqueue_code_editor(['type' => 'text/css']);
+            wp_enqueue_code_editor(['type' => 'text/javascript']);
+            wp_enqueue_code_editor(['type' => 'application/x-httpd-php']);
+        }
+
         $admin_assets = XERO_EXTENDERX_DIR_PATH . 'dist/admin/dependencies.php';
         if (file_exists($admin_assets)) {
             $admin_assets = require $admin_assets;

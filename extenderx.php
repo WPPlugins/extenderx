@@ -4,10 +4,10 @@
  * Plugin Name:       Block Animations, Scroll & Motion Effects by ExtenderX
  * Plugin URI:        https://wpxero.com/plugins/extenderx
  * Description:       Add gutenberg block animations, scroll effects, and motion effects to any block — entrance, floating, 3D tilt, visibility, tooltips, and wrapper links. No extra blocks required.
- * Version:           1.6.6
+ * Version:           1.7.0
  * Author:            WPXERO
  * Author URI:        https://wpxero.com
- * Requires at least: 6.0
+ * Requires at least: 6.2
  * Requires PHP:      7.4
  * License:           GPL v2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -33,6 +33,7 @@ use WPXERO\ExtenderX\Core\ProFeatures;
 use WPXERO\ExtenderX\Admin\Dashboard;
 use WPXERO\ExtenderX\Modules\Gutenberg\Gutenberg;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\SiteEnhancement;
+use WPXERO\ExtenderX\Modules\SiteEnhancement\CustomCode\SnippetTable;
 use WPXERO\ExtenderX\Core\RegisterAssets;
 
 class XERO_EXTENDERX {
@@ -71,7 +72,7 @@ class XERO_EXTENDERX {
             define('XERO_EXTENDERX_SLUG', 'extenderx');
         }
         if (!defined('XERO_EXTENDERX_VERSION')) {
-            define('XERO_EXTENDERX_VERSION', '1.6.6');
+            define('XERO_EXTENDERX_VERSION', '1.7.0');
         }
         if (!defined('XERO_EXTENDERX_DIR_PATH')) {
             define('XERO_EXTENDERX_DIR_PATH', plugin_dir_path(__FILE__));
@@ -170,6 +171,10 @@ class XERO_EXTENDERX {
         // Run migration and ensure defaults on activation
         SettingsCache::instance()->maybe_migrate();
         Settings::instance()->ensure_default_settings();
+
+        // Ensure the Custom Code snippets table exists.
+        SnippetTable::create();
+
         update_option('extenderx_db_version', XERO_EXTENDERX_VERSION, true);
 
         // Set welcome redirect transient

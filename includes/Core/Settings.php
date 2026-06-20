@@ -10,6 +10,7 @@ use WP_REST_Request;
 use WP_REST_Response;
 use WP_Error;
 use WPXERO\ExtenderX\Traits\Singleton;
+use WPXERO\ExtenderX\Modules\SiteEnhancement\CustomCode\SnippetTable;
 
 /**
  * Class Settings
@@ -65,6 +66,10 @@ class Settings extends \WP_REST_Controller {
         // Ensure default settings exist for any new modules/features
         $this->ensure_default_settings();
 
+        // Ensure the Custom Code snippets table exists / is up to date.
+        // dbDelta is idempotent, so this is safe to run on every upgrade.
+        SnippetTable::create();
+
         \update_option('extenderx_db_version', XERO_EXTENDERX_VERSION, true);
     }
 
@@ -93,6 +98,9 @@ class Settings extends \WP_REST_Controller {
         return [
             'global' => [
                 'enabled' => true,
+                'custom_code' => [
+                    'enabled' => true,
+                ],
             ],
             'builder_support' => [
                 'gutenberg' => [
@@ -101,7 +109,6 @@ class Settings extends \WP_REST_Controller {
                         'entrance_effects'   => true,
                         'tilt_effects'       => true,
                         'floating_effects'   => true,
-                        'custom_css_js'      => false,
                         'visibility_rules'   => true,
                         'tooltip'            => true,
                         'wrapper_link'       => true,

@@ -1,3 +1,13 @@
+= 1.6.7 – June 19, 2026 =
+* Added: Custom Code — insert header & footer code and manage HTML, CSS & JavaScript snippets from the dashboard, with a Quick Action toggle on the Quick Start screen.
+* Added: Site Modes section in Site Enhancements (maintenance, coming soon, age verification, cookie consent, GDPR notice, exit intent).
+* Improved: Settings now save in a single batched request when you toggle several options quickly, with a cleaner, non-duplicating "saved" notice.
+* Improved: Consistent notification styling across every dashboard screen, including Custom Code snippets.
+* Improved: The "Upgrade to Pro" button now reflects your license — Pro users see a "Pro active" badge instead.
+* Improved: Admin dashboard accessibility — added ARIA labels to feature toggles and a current-page indicator in the sidebar navigation.
+* Improved: Cleaner Gutenberg Editor and Site Enhancements screens with friendlier wording for disabled states.
+* Performance: Removed unused code from the settings dashboard for a lighter, faster admin interface.
+
 = 1.6.6 – June 06, 2026 =
 * Improved: Animation-first WordPress.org listing, readme, and plugin metadata for Gutenberg block animation discoverability.
 * Added: Quick Start animation checklist and editor deep-link in the admin dashboard.

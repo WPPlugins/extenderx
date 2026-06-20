@@ -14,6 +14,7 @@ use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\CursorHoverEffects;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\CursorGrabMode;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\ScrollbarStyler;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\SmoothScrolling;
+use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\Scrollspy;
 
 if (!defined('ABSPATH')) {
     exit;
@@ -36,6 +37,7 @@ class UIEnhancements extends ModuleBase {
         'cursor_grab_mode.enabled'     => CursorGrabMode::class,
         'scrollbar_styler.enabled'     => ScrollbarStyler::class,
         'smooth_scrolling.enabled'     => SmoothScrolling::class,
+        'scrollspy.enabled'            => Scrollspy::class,
     ];
 
 

@@ -146,61 +146,45 @@ class ProFeatures {
             'type' => 'premium'
         ],
 
-        // All Site Modes are Premium
-        'maintenance_mode' => [
-            'title' => 'Maintenance Mode',
-            'category' => 'site_modes',
-            'type' => 'premium'
-        ],
-        'coming_soon_mode' => [
-            'title' => 'Coming Soon Mode',
-            'category' => 'site_modes',
-            'type' => 'premium'
-        ],
-        'age_verification' => [
-            'title' => 'Age Verification',
-            'category' => 'site_modes',
-            'type' => 'premium'
-        ],
-        'cookie_consent' => [
-            'title' => 'Cookie Consent',
-            'category' => 'site_modes',
-            'type' => 'premium'
-        ],
-        'gdpr_notice' => [
-            'title' => 'GDPR Notice',
-            'category' => 'site_modes',
-            'type' => 'premium'
-        ],
-        'exit_intent' => [
-            'title' => 'Exit Intent',
-            'category' => 'site_modes',
-            'type' => 'premium'
-        ],
+        // Site Modes — base modules are FREE; advanced option bundles are gated
+        // in-class on the global license (ProFeatures::has_pro_license()), so no
+        // per-feature premium keys are registered here.
 
-        // All Marketing Features are Premium
-        'announcement_bar' => [
-            'title' => 'Announcement Bar',
-            'category' => 'marketing',
-            'type' => 'premium'
-        ],
-        'floating_cta_button' => [
-            'title' => 'Floating CTA Button',
-            'category' => 'marketing',
-            'type' => 'premium'
-        ],
+        // Marketing — base modules are FREE except the two below, which are
+        // premium in full. (The *_advanced keys gate option bundles on the
+        // remaining free modules.)
         'sticky_whatsapp_button' => [
             'title' => 'Sticky WhatsApp Button',
             'category' => 'marketing',
             'type' => 'premium'
         ],
-        'cta_pulse_animation' => [
-            'title' => 'CTA Pulse Animation',
+        'global_countdown_banner' => [
+            'title' => 'Global Countdown Banner',
             'category' => 'marketing',
             'type' => 'premium'
         ],
-        'global_countdown_banner' => [
-            'title' => 'Global Countdown Banner',
+        'announcement_bar_advanced' => [
+            'title' => 'Announcement Bar — Advanced',
+            'category' => 'marketing',
+            'type' => 'premium'
+        ],
+        'floating_cta_button_advanced' => [
+            'title' => 'Floating CTA Button — Advanced',
+            'category' => 'marketing',
+            'type' => 'premium'
+        ],
+        'sticky_whatsapp_button_advanced' => [
+            'title' => 'Sticky WhatsApp Button — Advanced',
+            'category' => 'marketing',
+            'type' => 'premium'
+        ],
+        'cta_pulse_animation_advanced' => [
+            'title' => 'CTA Pulse Animation — Advanced',
+            'category' => 'marketing',
+            'type' => 'premium'
+        ],
+        'global_countdown_banner_advanced' => [
+            'title' => 'Global Countdown Banner — Advanced',
             'category' => 'marketing',
             'type' => 'premium'
         ],
@@ -224,6 +208,34 @@ class ProFeatures {
             'category' => 'ui_enhancements',
             'type' => 'premium'
         ],
+        'smooth_scrolling' => [
+            'title' => 'Smooth Scrolling (Lenis)',
+            'category' => 'ui_enhancements',
+            'type' => 'premium'
+        ],
+
+        // Site Modes — Maintenance & Coming Soon modes are FREE; the
+        // compliance / engagement modes below are premium.
+        'age_verification' => [
+            'title' => 'Age Verification',
+            'category' => 'site_modes',
+            'type' => 'premium'
+        ],
+        'cookie_consent' => [
+            'title' => 'Cookie Consent',
+            'category' => 'site_modes',
+            'type' => 'premium'
+        ],
+        'gdpr_notice' => [
+            'title' => 'GDPR Notice',
+            'category' => 'site_modes',
+            'type' => 'premium'
+        ],
+        'exit_intent' => [
+            'title' => 'Exit Intent',
+            'category' => 'site_modes',
+            'type' => 'premium'
+        ],
 
         // Gutenberg Extensions — advanced scroll motion (entrance animations are free)
         'scroll_effects' => [
@@ -231,9 +243,22 @@ class ProFeatures {
             'category' => 'gutenberg',
             'type' => 'premium'
         ],
-        'custom_css_js' => [
-            'title' => 'Custom CSS & JS',
-            'category' => 'gutenberg',
+
+        // Custom Code — HTML/CSS/JS header & footer snippets are FREE.
+        // Advanced capabilities are premium.
+        'custom_code_php' => [
+            'title' => 'PHP Code Snippets',
+            'category' => 'custom_code',
+            'type' => 'premium'
+        ],
+        'custom_code_conditions' => [
+            'title' => 'Conditional Logic',
+            'category' => 'custom_code',
+            'type' => 'premium'
+        ],
+        'custom_code_scheduling' => [
+            'title' => 'Snippet Scheduling',
+            'category' => 'custom_code',
             'type' => 'premium'
         ],
     ];
