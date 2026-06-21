@@ -31,6 +31,12 @@ class Enqueue {
             return;
         }
 
+        // Media library scripts so the admin SPA can open the WordPress media
+        // modal (wp.media) for logo / background image pickers in Site Modes.
+        if (function_exists('wp_enqueue_media')) {
+            wp_enqueue_media();
+        }
+
         // CodeMirror assets for the Custom Code snippet editor. Each call is
         // additive, so requesting several types loads every mode the editor
         // needs (HTML/mixed, CSS, JavaScript and PHP) plus the editor styles.

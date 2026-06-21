@@ -1,3 +1,15 @@
+= 1.7.1 – June 21, 2026 =
+* Improved: Expanded and clarified the plugin listing so the free site tools — dark mode, maintenance mode, coming soon page, announcement bar, insert headers & footers, and seasonal snow effects — are easier to discover.
+* Added: New FAQ entries covering falling snow effects, maintenance mode, coming soon pages, announcement bars, and adding Google Analytics / Tag Manager without editing theme files.
+* Fixed: Corrected the documented free vs Pro feature split — Smart Scroll and three seasonal effects (Winter Snow, Autumn Leaves, Falling Hearts) are free; Smooth Scrolling (Lenis) is Pro.
+
+= 1.7.0 – June 20, 2026 =
+* New: Insert Headers & Footers + Custom Code Snippets — add HTML, CSS & JavaScript to your site's header, body, or footer and manage reusable code snippets from one dashboard. Perfect for Google Analytics, Google Tag Manager, Meta Pixel, and site verification — no theme file editing.
+* New: Site Modes section in Site Enhancements — maintenance mode, coming soon page, age verification, cookie consent, GDPR notice, and exit intent, all toggleable from the dashboard.
+* New: Redesigned admin dashboard with a cleaner, faster card-based layout for browsing block animations and site enhancement features at a glance.
+* Improved: Settings now save in a single batched request when you toggle several options quickly, with a cleaner, non-duplicating "saved" notice.
+* Performance: Removed unused code from the settings dashboard for a lighter, faster admin interface.
+
 = 1.6.7 – June 19, 2026 =
 * Added: Custom Code — insert header & footer code and manage HTML, CSS & JavaScript snippets from the dashboard, with a Quick Action toggle on the Quick Start screen.
 * Added: Site Modes section in Site Enhancements (maintenance, coming soon, age verification, cookie consent, GDPR notice, exit intent).

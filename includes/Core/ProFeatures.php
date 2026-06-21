@@ -74,7 +74,12 @@ class ProFeatures {
             'type' => 'premium'
         ],
 
-        // All Seasonal Effects are Premium
+        // Seasonal Effects tiering:
+        //   FREE  → winter_snow, autumn_leaves, hearts_falling (NOT listed here;
+        //           unlisted keys are free via can_use_premium_feature()).
+        //   PREMIUM → every other effect below, plus the *_advanced control
+        //           bundles (scheduling / page targeting / theme) that gate the
+        //           pro controls on the free effects.
         'christmas_lights' => [
             'title' => 'Christmas Lights',
             'category' => 'seasonal_effects',
@@ -82,16 +87,6 @@ class ProFeatures {
         ],
         'fireworks' => [
             'title' => 'Fireworks',
-            'category' => 'seasonal_effects',
-            'type' => 'premium'
-        ],
-        'autumn_leaves' => [
-            'title' => 'Autumn Leaves',
-            'category' => 'seasonal_effects',
-            'type' => 'premium'
-        ],
-        'hearts_falling' => [
-            'title' => 'Falling Hearts',
             'category' => 'seasonal_effects',
             'type' => 'premium'
         ],
@@ -142,6 +137,48 @@ class ProFeatures {
         ],
         'mouse_trail' => [
             'title' => 'Mouse Trail',
+            'category' => 'seasonal_effects',
+            'type' => 'premium'
+        ],
+
+        // New seasonal effects (all premium).
+        'spring_petals' => [
+            'title' => 'Spring Petals',
+            'category' => 'seasonal_effects',
+            'type' => 'premium'
+        ],
+        'summer_sun' => [
+            'title' => 'Summer Bubbles',
+            'category' => 'seasonal_effects',
+            'type' => 'premium'
+        ],
+        'black_friday' => [
+            'title' => 'Black Friday Confetti',
+            'category' => 'seasonal_effects',
+            'type' => 'premium'
+        ],
+        'cyber_monday' => [
+            'title' => 'Cyber Monday Confetti',
+            'category' => 'seasonal_effects',
+            'type' => 'premium'
+        ],
+
+        // Advanced control bundles for the FREE seasonal effects. The effect
+        // itself is free; scheduling, page targeting and theme/color
+        // customization are gated on these keys (mirrors the Marketing
+        // *_advanced convention above).
+        'winter_snow_advanced' => [
+            'title' => 'Winter Snow — Advanced',
+            'category' => 'seasonal_effects',
+            'type' => 'premium'
+        ],
+        'autumn_leaves_advanced' => [
+            'title' => 'Autumn Leaves — Advanced',
+            'category' => 'seasonal_effects',
+            'type' => 'premium'
+        ],
+        'hearts_falling_advanced' => [
+            'title' => 'Falling Hearts — Advanced',
             'category' => 'seasonal_effects',
             'type' => 'premium'
         ],

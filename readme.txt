@@ -1,13 +1,13 @@
 === Block Animations, Scroll & Motion Effects by ExtenderX  ===
-Version: 1.7.0
+Version: 1.7.1
 Author: WPXERO
 Author URI: https://wpxero.com/plugins/extenderx
 Donate link: https://wpxero.com/plugins/extenderx/pricing
 Contributors: wpxero
-Tags: block animation, gutenberg blocks, scroll effects, css animation, motion effects
+Tags: animation, gutenberg, dark mode, maintenance mode, header footer
 Requires at least: 6.2
 Tested up to: 7.0
-Stable tag: 1.7.0
+Stable tag: 1.7.1
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -90,17 +90,25 @@ ExtenderX extends the Gutenberg editor itself, not individual block plugins. Tes
 
 ### Bonus Site Tools (Also Included Free)
 
-ExtenderX also includes optional site-wide tools you can enable from the dashboard — separate from block animations:
+ExtenderX is more than block animations — it bundles a full suite of optional site-wide tools you can toggle from one dashboard, replacing several single-purpose plugins:
 
-**Dark Mode** — visitor toggle powered by DarkReader, works with any theme.
+**Dark Mode & Light Mode Toggle** — visitor-facing dark mode powered by DarkReader, plus a light-mode toggle. Works with any theme, no configuration.
 
-**Content Protection** — disable right click, copy/paste, inspect element, and image drag.
+**Maintenance Mode & Coming Soon Page** — put your site behind a maintenance screen or launch a coming-soon page with a click, while you keep working in the dashboard.
 
-**UI Enhancements** — back to top, sticky header, sticky footer, scroll progress bar, smooth scrolling, scrollspy, hide admin bar.
+**Insert Headers & Footers + Custom Code Snippets** — add HTML, CSS, and JavaScript to your site's header (`<head>`), body, or footer without editing theme files. Manage reusable code snippets from one dashboard — perfect for Google Analytics, Google Tag Manager, Meta Pixel, AdSense, and site verification tags.
 
-**Insert Headers & Footers + Custom Code Snippets** — add HTML, CSS, and JavaScript to your site's header, body, or footer without editing theme files. Manage reusable code snippets from one dashboard — perfect for analytics, tracking pixels, verification tags, and custom styles.
+**Content Protection** — disable right click, copy/paste, inspect element, and image drag to protect your content.
 
-Enable only what you need. Each feature loads conditionally.
+**UI Enhancements** — back to top button, sticky header, sticky footer, scroll progress bar, smart scroll (auto-hide header), and scrollspy navigation.
+
+**Announcement Bar & Floating CTA** — show a dismissible announcement / notification bar, a floating call-to-action button, and a CTA pulse animation to boost conversions.
+
+**Seasonal Effects** — add a falling snow effect (Winter Snow), Autumn Leaves, or Falling Hearts overlay for holidays and special campaigns.
+
+**Appearance Polish** — fade-in on page load and smooth CSS transitions site-wide.
+
+Enable only what you need. Every feature loads conditionally — disabled tools add zero CSS or JavaScript to your pages.
 
 ---
 
@@ -121,7 +129,7 @@ Snippets only run where you allow them. **Custom PHP snippets, conditional displ
 
 ### ExtenderX Pro
 
-**Pro unlocks advanced motion and site tools:** parallax effects, custom CSS/JS per block, PHP code snippets with conditional logic and scheduling, scrollbar styler, custom cursor effects, seasonal visual effects (14), marketing tools, site modes (maintenance, coming soon, cookie consent, GDPR), and advanced appearance modes.
+**Pro unlocks advanced motion and site tools:** parallax effects, custom CSS/JS per block, advanced scroll effects, PHP code snippets with conditional display logic and scheduling, scrollbar styler, custom cursor effects, smooth scrolling (Lenis), 16+ seasonal & particle effects (Christmas lights, fireworks, fireflies, confetti, weather, and more), marketing tools (sticky WhatsApp button, global countdown banner), compliance modes (cookie consent, GDPR notice, age verification, exit intent), and advanced appearance modes (high contrast, reading mode, night shift, glassmorphism, preloader, skeleton loader).
 
 [View Pro pricing →](https://wpxero.com/plugins/extenderx/pricing)
 
@@ -190,8 +198,23 @@ Enable **Scroll Progress Bar** from **Site Enhancements > UI Enhancements**.
 = How does the Sticky Header feature work? =
 Enable **Sticky Header** from **Site Enhancements > UI Enhancements**. Your navigation stays fixed at the top of the viewport as visitors scroll. Sticky Header is included in the **free version**.
 
+= How do I add a falling snow effect to WordPress? =
+Go to **ExtenderX > Site Enhancements > Seasonal Effects** and enable **Winter Snow** for an animated falling-snow overlay. **Autumn Leaves** and **Falling Hearts** are also free. Additional seasonal and particle effects (Christmas lights, fireworks, fireflies, confetti, and more) are available in **ExtenderX Pro**.
+
+= How do I put my WordPress site in maintenance mode? =
+Enable **Maintenance Mode** from **ExtenderX > Site Enhancements > Site Modes** to show visitors a maintenance screen while you work. Both **Maintenance Mode** and a **Coming Soon** launch page are included free.
+
+= How do I create a coming soon page? =
+Enable **Coming Soon Mode** under **Site Enhancements > Site Modes**. ExtenderX displays a full-page coming-soon screen to visitors while administrators keep full access to the site. It's free, with no separate plugin required.
+
+= How do I add an announcement bar or notification bar? =
+Enable **Announcement Bar** from **Site Enhancements > Marketing**. You can set the message, colors, position, and make it dismissible. A **Floating CTA Button** and **CTA Pulse Animation** are also included free.
+
+= Can I add Google Analytics or Tag Manager without editing theme files? =
+Yes. Open **ExtenderX > Custom Code**, create a snippet, paste your tracking code, and choose where it loads — the `<head>`, after the opening `<body>`, or before the closing `</body>`. It works for Google Analytics, Google Tag Manager, Meta Pixel, AdSense, and site verification tags — no theme editing.
+
 = What is the difference between free and Pro? =
-The **free version** includes all 6 Gutenberg block extensions (entrance, floating, tilt, visibility, tooltip, wrapper link), the Insert Headers & Footers + HTML/CSS/JS code snippet manager, dark mode, all content protection features, back to top, scroll progress bar, smooth scrolling, scrollspy, sticky header, sticky footer, and hide admin bar. **ExtenderX Pro** unlocks parallax effects, custom CSS/JS per block, PHP code snippets with conditional logic and scheduling, scrollbar styler, custom cursor effects, seasonal effects, marketing tools, site modes, and advanced appearance modes.
+The **free version** includes all 6 Gutenberg block extensions (entrance, floating, tilt, visibility, tooltip, wrapper link); the Insert Headers & Footers + HTML/CSS/JS code snippet manager; dark mode and light mode toggle; all 4 content protection features; back to top, sticky header, sticky footer, scroll progress bar, smart scroll and scrollspy; maintenance mode and coming soon page; announcement bar, floating CTA button and CTA pulse; and three seasonal effects (Winter Snow, Autumn Leaves, Falling Hearts). **ExtenderX Pro** unlocks parallax effects, custom CSS/JS per block, advanced scroll effects, PHP code snippets with conditional logic and scheduling, scrollbar styler, custom cursor effects, smooth scrolling (Lenis), 16+ seasonal & particle effects, marketing tools (sticky WhatsApp button, countdown banner), compliance modes (cookie consent, GDPR, age verification, exit intent), and advanced appearance modes (high contrast, reading mode, night shift, glassmorphism, preloader, skeleton loader).
 
 = How do I upgrade to ExtenderX Pro? =
 Click **Upgrade to Pro** in the ExtenderX dashboard or visit [wpxero.com/plugins/extenderx/pricing](https://wpxero.com/plugins/extenderx/pricing).
@@ -219,6 +242,11 @@ Yes, with **ExtenderX Pro** — Cookie Consent and GDPR Notice features are incl
 10. **Content Protection** – Optional disable right click, copy, inspect, and image drag tools.
 
 == Changelog ==
+
+= 1.7.1 – June 21, 2026 =
+* Improved: Expanded and clarified the plugin listing so the free site tools — dark mode, maintenance mode, coming soon page, announcement bar, insert headers & footers, and seasonal snow effects — are easier to discover.
+* Added: New FAQ entries covering falling snow effects, maintenance mode, coming soon pages, announcement bars, and adding Google Analytics / Tag Manager without editing theme files.
+* Fixed: Corrected the documented free vs Pro feature split — Smart Scroll and three seasonal effects (Winter Snow, Autumn Leaves, Falling Hearts) are free; Smooth Scrolling (Lenis) is Pro.
 
 = 1.7.0 – June 20, 2026 =
 * New: Insert Headers & Footers + Custom Code Snippets — add HTML, CSS & JavaScript to your site's header, body, or footer and manage reusable code snippets from one dashboard. Perfect for Google Analytics, Google Tag Manager, Meta Pixel, and site verification — no theme file editing.
@@ -363,6 +391,9 @@ Yes, with **ExtenderX Pro** — Cookie Consent and GDPR Notice features are incl
 * Initial Release: First official release of the plugin with core functionalities.
 
 == Upgrade Notice ==
+
+= 1.7.1 =
+Listing and documentation update — easier discovery of the free site tools (dark mode, maintenance mode, announcement bar, snow effects, headers & footers) and a corrected free vs Pro feature breakdown. Recommended for all users.
 
 = 1.7.0 =
 Major free update: Insert Headers & Footers with HTML/CSS/JS code snippets, new Site Modes (maintenance, coming soon, GDPR & more), and a redesigned, faster admin dashboard. Recommended for all users.

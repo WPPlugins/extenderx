@@ -21,6 +21,32 @@ class SiteModeFullPage {
     use Singleton;
 
     /**
+     * Emit the full-page document as the entire HTTP response and stop execution.
+     *
+     * Unlike wp_die(), this does NOT wrap the markup in WordPress's default
+     * error-page shell — so the self-contained document fills the viewport
+     * edge-to-edge instead of sitting inside a narrow, light-grey box.
+     *
+     * @param array<string, mixed> $args   Render arguments (already sanitized by caller).
+     * @param int                  $status HTTP status code (e.g. 503 maintenance, 200 coming soon).
+     */
+    public function render_and_exit(array $args, int $status = 200): void {
+        $html = $this->render($args);
+
+        if (!headers_sent()) {
+            nocache_headers();
+            status_header($status);
+            header('Content-Type: text/html; charset=' . get_bloginfo('charset'));
+            if ($status === 503) {
+                header('Retry-After: 3600');
+            }
+        }
+
+        echo $html; // phpcs:ignore WordPress.Security.EscapeOutput — complete, already-escaped document.
+        exit;
+    }
+
+    /**
      * Build the full-page HTML.
      *
      * @param array<string, mixed> $args Render arguments (already sanitized by caller).
@@ -40,8 +66,6 @@ class SiteModeFullPage {
             'logo_url'      => '',
             'bg_image_url'  => '',
             'countdown'     => '',
-            'show_notify'   => false,
-            'notify_text'   => '',
             'social_links'  => [],
             'custom_css'    => '',
             'show_progress' => false,
@@ -66,55 +90,100 @@ class SiteModeFullPage {
             --xero-accent: <?php echo esc_html($args['accent_color']); ?>;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { height: 100%; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
             min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 24px;
+            padding: 40px 24px;
+            position: relative;
+            overflow: hidden;
             color: var(--xero-text);
             background: linear-gradient(135deg, var(--xero-bg-start) 0%, var(--xero-bg-end) 100%);
             <?php if ($args['bg_image_url'] !== ''): ?>
-            background-image: linear-gradient(135deg, rgba(0,0,0,.45), rgba(0,0,0,.45)), url('<?php echo esc_url($args['bg_image_url']); ?>');
+            background-image: linear-gradient(135deg, rgba(0,0,0,.55), rgba(0,0,0,.55)), url('<?php echo esc_url($args['bg_image_url']); ?>');
             background-size: cover;
             background-position: center;
             <?php endif; ?>
         }
+        <?php if ($args['bg_image_url'] === ''): ?>
+        /* Ambient depth: soft accent glows + faint dot grid. */
+        body::before {
+            content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+            background:
+                radial-gradient(900px 600px at 12% 8%, color-mix(in srgb, var(--xero-accent) 22%, transparent), transparent 60%),
+                radial-gradient(900px 600px at 88% 92%, color-mix(in srgb, var(--xero-accent) 16%, transparent), transparent 60%);
+        }
+        body::after {
+            content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: .35;
+            background-image: radial-gradient(rgba(255,255,255,.08) 1px, transparent 1px);
+            background-size: 26px 26px;
+            -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 30%, transparent 75%);
+                    mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 30%, transparent 75%);
+        }
+        <?php endif; ?>
         .xero-fp-container {
+            position: relative; z-index: 1;
             width: 100%;
-            max-width: 640px;
+            max-width: 600px;
             text-align: center;
-            animation: xeroFpIn .8s cubic-bezier(.16,1,.3,1) both;
+            animation: xeroFpIn .9s cubic-bezier(.16,1,.3,1) both;
         }
-        .xero-fp-logo { max-height: 72px; width: auto; margin: 0 auto 28px; display: block; }
-        .xero-fp-icon { font-size: 5rem; line-height: 1; margin-bottom: 24px; display: inline-block; animation: xeroFpFloat 3s ease-in-out infinite; }
-        .xero-fp-container h1 { font-size: clamp(2rem, 6vw, 3.25rem); font-weight: 800; letter-spacing: -.02em; margin-bottom: 18px; }
-        .xero-fp-container p.xero-fp-message { font-size: clamp(1rem, 2.4vw, 1.25rem); line-height: 1.7; opacity: .92; max-width: 32em; margin: 0 auto; }
-        .xero-fp-countdown { display: flex; justify-content: center; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
-        .xero-fp-unit { min-width: 78px; }
+        .xero-fp-logo { max-height: 76px; width: auto; margin: 0 auto 34px; display: block; }
+        .xero-fp-icon {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 116px; height: 116px; margin-bottom: 34px;
+            font-size: 3.4rem; line-height: 1;
+            border-radius: 28px;
+            background: rgba(255,255,255,.07);
+            border: 1px solid rgba(255,255,255,.14);
+            box-shadow: 0 20px 60px -20px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.12);
+            backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+            animation: xeroFpFloat 5s ease-in-out infinite;
+        }
+        .xero-fp-container h1 {
+            font-size: clamp(2.1rem, 5.6vw, 3.4rem); font-weight: 800; letter-spacing: -.025em;
+            line-height: 1.08; color: var(--xero-text); margin: 0;
+        }
+        .xero-fp-divider {
+            width: 64px; height: 3px; margin: 24px auto 26px; border: 0; border-radius: 999px;
+            background: linear-gradient(90deg, transparent, var(--xero-accent), transparent);
+            opacity: .9;
+        }
+        .xero-fp-container p.xero-fp-message {
+            font-size: clamp(1rem, 2.2vw, 1.18rem); line-height: 1.7; opacity: .82;
+            max-width: 30em; margin: 0 auto;
+        }
+        .xero-fp-countdown { display: flex; justify-content: center; gap: 14px; margin-top: 42px; flex-wrap: wrap; }
+        .xero-fp-unit { min-width: 84px; }
         .xero-fp-unit .v {
-            display: block; font-size: clamp(1.6rem, 5vw, 2.6rem); font-weight: 700;
-            background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22);
-            border-radius: 14px; padding: 14px 10px; backdrop-filter: blur(8px); font-variant-numeric: tabular-nums;
+            display: block; font-size: clamp(1.7rem, 5vw, 2.7rem); font-weight: 700;
+            background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16);
+            border-radius: 16px; padding: 16px 12px; backdrop-filter: blur(8px); font-variant-numeric: tabular-nums;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,.1);
         }
-        .xero-fp-unit .l { display: block; margin-top: 8px; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
-        .xero-fp-progress { width: 100%; max-width: 340px; height: 5px; margin: 36px auto 0; background: rgba(255,255,255,.22); border-radius: 999px; overflow: hidden; }
-        .xero-fp-progress span { display: block; height: 100%; background: var(--xero-accent); border-radius: 999px; animation: xeroFpLoad 2.4s ease-in-out infinite; }
-        .xero-fp-notify { display: flex; gap: 10px; justify-content: center; margin-top: 32px; flex-wrap: wrap; }
-        .xero-fp-notify input { flex: 1; min-width: 200px; max-width: 280px; padding: 13px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.12); color: var(--xero-text); font-size: 15px; }
-        .xero-fp-notify input::placeholder { color: var(--xero-text); opacity: .65; }
-        .xero-fp-notify button { padding: 13px 22px; border-radius: 12px; border: 0; cursor: pointer; font-size: 15px; font-weight: 600; background: var(--xero-accent); color: var(--xero-bg-end); transition: transform .15s ease, filter .15s ease; }
-        .xero-fp-notify button:hover { transform: translateY(-1px); filter: brightness(1.05); }
-        .xero-fp-notify .xero-fp-label { flex-basis: 100%; font-size: .85rem; opacity: .85; margin-bottom: 2px; }
-        .xero-fp-social { display: flex; gap: 18px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
-        .xero-fp-social a { color: var(--xero-text); opacity: .9; text-decoration: none; font-weight: 600; font-size: .92rem; border-bottom: 1px solid transparent; transition: border-color .15s ease; }
-        .xero-fp-social a:hover { border-bottom-color: currentColor; }
-        .xero-fp-footer { margin-top: 36px; font-size: .82rem; opacity: .75; }
-        @keyframes xeroFpIn { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
-        @keyframes xeroFpFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
-        @keyframes xeroFpLoad { 0% { width: 8%; } 50% { width: 72%; } 100% { width: 96%; } }
-        @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+        .xero-fp-unit .l { display: block; margin-top: 10px; font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; opacity: .7; }
+        .xero-fp-progress {
+            position: relative; width: 100%; max-width: 320px; height: 6px; margin: 42px auto 0;
+            background: rgba(255,255,255,.14); border-radius: 999px; overflow: hidden;
+        }
+        .xero-fp-progress span {
+            position: absolute; top: 0; left: 0; height: 100%; width: 38%; border-radius: 999px;
+            background: linear-gradient(90deg, color-mix(in srgb, var(--xero-accent) 55%, transparent), var(--xero-accent));
+            box-shadow: 0 0 18px color-mix(in srgb, var(--xero-accent) 60%, transparent);
+            animation: xeroFpLoad 1.8s ease-in-out infinite;
+        }
+        .xero-fp-social { display: flex; gap: 18px; justify-content: center; margin-top: 34px; flex-wrap: wrap; }
+        .xero-fp-social a { color: var(--xero-text); opacity: .8; text-decoration: none; font-weight: 600; font-size: .9rem; border-bottom: 1px solid transparent; transition: opacity .15s ease, border-color .15s ease; }
+        .xero-fp-social a:hover { opacity: 1; border-bottom-color: currentColor; }
+        .xero-fp-footer { margin-top: 44px; font-size: .8rem; opacity: .6; letter-spacing: .01em; }
+        @keyframes xeroFpIn { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes xeroFpFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        @keyframes xeroFpLoad { 0% { left: -38%; } 100% { left: 100%; } }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
         <?php if ($args['custom_css'] !== ''): ?>
         <?php echo wp_strip_all_tags((string) $args['custom_css']); // phpcs:ignore — custom CSS is admin-authored ?>
         <?php endif; ?>
@@ -132,6 +201,10 @@ class SiteModeFullPage {
             <h1><?php echo esc_html((string) $args['heading']); ?></h1>
         <?php endif; ?>
 
+        <?php if ($args['heading'] !== '' && $args['message'] !== ''): ?>
+            <hr class="xero-fp-divider" />
+        <?php endif; ?>
+
         <?php if ($args['message'] !== ''): ?>
             <p class="xero-fp-message"><?php echo wp_kses_post((string) $args['message']); ?></p>
         <?php endif; ?>
@@ -145,16 +218,6 @@ class SiteModeFullPage {
             </div>
         <?php elseif (!empty($args['show_progress'])): ?>
             <div class="xero-fp-progress"><span></span></div>
-        <?php endif; ?>
-
-        <?php if (!empty($args['show_notify'])): ?>
-            <form class="xero-fp-notify" onsubmit="return false;">
-                <?php if ($args['notify_text'] !== ''): ?>
-                    <span class="xero-fp-label"><?php echo esc_html((string) $args['notify_text']); ?></span>
-                <?php endif; ?>
-                <input type="email" placeholder="<?php esc_attr_e('Enter your email', 'extenderx'); ?>" aria-label="<?php esc_attr_e('Email address', 'extenderx'); ?>" />
-                <button type="button" onclick="var e=this.parentNode.querySelector('input').value;if(e){window.location.href='mailto:<?php echo esc_js(get_option('admin_email')); ?>?subject='+encodeURIComponent('Notify me')+'&body='+encodeURIComponent(e);}"><?php esc_html_e('Notify Me', 'extenderx'); ?></button>
-            </form>
         <?php endif; ?>
 
         <?php if (!empty($args['social_links']) && is_array($args['social_links'])): ?>

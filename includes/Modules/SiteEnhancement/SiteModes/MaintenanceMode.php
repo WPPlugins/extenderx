@@ -39,22 +39,20 @@ class MaintenanceMode {
     /** @var array<string, mixed> */
     private $default_settings = [
         // Free.
-        'preset'       => 'gradient-purple',
+        'preset'       => 'midnight-navy',
         'icon'         => '🚧',
         'heading'      => 'Under Maintenance',
         'message'      => "We are currently performing scheduled maintenance to improve your experience. We'll be back soon!",
         'footer_text'  => '',
-        'bg_start'     => '#667eea',
-        'bg_end'       => '#764ba2',
+        'bg_start'     => '#0b1120',
+        'bg_end'       => '#1e3a8a',
         'text_color'   => '#ffffff',
-        'accent_color' => '#ffffff',
+        'accent_color' => '#22d3ee',
         // Pro.
         'show_countdown' => false,
         'end_date'       => '',
         'logo_url'       => '',
         'bg_image_url'   => '',
-        'show_notify'    => false,
-        'notify_text'    => 'Get notified when we are back',
         'social_links'   => [],
         'allowed_roles'  => [],
         'allowed_ips'    => [],
@@ -114,35 +112,28 @@ class MaintenanceMode {
             return;
         }
 
-        wp_die(
-            $this->get_html(),
-            esc_html__('Maintenance Mode', 'extenderx'),
-            ['response' => 503]
-        );
+        SiteModeFullPage::instance()->render_and_exit($this->get_render_args(), 503);
     }
 
-    private function get_html(): string {
-        $renderer = SiteModeFullPage::instance();
-        return $renderer->render([
+    private function get_render_args(): array {
+        return [
             'body_class'   => 'xero-fullpage-maintenance',
-            'preset'       => sanitize_html_class((string) $this->settings['preset']) ?: 'gradient-purple',
+            'preset'       => sanitize_html_class((string) $this->settings['preset']) ?: 'midnight-navy',
             'icon'         => (string) $this->settings['icon'],
             'heading'      => (string) $this->settings['heading'],
             'message'      => (string) $this->settings['message'],
             'footer_text'  => (string) $this->settings['footer_text'],
-            'bg_start'     => sanitize_hex_color((string) $this->settings['bg_start']) ?: '#667eea',
-            'bg_end'       => sanitize_hex_color((string) $this->settings['bg_end']) ?: '#764ba2',
+            'bg_start'     => sanitize_hex_color((string) $this->settings['bg_start']) ?: '#0b1120',
+            'bg_end'       => sanitize_hex_color((string) $this->settings['bg_end']) ?: '#1e3a8a',
             'text_color'   => sanitize_hex_color((string) $this->settings['text_color']) ?: '#ffffff',
-            'accent_color' => sanitize_hex_color((string) $this->settings['accent_color']) ?: '#ffffff',
+            'accent_color' => sanitize_hex_color((string) $this->settings['accent_color']) ?: '#22d3ee',
             'is_pro'       => $this->is_pro,
             'logo_url'     => $this->is_pro ? trim((string) $this->settings['logo_url']) : '',
             'bg_image_url' => $this->is_pro ? trim((string) $this->settings['bg_image_url']) : '',
             'countdown'    => $this->is_pro && !empty($this->settings['show_countdown']) ? (string) $this->settings['end_date'] : '',
-            'show_notify'  => $this->is_pro && !empty($this->settings['show_notify']),
-            'notify_text'  => (string) $this->settings['notify_text'],
             'social_links' => $this->is_pro && is_array($this->settings['social_links']) ? $this->settings['social_links'] : [],
             'custom_css'   => $this->is_pro ? (string) $this->settings['custom_css'] : '',
             'show_progress' => true,
-        ]);
+        ];
     }
 }

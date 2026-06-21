@@ -47,6 +47,10 @@ class RegisterAssets {
         wp_register_script('xero-scrollspy', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/scrollspy/index.js', array(), XERO_EXTENDERX_VERSION, true);
 
         // Seasonal effects scripts
+        wp_register_script('xero-winter-snow', XERO_EXTENDERX_DIST_URL . 'modules/global/seasonal/winter-snow/index.js', array(), XERO_EXTENDERX_VERSION, true);
+        wp_register_script('xero-spring-petals', XERO_EXTENDERX_DIST_URL . 'modules/global/seasonal/spring-petals/index.js', array(), XERO_EXTENDERX_VERSION, true);
+        wp_register_script('xero-summer-sun', XERO_EXTENDERX_DIST_URL . 'modules/global/seasonal/summer-sun/index.js', array(), XERO_EXTENDERX_VERSION, true);
+        wp_register_script('xero-sales-confetti', XERO_EXTENDERX_DIST_URL . 'modules/global/seasonal/sales-confetti/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-christmas-lights', XERO_EXTENDERX_DIST_URL . 'modules/global/seasonal/christmas-lights/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-fireworks', XERO_EXTENDERX_DIST_URL . 'modules/global/seasonal/fireworks/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-autumn-leaves', XERO_EXTENDERX_DIST_URL . 'modules/global/seasonal/autumn-leaves/index.js', array(), XERO_EXTENDERX_VERSION, true);
@@ -112,6 +116,10 @@ class RegisterAssets {
         $this->register_style_with_rtl('xero-scrollspy', 'modules/global/ui-enhancements/scrollspy/style-style.css');
 
         // Seasonal effects styles with RTL support
+        $this->register_style_with_rtl('xero-winter-snow', 'modules/global/seasonal/winter-snow/style-style.css');
+        $this->register_style_with_rtl('xero-spring-petals', 'modules/global/seasonal/spring-petals/style-style.css');
+        $this->register_style_with_rtl('xero-summer-sun', 'modules/global/seasonal/summer-sun/style-style.css');
+        $this->register_style_with_rtl('xero-sales-confetti', 'modules/global/seasonal/sales-confetti/style-style.css');
         $this->register_style_with_rtl('xero-christmas-lights', 'modules/global/seasonal/christmas-lights/style-style.css');
         $this->register_style_with_rtl('xero-fireworks', 'modules/global/seasonal/fireworks/style-style.css');
         $this->register_style_with_rtl('xero-autumn-leaves', 'modules/global/seasonal/autumn-leaves/style-style.css');

@@ -40,22 +40,20 @@ class ComingSoonMode {
     /** @var array<string, mixed> */
     private $default_settings = [
         // Free.
-        'preset'       => 'launch-night',
+        'preset'       => 'midnight-navy',
         'icon'         => '🚀',
         'heading'      => 'Coming Soon',
         'message'      => 'Something amazing is on the horizon. Get ready for an extraordinary experience!',
         'footer_text'  => '',
-        'bg_start'     => '#f093fb',
-        'bg_end'       => '#f5576c',
+        'bg_start'     => '#0b1120',
+        'bg_end'       => '#1e3a8a',
         'text_color'   => '#ffffff',
-        'accent_color' => '#ffffff',
+        'accent_color' => '#22d3ee',
         // Pro.
         'show_countdown' => false,
         'launch_date'    => '',
         'logo_url'       => '',
         'bg_image_url'   => '',
-        'show_notify'    => false,
-        'notify_text'    => 'Be the first to know when we launch',
         'social_links'   => [],
         'custom_css'     => '',
     ];
@@ -81,35 +79,28 @@ class ComingSoonMode {
             return;
         }
 
-        wp_die(
-            $this->get_html(),
-            esc_html__('Coming Soon', 'extenderx'),
-            ['response' => 200]
-        );
+        SiteModeFullPage::instance()->render_and_exit($this->get_render_args(), 200);
     }
 
-    private function get_html(): string {
-        $renderer = SiteModeFullPage::instance();
-        return $renderer->render([
+    private function get_render_args(): array {
+        return [
             'body_class'    => 'xero-fullpage-coming-soon',
-            'preset'        => sanitize_html_class((string) $this->settings['preset']) ?: 'launch-night',
+            'preset'        => sanitize_html_class((string) $this->settings['preset']) ?: 'midnight-navy',
             'icon'          => (string) $this->settings['icon'],
             'heading'       => (string) $this->settings['heading'],
             'message'       => (string) $this->settings['message'],
             'footer_text'   => (string) $this->settings['footer_text'],
-            'bg_start'      => sanitize_hex_color((string) $this->settings['bg_start']) ?: '#f093fb',
-            'bg_end'        => sanitize_hex_color((string) $this->settings['bg_end']) ?: '#f5576c',
+            'bg_start'      => sanitize_hex_color((string) $this->settings['bg_start']) ?: '#0b1120',
+            'bg_end'        => sanitize_hex_color((string) $this->settings['bg_end']) ?: '#1e3a8a',
             'text_color'    => sanitize_hex_color((string) $this->settings['text_color']) ?: '#ffffff',
-            'accent_color'  => sanitize_hex_color((string) $this->settings['accent_color']) ?: '#ffffff',
+            'accent_color'  => sanitize_hex_color((string) $this->settings['accent_color']) ?: '#22d3ee',
             'is_pro'        => $this->is_pro,
             'logo_url'      => $this->is_pro ? trim((string) $this->settings['logo_url']) : '',
             'bg_image_url'  => $this->is_pro ? trim((string) $this->settings['bg_image_url']) : '',
             'countdown'     => $this->is_pro && !empty($this->settings['show_countdown']) ? (string) $this->settings['launch_date'] : '',
-            'show_notify'   => $this->is_pro && !empty($this->settings['show_notify']),
-            'notify_text'   => (string) $this->settings['notify_text'],
             'social_links'  => $this->is_pro && is_array($this->settings['social_links']) ? $this->settings['social_links'] : [],
             'custom_css'    => $this->is_pro ? (string) $this->settings['custom_css'] : '',
             'show_progress' => false,
-        ]);
+        ];
     }
 }
