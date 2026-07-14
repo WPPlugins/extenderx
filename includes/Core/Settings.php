@@ -11,6 +11,8 @@ use WP_REST_Response;
 use WP_Error;
 use WPXERO\ExtenderX\Traits\Singleton;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\CustomCode\SnippetTable;
+use WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\SiteWide\SiteWideCatalog;
+use WPXERO\ExtenderX\Core\ProFeatures;
 
 /**
  * Class Settings
@@ -100,6 +102,19 @@ class Settings extends \WP_REST_Controller {
                 'enabled' => true,
                 'custom_code' => [
                     'enabled' => true,
+                ],
+                'animations' => [
+                    'enabled'          => true,
+                    'scroll_effects'   => [
+                        'enabled'      => false,
+                        'type'         => 'parallax',
+                        'intensity'    => 30,
+                        'desktop_only' => true,
+                        'selectors'    => '',
+                    ],
+                    'parallax_effects' => ['enabled' => false],
+                    'floating_effects' => ['enabled' => false],
+                    'site_wide'        => SiteWideCatalog::defaults(),
                 ],
             ],
             'builder_support' => [
@@ -247,7 +262,132 @@ class Settings extends \WP_REST_Controller {
             }
         }
 
+        // Sanitize Motion & Animations settings against the catalog + pro tier.
+        if (isset($settings['global']['animations']) && is_array($settings['global']['animations'])) {
+            $settings['global']['animations'] = $this->sanitize_animations($settings['global']['animations']);
+        }
+
         return $settings;
+    }
+
+    /**
+     * Sanitize the `global.animations` subtree: whitelist presets/easings,
+     * clamp numerics, cast booleans, and enforce the free/pro boundary
+     * server-side (defense-in-depth on top of the admin UI gating).
+     *
+     * @param array $animations Raw animations settings.
+     * @return array
+     */
+    private function sanitize_animations(array $animations) {
+        $is_pro = ProFeatures::instance()->has_pro_license();
+
+        $clean = [
+            'enabled' => isset($animations['enabled']) ? (bool) $animations['enabled'] : true,
+        ];
+
+        // Scroll-linked engine (pro only).
+        $sin = isset($animations['scroll_effects']) && is_array($animations['scroll_effects'])
+            ? $animations['scroll_effects']
+            : [];
+        $scroll_types = ['parallax', 'scrub', 'sticky'];
+        $clean['scroll_effects'] = [
+            'enabled'      => $is_pro ? !empty($sin['enabled']) : false,
+            'type'         => in_array($sin['type'] ?? 'parallax', $scroll_types, true)
+                ? $sin['type']
+                : 'parallax',
+            'intensity'    => $this->clamp_int($sin['intensity'] ?? 30, 0, 100),
+            'desktop_only' => isset($sin['desktop_only']) ? (bool) $sin['desktop_only'] : true,
+            'selectors'    => $is_pro ? sanitize_text_field((string) ($sin['selectors'] ?? '')) : '',
+        ];
+
+        // Pro feature flags.
+        $clean['parallax_effects'] = ['enabled' => $is_pro ? !empty($animations['parallax_effects']['enabled']) : false];
+        $clean['floating_effects'] = ['enabled' => !empty($animations['floating_effects']['enabled'])];
+
+        // Site-wide reveal engine.
+        $swin = isset($animations['site_wide']) && is_array($animations['site_wide'])
+            ? $animations['site_wide']
+            : [];
+        $clean['site_wide'] = $this->sanitize_site_wide($swin, $is_pro);
+
+        return $clean;
+    }
+
+    /**
+     * Sanitize the `global.animations.site_wide` subtree (rebuilt engine).
+     *
+     * Whitelists the style/easing against {@see SiteWideCatalog}, clamps
+     * numerics, casts booleans, and forces every pro-only field to its default
+     * for free installs (defense-in-depth on top of the admin UI gating).
+     *
+     * @param array $in     Raw site_wide settings.
+     * @param bool  $is_pro License flag.
+     * @return array
+     */
+    private function sanitize_site_wide(array $in, $is_pro) {
+        $d = SiteWideCatalog::defaults();
+
+        $clean = [
+            'enabled'     => !empty($in['enabled']),
+            'style'       => SiteWideCatalog::sanitize_style($in['style'] ?? $d['style'], $is_pro),
+            'easing'      => SiteWideCatalog::sanitize_easing($in['easing'] ?? $d['easing'], $is_pro),
+            'duration'    => $this->clamp_int($in['duration'] ?? $d['duration'], 0, 3000),
+            'delay'       => $this->clamp_int($in['delay'] ?? $d['delay'], 0, 3000),
+            'distance'    => $this->clamp_int($in['distance'] ?? $d['distance'], 0, 200),
+            'threshold'   => $this->clamp_float($in['threshold'] ?? $d['threshold'], 0, 1),
+            'target_mode' => 'specific' === ($in['target_mode'] ?? $d['target_mode']) ? 'specific' : 'auto',
+            'targets'     => SiteWideCatalog::sanitize_targets($in['targets'] ?? $d['targets']),
+
+            // Pro-only — forced to defaults for free installs.
+            'offset'    => $is_pro ? $this->clamp_int($in['offset'] ?? $d['offset'], 0, 1000) : $d['offset'],
+            'stagger'   => $is_pro ? $this->clamp_int($in['stagger'] ?? $d['stagger'], 0, 2000) : $d['stagger'],
+            'replay'    => $is_pro ? !empty($in['replay']) : false,
+            'selectors' => $is_pro ? sanitize_text_field((string) ($in['selectors'] ?? '')) : '',
+            'mobile'    => $this->sanitize_site_wide_mobile($in['mobile'] ?? null, $is_pro),
+        ];
+
+        return $clean;
+    }
+
+    /**
+     * Sanitize the site-wide `mobile` sub-config. `enabled` (run on mobile at
+     * all) is free; `reduce` (shorter/faster on small screens) is pro.
+     *
+     * @param mixed $raw
+     * @param bool  $is_pro
+     * @return array
+     */
+    private function sanitize_site_wide_mobile($raw, $is_pro) {
+        $d   = SiteWideCatalog::defaults()['mobile'];
+        $raw = is_array($raw) ? $raw : [];
+        return [
+            'enabled' => isset($raw['enabled']) ? (bool) $raw['enabled'] : $d['enabled'],
+            'reduce'  => $is_pro ? !empty($raw['reduce']) : false,
+        ];
+    }
+
+    /**
+     * Clamp to an integer within [min, max].
+     *
+     * @param mixed $value
+     * @param int   $min
+     * @param int   $max
+     * @return int
+     */
+    private function clamp_int($value, $min, $max) {
+        return max($min, min($max, (int) $value));
+    }
+
+    /**
+     * Clamp to a float within [min, max].
+     *
+     * @param mixed $value
+     * @param float $min
+     * @param float $max
+     * @return float
+     */
+    private function clamp_float($value, $min, $max) {
+        return max($min, min($max, (float) $value));
     }
 
     /**

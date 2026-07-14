@@ -204,29 +204,7 @@ class BackToTop {
             $bg_hover_value = "linear-gradient(135deg, {$bg_hover}, {$bg_hover_gradient_end})";
         }
 
-        // Position mapping
-        $position_css = '';
-        switch ($position) {
-            case 'bottom-left':
-                $position_css = 'bottom: 30px; left: 30px; right: auto;';
-                break;
-            case 'top-right':
-                $position_css = 'top: 30px; right: 30px; bottom: auto;';
-                break;
-            case 'bottom-center':
-                $position_css = 'bottom: 30px; left: 50%; transform: translateX(-50%);';
-                break;
-            case 'top-center':
-                $position_css = 'top: 30px; left: 50%; transform: translateX(-50%);';
-                break;
-            case 'top-left':
-                $position_css = 'top: 30px; left: 30px; right: auto; bottom: auto;';
-                break;
-            case 'bottom-right':
-            default:
-                $position_css = 'bottom: 30px; right: 30px;';
-                break;
-        }
+        $position_css = $this->get_position_css($position, 30);
 
         $css = "#xero-back-to-top {
             {$position_css}
@@ -252,6 +230,32 @@ class BackToTop {
         }
 
         return $css;
+    }
+
+    /**
+     * Map a position setting to fixed-position CSS.
+     *
+     * @param string $position Position key (e.g. 'bottom-right').
+     * @param int    $edge_offset Distance in px from the anchoring edge —
+     *                            lets the scroll-to-bottom button stack.
+     */
+    private function get_position_css($position, $edge_offset) {
+        $offset = intval($edge_offset);
+        switch ($position) {
+            case 'bottom-left':
+                return "bottom: {$offset}px; left: 30px; right: auto;";
+            case 'top-right':
+                return "top: {$offset}px; right: 30px; bottom: auto;";
+            case 'bottom-center':
+                return "bottom: {$offset}px; left: 50%; transform: translateX(-50%);";
+            case 'top-center':
+                return "top: {$offset}px; left: 50%; transform: translateX(-50%);";
+            case 'top-left':
+                return "top: {$offset}px; left: 30px; right: auto; bottom: auto;";
+            case 'bottom-right':
+            default:
+                return "bottom: {$offset}px; right: 30px;";
+        }
     }
 
     public function render_button() {

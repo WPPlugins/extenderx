@@ -7,7 +7,7 @@ Contributors: wpxero
 Tags: animation, gutenberg, dark mode, maintenance mode, header footer
 Requires at least: 6.2
 Tested up to: 7.0
-Stable tag: 1.7.1
+Stable tag: 1.8.0
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -100,7 +100,7 @@ ExtenderX is more than block animations — it bundles a full suite of optional 
 
 **Content Protection** — disable right click, copy/paste, inspect element, and image drag to protect your content.
 
-**UI Enhancements** — back to top button, sticky header, sticky footer, scroll progress bar, smart scroll (auto-hide header), and scrollspy navigation.
+**UI Enhancements** — back to top button, sticky header, sticky footer, scroll progress bar, smart scroll (auto-hide header), and scrollspy navigation. Pro adds a matching scroll to bottom button.
 
 **Announcement Bar & Floating CTA** — show a dismissible announcement / notification bar, a floating call-to-action button, and a CTA pulse animation to boost conversions.
 
@@ -129,7 +129,7 @@ Snippets only run where you allow them. **Custom PHP snippets, conditional displ
 
 ### ExtenderX Pro
 
-**Pro unlocks advanced motion and site tools:** parallax effects, custom CSS/JS per block, advanced scroll effects, PHP code snippets with conditional display logic and scheduling, scrollbar styler, custom cursor effects, smooth scrolling (Lenis), 16+ seasonal & particle effects (Christmas lights, fireworks, fireflies, confetti, weather, and more), marketing tools (sticky WhatsApp button, global countdown banner), compliance modes (cookie consent, GDPR notice, age verification, exit intent), and advanced appearance modes (high contrast, reading mode, night shift, glassmorphism, preloader, skeleton loader).
+**Pro unlocks advanced motion and site tools:** site-wide Motion & Animations with scroll-linked parallax, scrub and sticky reveals (beta), parallax effects, custom CSS/JS per block, advanced scroll effects, PHP code snippets with conditional display logic and scheduling, scroll to bottom button, scrollbar styler, custom cursor effects, smooth scrolling (Lenis), 16+ seasonal & particle effects (Christmas lights, fireworks, fireflies, confetti, weather, and more), marketing tools (sticky WhatsApp button, global countdown banner), compliance modes (cookie consent, GDPR notice, age verification, exit intent), and advanced appearance modes (high contrast, reading mode, night shift, glassmorphism, preloader, skeleton loader).
 
 [View Pro pricing →](https://wpxero.com/plugins/extenderx/pricing)
 
@@ -190,7 +190,7 @@ Go to **ExtenderX > Custom Code**, create a new snippet, paste your code, and ch
 Yes. The **Custom Code** screen lets you create and manage reusable HTML, CSS, and JavaScript snippets, each with its own on/off toggle. Disabled snippets stay saved but stop running. **PHP snippets, conditional display logic, and scheduling** are available in **ExtenderX Pro**.
 
 = How do I add a back to top button to my WordPress site? =
-Enable **Back to Top** from **Site Enhancements > UI Enhancements**.
+Enable **Back to Top** from **Site Enhancements > UI Enhancements**. ExtenderX Pro also adds a matching **Scroll to Bottom** button with the same style presets.
 
 = How do I add a scroll progress bar? =
 Enable **Scroll Progress Bar** from **Site Enhancements > UI Enhancements**.
@@ -214,7 +214,7 @@ Enable **Announcement Bar** from **Site Enhancements > Marketing**. You can set 
 Yes. Open **ExtenderX > Custom Code**, create a snippet, paste your tracking code, and choose where it loads — the `<head>`, after the opening `<body>`, or before the closing `</body>`. It works for Google Analytics, Google Tag Manager, Meta Pixel, AdSense, and site verification tags — no theme editing.
 
 = What is the difference between free and Pro? =
-The **free version** includes all 6 Gutenberg block extensions (entrance, floating, tilt, visibility, tooltip, wrapper link); the Insert Headers & Footers + HTML/CSS/JS code snippet manager; dark mode and light mode toggle; all 4 content protection features; back to top, sticky header, sticky footer, scroll progress bar, smart scroll and scrollspy; maintenance mode and coming soon page; announcement bar, floating CTA button and CTA pulse; and three seasonal effects (Winter Snow, Autumn Leaves, Falling Hearts). **ExtenderX Pro** unlocks parallax effects, custom CSS/JS per block, advanced scroll effects, PHP code snippets with conditional logic and scheduling, scrollbar styler, custom cursor effects, smooth scrolling (Lenis), 16+ seasonal & particle effects, marketing tools (sticky WhatsApp button, countdown banner), compliance modes (cookie consent, GDPR, age verification, exit intent), and advanced appearance modes (high contrast, reading mode, night shift, glassmorphism, preloader, skeleton loader).
+The **free version** includes all 6 Gutenberg block extensions (entrance, floating, tilt, visibility, tooltip, wrapper link); the Insert Headers & Footers + HTML/CSS/JS code snippet manager; dark mode and light mode toggle; all 4 content protection features; back to top, sticky header, sticky footer, scroll progress bar, smart scroll and scrollspy; maintenance mode and coming soon page; announcement bar, floating CTA button and CTA pulse; and three seasonal effects (Winter Snow, Autumn Leaves, Falling Hearts). **ExtenderX Pro** unlocks parallax effects, custom CSS/JS per block, advanced scroll effects, PHP code snippets with conditional logic and scheduling, scroll to bottom button, scrollbar styler, custom cursor effects, smooth scrolling (Lenis), 16+ seasonal & particle effects, marketing tools (sticky WhatsApp button, countdown banner), compliance modes (cookie consent, GDPR, age verification, exit intent), and advanced appearance modes (high contrast, reading mode, night shift, glassmorphism, preloader, skeleton loader).
 
 = How do I upgrade to ExtenderX Pro? =
 Click **Upgrade to Pro** in the ExtenderX dashboard or visit [wpxero.com/plugins/extenderx/pricing](https://wpxero.com/plugins/extenderx/pricing).
@@ -242,6 +242,17 @@ Yes, with **ExtenderX Pro** — Cookie Consent and GDPR Notice features are incl
 10. **Content Protection** – Optional disable right click, copy, inspect, and image drag tools.
 
 == Changelog ==
+
+= 1.8.0 – July 14, 2026 =
+* New (Pro, Beta): Motion & Animations — a new dashboard tab with two site-wide engines. Site-Wide Animations applies one reveal style to your content across every page, with block-type targeting, stagger, and per-page / per-block overrides in the editor. Scroll-Linked Effects adds parallax, scroll-progress scrub, and sticky reveals. Includes import/export of your animation setup. This feature set is in beta — behavior and options may change in upcoming releases.
+* New: Seasonal Effects — 18 site-wide effects across Seasons, Holidays, Sales, and Ambient groups. Winter Snow, Autumn Leaves, and Falling Hearts are free; Spring Petals, Summer Bubbles, Christmas Lights, Fireworks, Halloween Bats, Ramadan Lanterns, Black Friday & Cyber Monday confetti, Weather, Particle Background, Fireflies, Twinkling Stars, Floating Emojis, Floating Shapes, Light Beams, and Mouse Trail are Pro.
+* New (Pro): Advanced seasonal controls — schedule effects by date range, target specific pages, and customize effect colors and themes.
+* New (Pro): Scroll to Bottom button — a one-click jump to the end of the page, with the same style presets, icons, positions, colors, behavior, and visibility targeting as the Back to Top button. Enable both and they stack neatly in the same corner without overlapping.
+* New (Pro): Custom Code power-ups — PHP snippets, conditional display logic, and snippet scheduling.
+* Improved: Every seasonal effect automatically honors visitors' "reduce motion" system preference.
+* Improved: Code snippets now live in a dedicated database table for faster, more reliable storage — existing snippets migrate automatically.
+* Improved: The Back to Top settings panel now powers both scroll buttons, so their customization options always stay in sync.
+* Performance: Settings storage is now split per module and no longer autoloads on every page, reducing memory use on the frontend and in the admin.
 
 = 1.7.1 – June 21, 2026 =
 * Improved: Expanded and clarified the plugin listing so the free site tools — dark mode, maintenance mode, coming soon page, announcement bar, insert headers & footers, and seasonal snow effects — are easier to discover.
@@ -391,6 +402,9 @@ Yes, with **ExtenderX Pro** — Cookie Consent and GDPR Notice features are incl
 * Initial Release: First official release of the plugin with core functionalities.
 
 == Upgrade Notice ==
+
+= 1.8.0 =
+Big feature release: 18 seasonal effects, the new Motion & Animations tab (Pro, beta), Scroll to Bottom button (Pro), PHP snippets with conditional logic & scheduling (Pro), plus faster snippet storage and lighter settings loading. Recommended for all users.
 
 = 1.7.1 =
 Listing and documentation update — easier discovery of the free site tools (dark mode, maintenance mode, announcement bar, snow effects, headers & footers) and a corrected free vs Pro feature breakdown. Recommended for all users.

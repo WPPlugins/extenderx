@@ -163,7 +163,11 @@ class Register {
             '@extenderx/extensions/editor',
             'extenderxEditorSettings',
             [
-                'gutenberg' => $this->get_gutenberg_settings(),
+                'gutenberg'   => $this->get_gutenberg_settings(),
+                // Pro state for editor-side gating (e.g. Motion preset/easing
+                // library). Mirrors the REST /pro-status used by the admin SPA.
+                'pro'         => ProFeatures::instance()->has_pro_license(),
+                'upgrade_url' => ProFeatures::instance()->get_upgrade_url('editor'),
             ]
         );
 

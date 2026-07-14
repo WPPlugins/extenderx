@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Block Animations, Scroll & Motion Effects by ExtenderX 1.7.1\n"
+"Project-Id-Version: Block Animations, Scroll & Motion Effects by ExtenderX 1.8.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/extenderx\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-06-21T03:45:54+00:00\n"
+"POT-Creation-Date: 2026-07-14T01:55:37+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: extenderx\n"
@@ -61,7 +61,7 @@ msgstr ""
 #: dist/admin/admin.js:2
 #: dist/extensions/editor.js:1
 #: packages/admin/src/index.js:214
-#: packages/extensions/src/index.js:55
+#: packages/extensions/src/index.js:57
 msgid "ExtenderX"
 msgstr ""
 
@@ -81,19 +81,19 @@ msgstr ""
 msgid "Maybe later"
 msgstr ""
 
-#: includes/Core/Settings.php:157
+#: includes/Core/Settings.php:172
 msgid "User don't have permissions to change options."
 msgstr ""
 
-#: includes/Core/Settings.php:170
+#: includes/Core/Settings.php:185
 msgid "User don't have permissions to view options."
 msgstr ""
 
-#: includes/Core/Settings.php:200
+#: includes/Core/Settings.php:215
 msgid "Settings updated successfully."
 msgstr ""
 
-#: includes/Core/Settings.php:205
+#: includes/Core/Settings.php:220
 msgid "Invalid settings data provided."
 msgstr ""
 
@@ -215,13 +215,17 @@ msgstr ""
 
 #: includes/Modules/SiteEnhancement/SiteModes/CookieConsent.php:173
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:623
-#: packages/admin/src/pages/PageGlobalEffects.js:1904
+#: packages/admin/src/pages/PageGlobalEffects.js:688
+#: packages/admin/src/pages/PageGlobalEffects.js:2232
 msgid "Marketing"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/UIEnhancements/BackToTop.php:268
+#: includes/Modules/SiteEnhancement/UIEnhancements/BackToTop.php:272
 msgid "Back to top"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/UIEnhancements/ScrollToBottom.php:280
+msgid "Scroll to bottom"
 msgstr ""
 
 #: dist/admin/admin.js:1
@@ -239,7 +243,7 @@ msgstr ""
 #: packages/admin/src/components/ProControlLock.js:114
 #: packages/admin/src/index.js:274
 #: packages/admin/src/pages/PageCustomCode.js:714
-#: packages/extensions/src/index.js:68
+#: packages/extensions/src/index.js:70
 msgid "Upgrade to Pro"
 msgstr ""
 
@@ -255,6 +259,7 @@ msgid "Available in Pro version"
 msgstr ""
 
 #: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:362
 #: packages/admin/src/components/VisibilityControls.js:68
 #: packages/admin/src/pages/PageCustomCode.js:1134
 msgid "Mobile"
@@ -365,25 +370,32 @@ msgid "Empty = visible to everyone."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:520
+#: packages/admin/src/components/BackToTopSettingsModal.js:53
+msgid "Back to Top"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/BackToTopSettingsModal.js:577
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:306
 msgid "Style Presets"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:663
+#: packages/admin/src/components/BackToTopSettingsModal.js:720
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:425
+#: packages/admin/src/pages/PageGlobalEffects.js:1744
+#: packages/admin/src/pages/PageGlobalEffects.js:1800
 msgid "Customize"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:682
+#: packages/admin/src/components/BackToTopSettingsModal.js:739
 msgid "Icon"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/extensions/editor.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:739
+#: packages/admin/src/components/BackToTopSettingsModal.js:790
 #: packages/admin/src/components/MarketingSettingsModal.js:350
 #: packages/admin/src/components/MarketingSettingsModal.js:453
 #: packages/admin/src/components/MarketingSettingsModal.js:542
@@ -396,21 +408,21 @@ msgid "Position"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:833
-#: packages/admin/src/components/EffectSettingsModals.js:676
+#: packages/admin/src/components/BackToTopSettingsModal.js:884
+#: packages/admin/src/components/EffectSettingsModals.js:579
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:190
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:518
 msgid "Colors"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:856
+#: packages/admin/src/components/BackToTopSettingsModal.js:907
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:538
 msgid "Reset All"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:864
+#: packages/admin/src/components/BackToTopSettingsModal.js:915
 #: packages/admin/src/components/MarketingSettingsModal.js:345
 #: packages/admin/src/components/MarketingSettingsModal.js:463
 #: packages/admin/src/components/MarketingSettingsModal.js:706
@@ -423,38 +435,38 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/extensions/editor.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:877
-#: packages/admin/src/components/BackToTopSettingsModal.js:1101
+#: packages/admin/src/components/BackToTopSettingsModal.js:928
+#: packages/admin/src/components/BackToTopSettingsModal.js:1152
 #: packages/extensions/src/tooltip/controls.js:68
 msgid "Hover"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:890
+#: packages/admin/src/components/BackToTopSettingsModal.js:941
 msgid "Icon Color"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:949
+#: packages/admin/src/components/BackToTopSettingsModal.js:1000
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:594
 #: packages/admin/src/components/ScrollspySettingsModal.js:252
 msgid "Reset to default"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1078
+#: packages/admin/src/components/BackToTopSettingsModal.js:1129
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:399
 msgid "Gradient Background"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1094
+#: packages/admin/src/components/BackToTopSettingsModal.js:1145
 #: packages/admin/src/components/MarketingSettingsModal.js:662
 msgid "Normal"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1151
+#: packages/admin/src/components/BackToTopSettingsModal.js:1202
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:434
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:758
 #: packages/admin/src/components/SeasonalEffectControls.js:608
@@ -463,7 +475,7 @@ msgid "Start"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1157
+#: packages/admin/src/components/BackToTopSettingsModal.js:1208
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:440
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:763
 #: packages/admin/src/components/SeasonalEffectControls.js:623
@@ -474,7 +486,7 @@ msgstr ""
 #: dist/admin/admin.js:1
 #: dist/extensions/editor.js:1
 #: dist/library/index.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1198
+#: packages/admin/src/components/BackToTopSettingsModal.js:1249
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:479
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:803
 #: packages/extensions/components/ResetButton/index.js:51
@@ -483,34 +495,34 @@ msgid "Reset"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1297
+#: packages/admin/src/components/BackToTopSettingsModal.js:1348
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:63
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:905
 msgid "Size & Shape"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1302
-#: packages/admin/src/components/EffectSettingsModals.js:1059
+#: packages/admin/src/components/BackToTopSettingsModal.js:1353
+#: packages/admin/src/components/EffectSettingsModals.js:962
 #: packages/admin/src/components/SeasonalEffectControls.js:102
 msgid "Size"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1311
+#: packages/admin/src/components/BackToTopSettingsModal.js:1362
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:919
 msgid "Radius"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1320
-#: packages/admin/src/components/EffectSettingsModals.js:374
+#: packages/admin/src/components/BackToTopSettingsModal.js:1371
+#: packages/admin/src/components/EffectSettingsModals.js:277
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:928
 msgid "Opacity"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1397
+#: packages/admin/src/components/BackToTopSettingsModal.js:1448
 #: packages/admin/src/components/MarketingSettingsModal.js:468
 #: packages/admin/src/components/ScrollspySettingsModal.js:116
 #: packages/admin/src/components/SiteModesSettingsModal.js:632
@@ -521,7 +533,7 @@ msgid "Behavior"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1402
+#: packages/admin/src/components/BackToTopSettingsModal.js:1453
 #: packages/admin/src/components/MarketingSettingsModal.js:491
 #: packages/admin/src/components/ScrollspySettingsModal.js:155
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:124
@@ -529,22 +541,22 @@ msgid "Scroll Offset"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1411
+#: packages/admin/src/components/BackToTopSettingsModal.js:1462
 msgid "Scroll Speed"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1469
+#: packages/admin/src/components/BackToTopSettingsModal.js:1520
 msgid "Hover Animation"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1478
+#: packages/admin/src/components/BackToTopSettingsModal.js:1529
 msgid "Lift Up"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1479
+#: packages/admin/src/components/BackToTopSettingsModal.js:1530
 #: packages/admin/src/components/MarketingSettingsModal.js:477
 #: packages/admin/src/components/MarketingSettingsModal.js:650
 #: packages/admin/src/components/PreloaderSettingsModal.js:204
@@ -553,19 +565,19 @@ msgid "Pulse"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1480
+#: packages/admin/src/components/BackToTopSettingsModal.js:1531
 msgid "Grow"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1481
-#: packages/admin/src/components/EffectSettingsModals.js:1050
+#: packages/admin/src/components/BackToTopSettingsModal.js:1532
+#: packages/admin/src/components/EffectSettingsModals.js:953
 #: packages/admin/src/components/MarketingSettingsModal.js:651
 msgid "Glow"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1482
+#: packages/admin/src/components/BackToTopSettingsModal.js:1533
 #: packages/admin/src/components/MarketingSettingsModal.js:411
 #: packages/admin/src/components/MarketingSettingsModal.js:476
 #: packages/admin/src/components/MarketingSettingsModal.js:766
@@ -576,7 +588,7 @@ msgid "None"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1504
+#: packages/admin/src/components/BackToTopSettingsModal.js:1555
 #: packages/admin/src/components/MarketingSettingsModal.js:288
 #: packages/admin/src/components/PreloaderSettingsModal.js:339
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:623
@@ -588,11 +600,6 @@ msgstr ""
 #: packages/admin/src/components/StickyFooterSettingsModal.js:662
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:734
 msgid "Visibility"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/components/BackToTopSettingsModal.js:1517
-msgid "Back to Top"
 msgstr ""
 
 #: dist/admin/admin.js:1
@@ -664,15 +671,15 @@ msgstr ""
 #: packages/admin/src/components/SkeletonLoaderSettingsModal.js:181
 #: packages/admin/src/components/StickyFooterSettingsModal.js:177
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:199
-#: packages/admin/src/pages/PageGlobalEffects.js:619
-#: packages/admin/src/pages/PageGlobalEffects.js:743
+#: packages/admin/src/pages/PageGlobalEffects.js:683
+#: packages/admin/src/pages/PageGlobalEffects.js:808
 #: packages/extensions/src/tooltip/controls.js:135
 msgid "Appearance"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/DarkModeSettingsModal.js:343
-#: packages/admin/src/components/EffectSettingsModals.js:860
+#: packages/admin/src/components/EffectSettingsModals.js:763
 #: packages/admin/src/components/PreloaderSettingsModal.js:246
 #: packages/admin/src/components/SkeletonLoaderSettingsModal.js:219
 #: packages/admin/src/components/StickyFooterSettingsModal.js:196
@@ -692,9 +699,10 @@ msgid "Text Color"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:200
-#: packages/admin/src/components/EffectSettingsModals.js:963
+#: packages/admin/src/components/EffectSettingsModals.js:103
+#: packages/admin/src/components/EffectSettingsModals.js:866
 #: packages/admin/src/components/MarketingSettingsModal.js:447
+#: packages/admin/src/components/SiteWideSettingsModal.js:116
 #: packages/admin/src/components/StickyFooterSettingsModal.js:460
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:482
 msgid "Style"
@@ -768,25 +776,26 @@ msgstr ""
 #: packages/admin/src/components/MarketingSettingsModal.js:402
 #: packages/admin/src/components/MarketingSettingsModal.js:643
 #: packages/admin/src/components/MarketingSettingsModal.js:757
+#: packages/admin/src/components/SiteWideSettingsModal.js:113
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:700
 msgid "Animation"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:710
+#: packages/admin/src/constants/motion.js:199
 msgid "Slide Down"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:113
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:712
 msgid "Fade In"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:747
-#: packages/admin/src/pages/PageGlobalEffects.js:1038
-#: packages/admin/src/pages/PageGlobalEffects.js:1061
+#: packages/admin/src/pages/PageGlobalEffects.js:1172
+#: packages/admin/src/pages/PageGlobalEffects.js:1195
 msgid "Sticky Header"
 msgstr ""
 
@@ -872,8 +881,8 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:636
-#: packages/admin/src/pages/PageGlobalEffects.js:1245
-#: packages/admin/src/pages/PageGlobalEffects.js:1271
+#: packages/admin/src/pages/PageGlobalEffects.js:1379
+#: packages/admin/src/pages/PageGlobalEffects.js:1405
 msgid "Scrollbar Styler"
 msgstr ""
 
@@ -954,16 +963,19 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SmoothScrollingSettingsModal.js:263
+#: packages/admin/src/constants/motion.js:104
 msgid "Linear"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SmoothScrollingSettingsModal.js:264
+#: packages/admin/src/constants/motion.js:106
 msgid "Ease In"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SmoothScrollingSettingsModal.js:265
+#: packages/admin/src/constants/motion.js:107
 msgid "Ease Out"
 msgstr ""
 
@@ -1021,8 +1033,8 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SmoothScrollingSettingsModal.js:364
-#: packages/admin/src/pages/PageGlobalEffects.js:1324
-#: packages/admin/src/pages/PageGlobalEffects.js:1350
+#: packages/admin/src/pages/PageGlobalEffects.js:1458
+#: packages/admin/src/pages/PageGlobalEffects.js:1484
 msgid "Smooth Scrolling"
 msgstr ""
 
@@ -1079,8 +1091,8 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/ScrollspySettingsModal.js:386
-#: packages/admin/src/pages/PageGlobalEffects.js:1393
-#: packages/admin/src/pages/PageGlobalEffects.js:1421
+#: packages/admin/src/pages/PageGlobalEffects.js:1527
+#: packages/admin/src/pages/PageGlobalEffects.js:1555
 msgid "Scrollspy"
 msgstr ""
 
@@ -1162,6 +1174,7 @@ msgid "Add a large image placeholder"
 msgstr ""
 
 #: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:172
 #: packages/admin/src/components/SkeletonLoaderSettingsModal.js:297
 msgid "Timing"
 msgstr ""
@@ -1262,9 +1275,9 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/PreloaderSettingsModal.js:349
-#: packages/admin/src/pages/PageGlobalEffects.js:903
-#: packages/admin/src/pages/PageGlobalEffects.js:919
-#: packages/admin/src/pages/PageGlobalEffects.js:927
+#: packages/admin/src/pages/PageGlobalEffects.js:968
+#: packages/admin/src/pages/PageGlobalEffects.js:984
+#: packages/admin/src/pages/PageGlobalEffects.js:992
 msgid "Preloader"
 msgstr ""
 
@@ -1443,6 +1456,7 @@ msgstr ""
 #: dist/extensions/editor.js:1
 #: packages/admin/src/components/MarketingSettingsModal.js:410
 #: packages/admin/src/components/MarketingSettingsModal.js:765
+#: packages/admin/src/constants/motion.js:192
 #: packages/extensions/src/tooltip/controls.js:57
 msgid "Fade"
 msgstr ""
@@ -1459,7 +1473,7 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/MarketingSettingsModal.js:430
-#: packages/admin/src/pages/PageGlobalEffects.js:1911
+#: packages/admin/src/pages/PageGlobalEffects.js:2239
 msgid "Announcement Bar"
 msgstr ""
 
@@ -1739,14 +1753,15 @@ msgid "Pulse Color"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:234
-#: packages/admin/src/components/EffectSettingsModals.js:286
-#: packages/admin/src/components/EffectSettingsModals.js:473
-#: packages/admin/src/components/EffectSettingsModals.js:512
-#: packages/admin/src/components/EffectSettingsModals.js:575
-#: packages/admin/src/components/EffectSettingsModals.js:642
-#: packages/admin/src/components/EffectSettingsModals.js:989
+#: packages/admin/src/components/EffectSettingsModals.js:137
+#: packages/admin/src/components/EffectSettingsModals.js:189
+#: packages/admin/src/components/EffectSettingsModals.js:376
+#: packages/admin/src/components/EffectSettingsModals.js:415
+#: packages/admin/src/components/EffectSettingsModals.js:478
+#: packages/admin/src/components/EffectSettingsModals.js:545
+#: packages/admin/src/components/EffectSettingsModals.js:892
 #: packages/admin/src/components/MarketingSettingsModal.js:633
+#: packages/admin/src/components/ScrollEffectsSettingsModal.js:44
 #: packages/admin/src/components/SeasonalEffectControls.js:82
 msgid "Intensity"
 msgstr ""
@@ -1762,12 +1777,12 @@ msgid "Ripple"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:258
-#: packages/admin/src/components/EffectSettingsModals.js:311
-#: packages/admin/src/components/EffectSettingsModals.js:491
-#: packages/admin/src/components/EffectSettingsModals.js:530
-#: packages/admin/src/components/EffectSettingsModals.js:723
-#: packages/admin/src/components/EffectSettingsModals.js:939
+#: packages/admin/src/components/EffectSettingsModals.js:161
+#: packages/admin/src/components/EffectSettingsModals.js:214
+#: packages/admin/src/components/EffectSettingsModals.js:394
+#: packages/admin/src/components/EffectSettingsModals.js:433
+#: packages/admin/src/components/EffectSettingsModals.js:626
+#: packages/admin/src/components/EffectSettingsModals.js:842
 #: packages/admin/src/components/MarketingSettingsModal.js:658
 #: packages/admin/src/components/SeasonalEffectControls.js:92
 msgid "Speed"
@@ -2144,7 +2159,7 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SiteModesSettingsModal.js:523
-#: packages/admin/src/pages/PageGlobalEffects.js:2021
+#: packages/admin/src/pages/PageGlobalEffects.js:2349
 msgid "Age Verification"
 msgstr ""
 
@@ -2228,7 +2243,7 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SiteModesSettingsModal.js:588
-#: packages/admin/src/pages/PageGlobalEffects.js:2031
+#: packages/admin/src/pages/PageGlobalEffects.js:2359
 msgid "Cookie Consent"
 msgstr ""
 
@@ -2254,7 +2269,7 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SiteModesSettingsModal.js:636
-#: packages/admin/src/pages/PageGlobalEffects.js:2041
+#: packages/admin/src/pages/PageGlobalEffects.js:2369
 msgid "GDPR Notice"
 msgstr ""
 
@@ -2350,7 +2365,7 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SiteModesSettingsModal.js:700
-#: packages/admin/src/pages/PageGlobalEffects.js:2051
+#: packages/admin/src/pages/PageGlobalEffects.js:2379
 msgid "Exit Intent"
 msgstr ""
 
@@ -2380,345 +2395,311 @@ msgid "Custom"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/extensions/editor.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:103
-#: packages/extensions/src/tooltip/controls.js:186
-msgid "Animation Type"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:114
-msgid "Slide Up"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:115
-msgid "Zoom In"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:116
-msgid "Bounce In"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:128
-msgid "Duration (ms)"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: dist/extensions/editor.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:153
-#: packages/extensions/src/tooltip/controls.js:214
-msgid "Delay (ms)"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:174
-msgid "Disable on Mobile"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:216
+#: packages/admin/src/components/EffectSettingsModals.js:119
 #: packages/admin/src/components/SeasonalEffectControls.js:139
 msgid "Classic"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:217
+#: packages/admin/src/components/EffectSettingsModals.js:120
 #: packages/admin/src/components/SeasonalEffectControls.js:140
 msgid "Modern"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:218
+#: packages/admin/src/components/EffectSettingsModals.js:121
 #: packages/admin/src/components/SeasonalEffectControls.js:141
 msgid "Colorful"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:332
+#: packages/admin/src/components/EffectSettingsModals.js:235
 msgid "Temperature"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:398
+#: packages/admin/src/components/EffectSettingsModals.js:301
 msgid "Blur Amount"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:424
+#: packages/admin/src/components/EffectSettingsModals.js:327
 msgid "Timeout (seconds)"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:450
+#: packages/admin/src/components/EffectSettingsModals.js:353
 msgid "Sensitivity"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:554
+#: packages/admin/src/components/EffectSettingsModals.js:457
 msgid "Effect Type"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:568
+#: packages/admin/src/components/EffectSettingsModals.js:471
 #: packages/admin/src/components/SeasonalEffectControls.js:182
-#: packages/admin/src/pages/PageGlobalEffects.js:129
+#: packages/admin/src/pages/PageGlobalEffects.js:131
 msgid "Rain"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:569
+#: packages/admin/src/components/EffectSettingsModals.js:472
 msgid "Fog"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:570
+#: packages/admin/src/components/EffectSettingsModals.js:473
 msgid "Storm"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:571
+#: packages/admin/src/components/EffectSettingsModals.js:474
 #: packages/admin/src/components/SeasonalEffectControls.js:183
 msgid "Snow"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:591
+#: packages/admin/src/components/EffectSettingsModals.js:494
 msgid "Apply to"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:605
+#: packages/admin/src/components/EffectSettingsModals.js:508
 msgid "Entire Site"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:606
+#: packages/admin/src/components/EffectSettingsModals.js:509
 msgid "Home Page"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:608
+#: packages/admin/src/components/EffectSettingsModals.js:511
 msgid "Selected Pages"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:618
+#: packages/admin/src/components/EffectSettingsModals.js:521
 #: packages/admin/src/components/SeasonalEffectControls.js:248
 msgid "Emoji"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:659
+#: packages/admin/src/components/EffectSettingsModals.js:562
 msgid "Frequency"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:691
-#: packages/admin/src/components/EffectSettingsModals.js:813
+#: packages/admin/src/components/EffectSettingsModals.js:594
+#: packages/admin/src/components/EffectSettingsModals.js:716
 msgid "Multi-color"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:692
+#: packages/admin/src/components/EffectSettingsModals.js:595
 msgid "Red & Gold"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:693
+#: packages/admin/src/components/EffectSettingsModals.js:596
 msgid "Blue & Silver"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:694
-#: packages/admin/src/components/EffectSettingsModals.js:1090
+#: packages/admin/src/components/EffectSettingsModals.js:597
+#: packages/admin/src/components/EffectSettingsModals.js:993
 #: packages/admin/src/components/SeasonalEffectControls.js:308
 msgid "Rainbow"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:705
+#: packages/admin/src/components/EffectSettingsModals.js:608
 #: packages/admin/src/components/SeasonalEffectControls.js:113
 msgid "Particle Count"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:739
+#: packages/admin/src/components/EffectSettingsModals.js:642
 msgid "Connection Lines"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:762
-#: packages/admin/src/components/EffectSettingsModals.js:920
+#: packages/admin/src/components/EffectSettingsModals.js:665
+#: packages/admin/src/components/EffectSettingsModals.js:823
 msgid "Count"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:780
+#: packages/admin/src/components/EffectSettingsModals.js:683
 #: packages/admin/src/components/SeasonalEffectControls.js:220
 msgid "Glow Intensity"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:795
-#: packages/admin/src/components/EffectSettingsModals.js:1006
-#: packages/admin/src/components/EffectSettingsModals.js:1075
+#: packages/admin/src/components/EffectSettingsModals.js:698
+#: packages/admin/src/components/EffectSettingsModals.js:909
+#: packages/admin/src/components/EffectSettingsModals.js:978
 msgid "Color"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:810
+#: packages/admin/src/components/EffectSettingsModals.js:713
 #: packages/admin/src/components/SeasonalEffectControls.js:209
 msgid "Yellow"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:811
+#: packages/admin/src/components/EffectSettingsModals.js:714
 #: packages/admin/src/components/SeasonalEffectControls.js:210
 #: packages/admin/src/components/SeasonalEffectControls.js:310
 msgid "Green"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:812
-#: packages/admin/src/components/EffectSettingsModals.js:1091
+#: packages/admin/src/components/EffectSettingsModals.js:715
+#: packages/admin/src/components/EffectSettingsModals.js:994
 #: packages/admin/src/components/SeasonalEffectControls.js:211
 #: packages/admin/src/components/SeasonalEffectControls.js:309
 msgid "Blue"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:824
+#: packages/admin/src/components/EffectSettingsModals.js:727
 msgid "Star Count"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:843
+#: packages/admin/src/components/EffectSettingsModals.js:746
 msgid "Twinkle Speed"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:876
+#: packages/admin/src/components/EffectSettingsModals.js:779
 #: packages/admin/src/components/SeasonalEffectControls.js:236
 msgid "Dark Sky"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:877
+#: packages/admin/src/components/EffectSettingsModals.js:780
 msgid "Twilight"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:879
+#: packages/admin/src/components/EffectSettingsModals.js:782
 #: packages/admin/src/components/SeasonalEffectControls.js:237
 msgid "Transparent"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:891
+#: packages/admin/src/components/EffectSettingsModals.js:794
 msgid "Shape Type"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:907
+#: packages/admin/src/components/EffectSettingsModals.js:810
 msgid "Mixed Shapes"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:909
+#: packages/admin/src/components/EffectSettingsModals.js:812
 msgid "Circles Only"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:912
+#: packages/admin/src/components/EffectSettingsModals.js:815
 msgid "Squares Only"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:915
+#: packages/admin/src/components/EffectSettingsModals.js:818
 msgid "Triangles Only"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:979
+#: packages/admin/src/components/EffectSettingsModals.js:882
 #: packages/admin/src/components/SeasonalEffectControls.js:279
 msgid "Spotlight"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:981
+#: packages/admin/src/components/EffectSettingsModals.js:884
 #: packages/admin/src/components/SeasonalEffectControls.js:60
-#: packages/admin/src/pages/PageGlobalEffects.js:195
+#: packages/admin/src/pages/PageGlobalEffects.js:197
 msgid "Light Beams"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:982
+#: packages/admin/src/components/EffectSettingsModals.js:885
 #: packages/admin/src/components/SeasonalEffectControls.js:281
 msgid "Sun Rays"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:984
+#: packages/admin/src/components/EffectSettingsModals.js:887
 #: packages/admin/src/components/SeasonalEffectControls.js:282
 msgid "Searchlight"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1021
+#: packages/admin/src/components/EffectSettingsModals.js:924
 #: packages/admin/src/components/SeasonalEffectControls.js:291
 msgid "White"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1022
+#: packages/admin/src/components/EffectSettingsModals.js:925
 #: packages/admin/src/components/SeasonalEffectControls.js:156
 #: packages/admin/src/components/SeasonalEffectControls.js:292
 msgid "Warm"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1023
+#: packages/admin/src/components/EffectSettingsModals.js:926
 #: packages/admin/src/components/SeasonalEffectControls.js:157
 #: packages/admin/src/components/SeasonalEffectControls.js:293
 msgid "Cool"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1024
+#: packages/admin/src/components/EffectSettingsModals.js:927
 msgid "Colored"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1035
+#: packages/admin/src/components/EffectSettingsModals.js:938
 msgid "Trail Style"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1052
+#: packages/admin/src/components/EffectSettingsModals.js:955
 msgid "Particles"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1054
+#: packages/admin/src/components/EffectSettingsModals.js:957
 msgid "Line Trail"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1055
+#: packages/admin/src/components/EffectSettingsModals.js:958
 msgid "Sparkle"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1092
+#: packages/admin/src/components/EffectSettingsModals.js:995
 msgid "Purple"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/EffectSettingsModals.js:1093
+#: packages/admin/src/components/EffectSettingsModals.js:996
 msgid "Gold"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/EffectSettingsModals.js:1022
+msgid "Scroll to Bottom"
 msgstr ""
 
 #: dist/admin/admin.js:1
@@ -3040,7 +3021,358 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/EffectPreview.js:172
+#: packages/admin/src/components/SiteWidePreview.js:98
 msgid "Live preview"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWidePreview.js:106
+msgid "Replay"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWidePreview.js:111
+msgid "Sample"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:189
+msgid "Light (smooth)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:190
+msgid "Professional (smooth)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:191
+msgid "Crazy (smooth)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:193
+msgid "Fade Up"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:194
+msgid "Fade Down"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:195
+msgid "Fade + Scale"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:196
+msgid "Fade Left"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:197
+msgid "Fade Right"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:198
+msgid "Slide Up"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:200
+msgid "Slide Left"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:201
+msgid "Slide Right"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:81
+#: packages/admin/src/constants/motion.js:202
+msgid "Scale In"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:203
+msgid "Zoom In"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:88
+#: packages/admin/src/constants/motion.js:204
+msgid "Flip X"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:87
+#: packages/admin/src/constants/motion.js:205
+msgid "Flip Y"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:206
+msgid "Rotate In"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:105
+msgid "Ease"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:108
+msgid "Ease In Out"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:109
+msgid "Ease Out Quad"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:110
+msgid "Smooth (Expo Out)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:111
+msgid "Bouncy (Overshoot)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:112
+msgid "Ease Out Back (Pro)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:113
+msgid "Ease In Out Back (Pro)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:114
+msgid "Ease Out Bounce (Pro)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:115
+msgid "Ease Out Expo (Pro)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:116
+msgid "Ease Out Quint (Pro)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:126
+msgid "(Pro)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:132
+msgid "Light, Professional & Crazy are smooth, ready-made packs — 7 styles free; unlock the full library with Pro."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:141
+msgid "Easing"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:158
+msgid "Distance"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: dist/extensions/editor.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:176
+#: packages/extensions/src/entrance/controls.js:395
+#: packages/extensions/src/floating/controls.js:294
+#: packages/extensions/src/floating/controls.js:536
+#: packages/extensions/src/floating/controls.js:780
+msgid "Duration"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:190
+msgid "Base delay"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: dist/extensions/editor.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:205
+#: packages/extensions/src/tooltip/controls.js:193
+msgid "Trigger"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:209
+msgid "Visibility threshold"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:223
+msgid "Viewport offset (px)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:242
+msgid "Start the reveal this many pixels before the element enters view."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:253
+msgid "What to animate"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:261
+msgid "All content (recommended)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:264
+msgid "Specific blocks only"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:269
+msgid "Only the block types you check below will animate."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:270
+msgid "Automatically animates your content — headings, images, paragraphs, lists and more — on any theme, and leaves the header, footer, menus and sidebars alone."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:217
+msgid "Images"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:218
+msgid "Headings"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:219
+msgid "Paragraphs"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:220
+msgid "Columns"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:221
+msgid "Groups"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:222
+msgid "Covers"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:223
+msgid "Media & Text"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:224
+msgid "Galleries"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:225
+msgid "Buttons"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/constants/motion.js:226
+msgid "Lists"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:295
+msgid "Custom CSS selectors"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:318
+msgid "Sequencing & behavior"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:329
+msgid "Stagger"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:340
+msgid "Cascade siblings revealed together. 0 = all at once."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:349
+msgid "Replay on re-enter"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:366
+msgid "Enable on mobile"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:377
+msgid "Reduce motion on small screens"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/SiteWideSettingsModal.js:389
+msgid "Shorter distance and faster timing on phones."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/ScrollEffectsSettingsModal.js:27
+msgid "Effect type"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/ScrollEffectsSettingsModal.js:34
+msgid "Parallax"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/ScrollEffectsSettingsModal.js:36
+msgid "Scroll scrub (fade + rise)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/ScrollEffectsSettingsModal.js:38
+msgid "Sticky reveal"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/ScrollEffectsSettingsModal.js:59
+msgid "Desktop only"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/ScrollEffectsSettingsModal.js:69
+msgid "Target CSS selectors"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/ScrollEffectsSettingsModal.js:77
+msgid "Comma-separated. The scroll effect applies to these elements."
 msgstr ""
 
 #: dist/admin/admin.js:1
@@ -3060,13 +3392,13 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:43
-#: packages/admin/src/pages/PageGlobalEffects.js:57
+#: packages/admin/src/pages/PageGlobalEffects.js:59
 msgid "Winter Snow"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:44
-#: packages/admin/src/pages/PageGlobalEffects.js:72
+#: packages/admin/src/pages/PageGlobalEffects.js:74
 msgid "Spring Petals"
 msgstr ""
 
@@ -3077,91 +3409,91 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:46
-#: packages/admin/src/pages/PageGlobalEffects.js:138
+#: packages/admin/src/pages/PageGlobalEffects.js:140
 msgid "Black Friday"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:47
-#: packages/admin/src/pages/PageGlobalEffects.js:146
+#: packages/admin/src/pages/PageGlobalEffects.js:148
 msgid "Cyber Monday"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:48
-#: packages/admin/src/pages/PageGlobalEffects.js:64
+#: packages/admin/src/pages/PageGlobalEffects.js:66
 msgid "Autumn Leaves"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:49
-#: packages/admin/src/pages/PageGlobalEffects.js:88
+#: packages/admin/src/pages/PageGlobalEffects.js:90
 msgid "Falling Hearts"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:50
-#: packages/admin/src/pages/PageGlobalEffects.js:96
+#: packages/admin/src/pages/PageGlobalEffects.js:98
 msgid "Christmas Lights"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:51
-#: packages/admin/src/pages/PageGlobalEffects.js:104
+#: packages/admin/src/pages/PageGlobalEffects.js:106
 msgid "Halloween Bats"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:52
-#: packages/admin/src/pages/PageGlobalEffects.js:112
+#: packages/admin/src/pages/PageGlobalEffects.js:114
 msgid "Fireworks"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:53
-#: packages/admin/src/pages/PageGlobalEffects.js:120
+#: packages/admin/src/pages/PageGlobalEffects.js:122
 msgid "Ramadan Lanterns"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:54
-#: packages/admin/src/pages/PageGlobalEffects.js:212
+#: packages/admin/src/pages/PageGlobalEffects.js:214
 msgid "Weather"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:55
-#: packages/admin/src/pages/PageGlobalEffects.js:155
+#: packages/admin/src/pages/PageGlobalEffects.js:157
 msgid "Particle Background"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:56
-#: packages/admin/src/pages/PageGlobalEffects.js:163
+#: packages/admin/src/pages/PageGlobalEffects.js:165
 msgid "Fireflies"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:57
-#: packages/admin/src/pages/PageGlobalEffects.js:171
+#: packages/admin/src/pages/PageGlobalEffects.js:173
 msgid "Twinkling Stars"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:58
-#: packages/admin/src/pages/PageGlobalEffects.js:179
+#: packages/admin/src/pages/PageGlobalEffects.js:181
 msgid "Floating Emojis"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:59
-#: packages/admin/src/pages/PageGlobalEffects.js:187
+#: packages/admin/src/pages/PageGlobalEffects.js:189
 msgid "Floating Shapes"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SeasonalEffectControls.js:61
-#: packages/admin/src/pages/PageGlobalEffects.js:203
+#: packages/admin/src/pages/PageGlobalEffects.js:205
 msgid "Mouse Trail"
 msgstr ""
 
@@ -3332,167 +3664,197 @@ msgid "Pick date"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/FeatureSettingsModal.js:101
+#: packages/admin/src/components/FeatureSettingsModal.js:103
 msgid "Unsaved Changes"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/FeatureSettingsModal.js:102
+#: packages/admin/src/components/FeatureSettingsModal.js:104
 msgid "You have unsaved changes. Are you sure you want to discard them?"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/FeatureSettingsModal.js:106
+#: packages/admin/src/components/FeatureSettingsModal.js:108
 msgid "Discard"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/FeatureSettingsModal.js:107
+#: packages/admin/src/components/FeatureSettingsModal.js:109
 msgid "Keep Editing"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/FeatureSettingsModal.js:175
+#: packages/admin/src/components/FeatureSettingsModal.js:177
 msgid "Edited"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
-#: packages/admin/src/components/FeatureSettingsModal.js:243
+#: packages/admin/src/components/FeatureSettingsModal.js:263
 #: packages/admin/src/pages/PageCustomCode.js:1023
-#: packages/admin/src/pages/PageGlobalEffects.js:652
+#: packages/admin/src/pages/PageGlobalEffects.js:717
 msgid "Cancel"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
-#: packages/admin/src/components/FeatureSettingsModal.js:257
+#: packages/admin/src/components/FeatureSettingsModal.js:277
 #: packages/admin/src/pages/PageCustomCode.js:1037
 msgid "Saving…"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/FeatureSettingsModal.js:258
+#: packages/admin/src/components/FeatureSettingsModal.js:278
 msgid "Save Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:58
+#: packages/admin/src/components/MotionImportExport.js:78
+msgid "Import / Export"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/MotionImportExport.js:82
+msgid "Back up your Motion configuration or move it between sites"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/MotionImportExport.js:91
+msgid "Export"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/MotionImportExport.js:94
+msgid "Import"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/MotionImportExport.js:57
+msgid "Motion configuration imported"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/MotionImportExport.js:63
+msgid "Invalid configuration file"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:60
 msgid "Gentle falling snowflakes across your site"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:65
+#: packages/admin/src/pages/PageGlobalEffects.js:67
 msgid "Leaves drifting down the page"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:73
+#: packages/admin/src/pages/PageGlobalEffects.js:75
 msgid "Soft blossom petals drifting down"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:80
+#: packages/admin/src/pages/PageGlobalEffects.js:82
 msgid "Summer Bubbles"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:81
+#: packages/admin/src/pages/PageGlobalEffects.js:83
 msgid "Light bubbles floating upward"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:89
+#: packages/admin/src/pages/PageGlobalEffects.js:91
 msgid "Hearts floating down — perfect for Valentine's"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:97
+#: packages/admin/src/pages/PageGlobalEffects.js:99
 msgid "Festive string lights along your site"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:105
+#: packages/admin/src/pages/PageGlobalEffects.js:107
 msgid "Bats fluttering across the screen"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:113
+#: packages/admin/src/pages/PageGlobalEffects.js:115
 msgid "Celebratory bursts — great for New Year"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:121
+#: packages/admin/src/pages/PageGlobalEffects.js:123
 msgid "Floating lanterns for Ramadan"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:130
+#: packages/admin/src/pages/PageGlobalEffects.js:132
 msgid "Falling rain across your site"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:139
+#: packages/admin/src/pages/PageGlobalEffects.js:141
 msgid "Bold confetti burst for your big sale"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:147
+#: packages/admin/src/pages/PageGlobalEffects.js:149
 msgid "Neon confetti for online deals"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:156
+#: packages/admin/src/pages/PageGlobalEffects.js:158
 msgid "Connected floating particles"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:164
+#: packages/admin/src/pages/PageGlobalEffects.js:166
 msgid "Soft glowing fireflies"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:172
+#: packages/admin/src/pages/PageGlobalEffects.js:174
 msgid "A gentle twinkling starfield"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:180
+#: packages/admin/src/pages/PageGlobalEffects.js:182
 msgid "Your chosen emoji drifting upward"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:188
+#: packages/admin/src/pages/PageGlobalEffects.js:190
 msgid "Gentle geometric shapes"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:196
+#: packages/admin/src/pages/PageGlobalEffects.js:198
 msgid "Soft moving light beams"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:204
+#: packages/admin/src/pages/PageGlobalEffects.js:206
 msgid "Particles that follow the cursor"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:210
+#: packages/admin/src/pages/PageGlobalEffects.js:212
 msgid "Seasons"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:211
+#: packages/admin/src/pages/PageGlobalEffects.js:213
 msgid "Holidays"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:213
+#: packages/admin/src/pages/PageGlobalEffects.js:215
 msgid "Sales Events"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:214
+#: packages/admin/src/pages/PageGlobalEffects.js:216
 msgid "Ambient & Decorative"
 msgstr ""
 
@@ -3715,14 +4077,14 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/pages/PageDashboard.js:41
-#: packages/admin/src/pages/PageGlobalEffects.js:260
+#: packages/admin/src/pages/PageGlobalEffects.js:262
 #: packages/admin/src/pages/PageGutenberg.js:40
 msgid "Failed to save settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/pages/PageDashboard.js:49
-#: packages/admin/src/pages/PageGlobalEffects.js:268
+#: packages/admin/src/pages/PageGlobalEffects.js:270
 #: packages/admin/src/pages/PageGutenberg.js:48
 msgid "Settings saved successfully!"
 msgstr ""
@@ -3730,7 +4092,7 @@ msgstr ""
 #: dist/admin/admin.js:1
 #: packages/admin/src/pages/index.js:57
 #: packages/admin/src/pages/PageDashboard.js:113
-#: packages/admin/src/pages/PageGlobalEffects.js:2142
+#: packages/admin/src/pages/PageGlobalEffects.js:2470
 msgid "Site Enhancements"
 msgstr ""
 
@@ -3820,357 +4182,440 @@ msgid "Main dashboard overview"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:769
-#: packages/admin/src/pages/PageGlobalEffects.js:792
+#: packages/admin/src/pages/PageGlobalEffects.js:834
+#: packages/admin/src/pages/PageGlobalEffects.js:857
 msgid "Dark Mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:771
+#: packages/admin/src/pages/PageGlobalEffects.js:836
 msgid "Enable dark mode theme for your website"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:784
+#: packages/admin/src/pages/PageGlobalEffects.js:849
 msgid "Dark Mode Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:829
-#: packages/admin/src/pages/PageGlobalEffects.js:852
-#: packages/admin/src/pages/PageGlobalEffects.js:860
+#: packages/admin/src/pages/PageGlobalEffects.js:894
+#: packages/admin/src/pages/PageGlobalEffects.js:917
+#: packages/admin/src/pages/PageGlobalEffects.js:925
 msgid "Skeleton Loading Screen"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:833
+#: packages/admin/src/pages/PageGlobalEffects.js:898
 msgid "Show skeleton loader while content loads"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:906
+#: packages/admin/src/pages/PageGlobalEffects.js:971
 msgid "Display preloader animation"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:620
-#: packages/admin/src/pages/PageGlobalEffects.js:952
+#: packages/admin/src/pages/PageGlobalEffects.js:684
+#: packages/admin/src/pages/PageGlobalEffects.js:1017
 msgid "UI Enhancements"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:973
-#: packages/admin/src/pages/PageGlobalEffects.js:996
+#: packages/admin/src/pages/PageGlobalEffects.js:1038
+#: packages/admin/src/pages/PageGlobalEffects.js:1061
 msgid "Back to Top Button"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:974
+#: packages/admin/src/pages/PageGlobalEffects.js:1039
 msgid "Scroll to top button"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:988
+#: packages/admin/src/pages/PageGlobalEffects.js:1053
 msgid "Back to Top Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1039
+#: packages/admin/src/pages/PageGlobalEffects.js:1097
+#: packages/admin/src/pages/PageGlobalEffects.js:1123
+msgid "Scroll to Bottom Button"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1100
+msgid "Scroll to bottom button"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1115
+msgid "Scroll to Bottom Settings"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1173
 msgid "Keep header fixed on scroll"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1053
+#: packages/admin/src/pages/PageGlobalEffects.js:1187
 msgid "Sticky Header Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1133
-#: packages/admin/src/pages/PageGlobalEffects.js:1156
+#: packages/admin/src/pages/PageGlobalEffects.js:1267
+#: packages/admin/src/pages/PageGlobalEffects.js:1290
 msgid "Sticky Footer Bar"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1134
+#: packages/admin/src/pages/PageGlobalEffects.js:1268
 msgid "Fixed footer at bottom"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1148
+#: packages/admin/src/pages/PageGlobalEffects.js:1282
 msgid "Sticky Footer Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1248
+#: packages/admin/src/pages/PageGlobalEffects.js:1382
 msgid "Customize scrollbar appearance"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1263
+#: packages/admin/src/pages/PageGlobalEffects.js:1397
 msgid "Scrollbar Styler Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1327
+#: packages/admin/src/pages/PageGlobalEffects.js:1461
 msgid "Enable smooth scroll behavior"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1342
+#: packages/admin/src/pages/PageGlobalEffects.js:1476
 msgid "Smooth Scrolling Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1395
+#: packages/admin/src/pages/PageGlobalEffects.js:1529
 msgid "Highlight navigation links as you scroll through page sections"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1413
+#: packages/admin/src/pages/PageGlobalEffects.js:1547
 msgid "Scrollspy Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1467
-#: packages/admin/src/pages/PageGlobalEffects.js:1490
+#: packages/admin/src/pages/PageGlobalEffects.js:1601
+#: packages/admin/src/pages/PageGlobalEffects.js:1624
 msgid "Scroll Progress Bar"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1468
+#: packages/admin/src/pages/PageGlobalEffects.js:1602
 msgid "Visual scroll progress indicator"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1482
+#: packages/admin/src/pages/PageGlobalEffects.js:1616
 msgid "Scroll Progress Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:621
-#: packages/admin/src/pages/PageGlobalEffects.js:1510
+#: dist/extensions/editor.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:685
+#: packages/admin/src/pages/PageGlobalEffects.js:1646
+#: packages/extensions/src/page-control/index.js:40
+msgid "Motion & Animations"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1648
+msgid "Beta"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1658
+msgid "How Motion & Animations works (Beta)"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1661
+msgid "Turn on an animation below, then click Customize to choose the effect and which content it applies to. It runs automatically across your site."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1666
+msgid "To switch animations off for one page or block, use the controls in the block editor (page sidebar, or a block's settings)."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1671
+msgid "Motion & Animations is currently in beta — behavior and options may change in upcoming releases."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1689
+#: packages/admin/src/pages/PageGlobalEffects.js:1739
+#: packages/admin/src/pages/PageGlobalEffects.js:1748
+msgid "Site-Wide Animations"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1691
+msgid "Set one reveal style once — it applies smoothly to your content across every page"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1725
+msgid "block types"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1726
+msgid "All content"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1773
+#: packages/admin/src/pages/PageGlobalEffects.js:1795
+#: packages/admin/src/pages/PageGlobalEffects.js:1804
+msgid "Scroll-Linked Effects"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:1777
+msgid "Parallax, scroll-progress scrub and sticky reveals"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/pages/PageGlobalEffects.js:686
+#: packages/admin/src/pages/PageGlobalEffects.js:1838
 msgid "Seasonal Effects"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1553
+#: packages/admin/src/pages/PageGlobalEffects.js:1881
 msgid "Configure"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1563
+#: packages/admin/src/pages/PageGlobalEffects.js:1891
 msgid "Pro feature"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:622
-#: packages/admin/src/pages/PageGlobalEffects.js:1594
+#: packages/admin/src/pages/PageGlobalEffects.js:687
+#: packages/admin/src/pages/PageGlobalEffects.js:1922
 msgid "Utility & Protection"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1619
-#: packages/admin/src/pages/PageGlobalEffects.js:1624
+#: packages/admin/src/pages/PageGlobalEffects.js:1947
+#: packages/admin/src/pages/PageGlobalEffects.js:1952
 msgid "Disable Right Click"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1620
+#: packages/admin/src/pages/PageGlobalEffects.js:1948
 msgid "Prevent right-click context menu"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1662
-#: packages/admin/src/pages/PageGlobalEffects.js:1667
+#: packages/admin/src/pages/PageGlobalEffects.js:1990
+#: packages/admin/src/pages/PageGlobalEffects.js:1995
 msgid "Disable Copy"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1663
+#: packages/admin/src/pages/PageGlobalEffects.js:1991
 msgid "Prevent text copying"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1754
-#: packages/admin/src/pages/PageGlobalEffects.js:1759
+#: packages/admin/src/pages/PageGlobalEffects.js:2082
+#: packages/admin/src/pages/PageGlobalEffects.js:2087
 msgid "Disable Inspect"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1755
+#: packages/admin/src/pages/PageGlobalEffects.js:2083
 msgid "Disable developer tools"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1816
-#: packages/admin/src/pages/PageGlobalEffects.js:1821
+#: packages/admin/src/pages/PageGlobalEffects.js:2144
+#: packages/admin/src/pages/PageGlobalEffects.js:2149
 msgid "Disable Image Drag"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1817
+#: packages/admin/src/pages/PageGlobalEffects.js:2145
 msgid "Prevent image dragging"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1875
-#: packages/admin/src/pages/PageGlobalEffects.js:1885
+#: packages/admin/src/pages/PageGlobalEffects.js:2203
+#: packages/admin/src/pages/PageGlobalEffects.js:2213
 msgid "Hide Admin Bar on Frontend"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1877
+#: packages/admin/src/pages/PageGlobalEffects.js:2205
 msgid "Hide WordPress admin bar for logged-in users"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1912
+#: packages/admin/src/pages/PageGlobalEffects.js:2240
 msgid "Top banner for announcements & offers"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1917
+#: packages/admin/src/pages/PageGlobalEffects.js:2245
 msgid "Floating CTA Button"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1918
+#: packages/admin/src/pages/PageGlobalEffects.js:2246
 msgid "Fixed call-to-action button"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1924
+#: packages/admin/src/pages/PageGlobalEffects.js:2252
 msgid "Sticky WhatsApp Button"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1925
+#: packages/admin/src/pages/PageGlobalEffects.js:2253
 msgid "Floating WhatsApp chat button"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1930
+#: packages/admin/src/pages/PageGlobalEffects.js:2258
 msgid "CTA Pulse Animation"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1931
+#: packages/admin/src/pages/PageGlobalEffects.js:2259
 msgid "Draw attention to your buttons"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1937
+#: packages/admin/src/pages/PageGlobalEffects.js:2265
 msgid "Global Countdown Banner"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:1938
+#: packages/admin/src/pages/PageGlobalEffects.js:2266
 msgid "Urgency countdown timer banner"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:624
-#: packages/admin/src/pages/PageGlobalEffects.js:1995
+#: packages/admin/src/pages/PageGlobalEffects.js:689
+#: packages/admin/src/pages/PageGlobalEffects.js:2323
 msgid "Site Modes"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2002
+#: packages/admin/src/pages/PageGlobalEffects.js:2330
 msgid "Maintenance Mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2003
+#: packages/admin/src/pages/PageGlobalEffects.js:2331
 msgid "Show a maintenance page to visitors while you work on the site"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2011
+#: packages/admin/src/pages/PageGlobalEffects.js:2339
 msgid "Coming Soon Mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2012
+#: packages/admin/src/pages/PageGlobalEffects.js:2340
 msgid "Display a coming soon landing page before launch"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2022
+#: packages/admin/src/pages/PageGlobalEffects.js:2350
 msgid "Require visitors to confirm their age before entering"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2032
+#: packages/admin/src/pages/PageGlobalEffects.js:2360
 msgid "Show a cookie consent banner to your visitors"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2042
+#: packages/admin/src/pages/PageGlobalEffects.js:2370
 msgid "Display a GDPR compliance notice to EU visitors"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2052
+#: packages/admin/src/pages/PageGlobalEffects.js:2380
 msgid "Trigger a popup when a visitor is about to leave"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2148
+#: packages/admin/src/pages/PageGlobalEffects.js:2476
 msgid "All global effects are active on your site"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2152
+#: packages/admin/src/pages/PageGlobalEffects.js:2480
 msgid "Enable to activate global effects on your site"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2160
+#: packages/admin/src/pages/PageGlobalEffects.js:2488
 msgid "Enable site-wide effects"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2170
+#: packages/admin/src/pages/PageGlobalEffects.js:2498
 msgid "Site-wide effects are turned off"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2171
+#: packages/admin/src/pages/PageGlobalEffects.js:2499
 msgid "Turn on the master switch to use site-wide effects. It also turns on automatically when you enable any individual effect below."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:642
+#: packages/admin/src/pages/PageGlobalEffects.js:707
 msgid "Reset Tab Settings?"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:643
+#: packages/admin/src/pages/PageGlobalEffects.js:708
 msgid "This will reset all settings in the"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:646
+#: packages/admin/src/pages/PageGlobalEffects.js:711
 msgid "tab to their default values. Are you sure?"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:650
+#: packages/admin/src/pages/PageGlobalEffects.js:715
 msgid "Yes, Reset Tab"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:677
+#: packages/admin/src/pages/PageGlobalEffects.js:742
 msgid "settings have been reset to defaults"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:636
+#: packages/admin/src/pages/PageGlobalEffects.js:701
 msgid "Cannot reset this tab"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:2198
+#: packages/admin/src/pages/PageGlobalEffects.js:2526
 msgid "Reset to Defaults"
 msgstr ""
 
@@ -4716,16 +5161,8 @@ msgid "New"
 msgstr ""
 
 #: dist/extensions/editor.js:1
-#: packages/extensions/src/entrance/controls.js:389
-#: packages/extensions/src/floating/controls.js:294
-#: packages/extensions/src/floating/controls.js:536
-#: packages/extensions/src/floating/controls.js:780
-msgid "Duration"
-msgstr ""
-
-#: dist/extensions/editor.js:1
-#: packages/extensions/src/entrance/controls.js:394
-#: packages/extensions/src/entrance/controls.js:422
+#: packages/extensions/src/entrance/controls.js:400
+#: packages/extensions/src/entrance/controls.js:428
 #: packages/extensions/src/floating/controls.js:302
 #: packages/extensions/src/floating/controls.js:367
 #: packages/extensions/src/floating/controls.js:544
@@ -4736,7 +5173,7 @@ msgid "ms"
 msgstr ""
 
 #: dist/extensions/editor.js:1
-#: packages/extensions/src/entrance/controls.js:417
+#: packages/extensions/src/entrance/controls.js:423
 #: packages/extensions/src/floating/controls.js:359
 #: packages/extensions/src/floating/controls.js:601
 #: packages/extensions/src/floating/controls.js:845
@@ -4808,6 +5245,26 @@ msgstr ""
 #: dist/extensions/editor.js:1
 #: packages/extensions/src/floating/controls.js:904
 msgid "Preview Animation"
+msgstr ""
+
+#: dist/extensions/editor.js:1
+#: packages/extensions/src/page-control/index.js:43
+msgid "Disable animations on this page"
+msgstr ""
+
+#: dist/extensions/editor.js:1
+#: packages/extensions/src/page-control/index.js:44
+msgid "Turn off ExtenderX site-wide animations for this page only."
+msgstr ""
+
+#: dist/extensions/editor.js:1
+#: packages/extensions/src/site-animation/controls.js:26
+msgid "Disable site animations"
+msgstr ""
+
+#: dist/extensions/editor.js:1
+#: packages/extensions/src/site-animation/controls.js:27
+msgid "Exclude this block from the site-wide entrance animations."
 msgstr ""
 
 #: dist/extensions/editor.js:1
@@ -4927,13 +5384,18 @@ msgid "Show Arrow"
 msgstr ""
 
 #: dist/extensions/editor.js:1
-#: packages/extensions/src/tooltip/controls.js:193
-msgid "Trigger"
+#: packages/extensions/src/tooltip/controls.js:186
+msgid "Animation Type"
 msgstr ""
 
 #: dist/extensions/editor.js:1
 #: packages/extensions/src/tooltip/controls.js:205
 msgid "Animation Duration (ms)"
+msgstr ""
+
+#: dist/extensions/editor.js:1
+#: packages/extensions/src/tooltip/controls.js:214
+msgid "Delay (ms)"
 msgstr ""
 
 #: dist/extensions/editor.js:1
@@ -5014,6 +5476,70 @@ msgstr ""
 
 #: dist/library/index.js:1
 msgid "Multi Range"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:75
+msgid "Fade In Up"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:76
+msgid "Fade In Down"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:77
+msgid "Fade In Left"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:78
+msgid "Fade In Right"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:79
+msgid "Slide In Up"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:80
+msgid "Slide In Down"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:82
+msgid "Fade Scale Up"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:83
+msgid "Slide In Left"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:84
+msgid "Slide In Right"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:85
+msgid "Rotate In Left"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:86
+msgid "Rotate In Right"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:89
+msgid "Elastic In"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:90
+msgid "Bounce In Left"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:91
+msgid "Bounce In Right"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:92
+msgid "Swing In"
+msgstr ""
+
+#: packages/admin/src/constants/motion.js:93
+msgid "Zoom In Right"
 msgstr ""
 
 #: packages/admin/src/pages/PageElementor.js:9

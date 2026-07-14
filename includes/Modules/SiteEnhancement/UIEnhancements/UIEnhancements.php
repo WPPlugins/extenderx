@@ -5,6 +5,7 @@ namespace WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements;
 use WPXERO\ExtenderX\Core\ModuleBase;
 use WPXERO\ExtenderX\Traits\Singleton;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\BackToTop;
+use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\ScrollToBottom;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\StickyHeader;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\StickyFooter;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\ScrollProgress;
@@ -28,6 +29,7 @@ class UIEnhancements extends ModuleBase {
 
     private const UI_ENHANCEMENT_FEATURES = [
         'back_to_top.enabled'          => BackToTop::class,
+        'scroll_to_bottom.enabled'     => ScrollToBottom::class,
         'sticky_header.enabled'        => StickyHeader::class,
         'sticky_footer.enabled'        => StickyFooter::class,
         'scroll_progress.enabled'      => ScrollProgress::class,

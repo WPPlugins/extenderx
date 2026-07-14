@@ -62,7 +62,7 @@ class SettingsCache {
     const MIGRATION_KEY = 'extenderx_settings_version';
 
     /** Current settings schema version */
-    const SETTINGS_VERSION = 3;
+    const SETTINGS_VERSION = 4;
 
     /**
      * Per-module lazy-loaded cache.
@@ -132,8 +132,89 @@ class SettingsCache {
             $this->migrate_to_v3();
         }
 
+        // v3 → v4: carry the legacy site-wide entrance engine settings over to
+        // the rebuilt `site_wide` engine, so upgrading users keep their reveal.
+        if ($version < 4) {
+            $this->migrate_to_v4();
+        }
+
         update_option(self::MIGRATION_KEY, self::SETTINGS_VERSION, true);
         $this->clear_cache();
+    }
+
+    /**
+     * v3 → v4 migration: legacy `entrance_effects` → rebuilt `site_wide`.
+     *
+     * Only carries settings across when the user was actually running the old
+     * engine (`entrance_effects.enabled`) and has not already adopted the new
+     * one (`site_wide.enabled`), preserving their live front-end reveal on the
+     * rebuilt engine. The legacy subtree is then disabled (its code is removed
+     * in this release anyway). Values are not license-clamped here — the runtime
+     * (`SiteWide::get_config`) re-enforces the free/pro boundary at render.
+     *
+     * @return void
+     */
+    private function migrate_to_v4() {
+        $all  = $this->get_all_settings();
+        $anim = $all['global']['animations'] ?? null;
+        if (!is_array($anim)) {
+            return;
+        }
+
+        $ent = isset($anim['entrance_effects']) && is_array($anim['entrance_effects'])
+            ? $anim['entrance_effects'] : [];
+        $sw  = isset($anim['site_wide']) && is_array($anim['site_wide'])
+            ? $anim['site_wide'] : [];
+
+        if (empty($ent['enabled']) || !empty($sw['enabled'])) {
+            return;
+        }
+
+        // Map legacy preset keys → rebuilt style keys (unknown → fadeUp).
+        $style_map = [
+            'fadeInUp' => 'fadeUp', 'fadeInDown' => 'fadeDown',
+            'fadeInLeft' => 'fadeLeft', 'fadeInRight' => 'fadeRight',
+            'slideInUp' => 'slideUp', 'slideInDown' => 'slideDown',
+            'slideInLeft' => 'slideLeft', 'slideInRight' => 'slideRight',
+            'scaleIn' => 'scaleIn', 'fadeScaleUp' => 'fadeScale',
+            'rotateInLeft' => 'rotateIn', 'rotateInRight' => 'rotateIn',
+            'flipYIn' => 'flipY', 'flipXIn' => 'flipX', 'zoomInRight' => 'zoomIn',
+        ];
+        $old_preset = isset($ent['preset']) ? (string) $ent['preset'] : 'fadeInUp';
+        $style      = $style_map[$old_preset] ?? 'fadeUp';
+
+        $stagger = 0;
+        if (!empty($ent['stagger']['enabled'])) {
+            $stagger = (int) ($ent['stagger']['amount'] ?? 100);
+        }
+
+        $migrated = [
+            'enabled'     => true,
+            'style'       => $style,
+            'duration'    => isset($ent['duration']) ? (int) $ent['duration'] : 500,
+            'delay'       => isset($ent['delay']) ? (int) $ent['delay'] : 0,
+            'easing'      => isset($ent['easing']) ? (string) $ent['easing'] : 'ease-out',
+            'distance'    => isset($ent['distance']) ? (int) $ent['distance'] : 24,
+            'threshold'   => isset($ent['threshold']) ? (float) $ent['threshold'] : 0.15,
+            'target_mode' => (isset($ent['target_mode']) && 'specific' === $ent['target_mode']) ? 'specific' : 'auto',
+            'targets'     => (isset($ent['targets']) && is_array($ent['targets'])) ? $ent['targets'] : ($sw['targets'] ?? []),
+            // Offset semantics differ (legacy px threshold vs rootMargin) — keep
+            // the new default rather than mis-map.
+            'offset'      => $sw['offset'] ?? 120,
+            'stagger'     => $stagger,
+            'replay'      => isset($ent['animate_once']) ? !$ent['animate_once'] : false,
+            'selectors'   => isset($ent['selectors']) ? (string) $ent['selectors'] : '',
+            'mobile'      => [
+                'enabled' => isset($ent['mobile_enabled']) ? (bool) $ent['mobile_enabled'] : true,
+                'reduce'  => $sw['mobile']['reduce'] ?? false,
+            ],
+        ];
+
+        // Merge onto any existing site_wide so unmapped keys keep their defaults.
+        $all['global']['animations']['site_wide']                  = array_merge($sw, $migrated);
+        $all['global']['animations']['entrance_effects']['enabled'] = false;
+
+        $this->save_all_settings($all);
     }
 
     /**

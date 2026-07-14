@@ -36,6 +36,7 @@ class RegisterAssets {
 
         // UI enhancement scripts
         wp_register_script('xero-back-to-top', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/back-to-top/index.js', array(), XERO_EXTENDERX_VERSION, true);
+        wp_register_script('xero-scroll-to-bottom', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/scroll-to-bottom/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-sticky-header', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/sticky-header/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-sticky-footer', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/sticky-footer/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-scroll-progress', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/scroll-progress/index.js', array(), XERO_EXTENDERX_VERSION, true);
@@ -82,9 +83,10 @@ class RegisterAssets {
         wp_register_script('xero-dim-background-on-idle', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/dim-background-on-idle/index.js', array(), XERO_EXTENDERX_VERSION, true);
 
         // Animation scripts
-        wp_register_script('xero-entrance-effects', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/entrance-effects/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-parallax-effects', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/parallax-effects/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-floating-elements', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/floating-elements/index.js', array(), XERO_EXTENDERX_VERSION, true);
+        wp_register_script('xero-scroll-effects', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/scroll-effects/index.js', array(), XERO_EXTENDERX_VERSION, true);
+        wp_register_script('xero-site-wide', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/site-wide/index.js', array(), XERO_EXTENDERX_VERSION, true);
 
         // Marketing scripts
         wp_register_script('xero-announcement-bar', XERO_EXTENDERX_DIST_URL . 'modules/global/marketing/announcement-bar/index.js', array(), XERO_EXTENDERX_VERSION, true);
@@ -104,6 +106,7 @@ class RegisterAssets {
 
         // UI enhancement styles with RTL support
         $this->register_style_with_rtl('xero-back-to-top', 'modules/global/ui-enhancements/back-to-top/style-style.css');
+        $this->register_style_with_rtl('xero-scroll-to-bottom', 'modules/global/ui-enhancements/scroll-to-bottom/style-style.css');
         $this->register_style_with_rtl('xero-sticky-header', 'modules/global/ui-enhancements/sticky-header/style-style.css');
         $this->register_style_with_rtl('xero-sticky-footer', 'modules/global/ui-enhancements/sticky-footer/style-style.css');
         $this->register_style_with_rtl('xero-scroll-progress', 'modules/global/ui-enhancements/scroll-progress/style-style.css');
@@ -151,9 +154,10 @@ class RegisterAssets {
         $this->register_style_with_rtl('xero-dim-background-on-idle', 'modules/global/appearance/dim-background-on-idle/style-style.css');
 
         // Animation styles with RTL support
-        $this->register_style_with_rtl('xero-entrance-effects', 'modules/global/animations/entrance-effects/style-style.css');
         $this->register_style_with_rtl('xero-parallax-effects', 'modules/global/animations/parallax-effects/style-style.css');
         $this->register_style_with_rtl('xero-floating-elements', 'modules/global/animations/floating-elements/style-style.css');
+        $this->register_style_with_rtl('xero-scroll-effects', 'modules/global/animations/scroll-effects/style-style.css');
+        $this->register_style_with_rtl('xero-site-wide', 'modules/global/animations/site-wide/style-style.css');
 
         // Marketing styles with RTL support
         $this->register_style_with_rtl('xero-announcement-bar', 'modules/global/marketing/announcement-bar/style-style.css');

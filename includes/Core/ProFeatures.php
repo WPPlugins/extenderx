@@ -73,6 +73,21 @@ class ProFeatures {
             'category' => 'animations',
             'type' => 'premium'
         ],
+        // Site-wide scroll-linked engine (parallax / scrub / sticky). Distinct
+        // key from the gutenberg-category `scroll_effects` to avoid collision.
+        'scroll_animations' => [
+            'title' => 'Scroll-Linked Effects',
+            'category' => 'animations',
+            'type' => 'premium'
+        ],
+        // Advanced bundle for the otherwise-free site-wide entrance engine:
+        // full preset library, custom easing, per-block overrides, stagger,
+        // profiles, conditional rules and CSS-selector targeting.
+        'entrance_effects_advanced' => [
+            'title' => 'Entrance Animations — Advanced',
+            'category' => 'animations',
+            'type' => 'premium'
+        ],
 
         // Seasonal Effects tiering:
         //   FREE  → winter_snow, autumn_leaves, hearts_falling (NOT listed here;
@@ -247,6 +262,13 @@ class ProFeatures {
         ],
         'smooth_scrolling' => [
             'title' => 'Smooth Scrolling (Lenis)',
+            'category' => 'ui_enhancements',
+            'type' => 'premium'
+        ],
+        // Premium counterpart of the FREE Back to Top feature — same options,
+        // scrolls the other way.
+        'scroll_to_bottom' => [
+            'title' => 'Scroll to Bottom Button',
             'category' => 'ui_enhancements',
             'type' => 'premium'
         ],

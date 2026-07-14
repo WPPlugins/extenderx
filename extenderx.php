@@ -4,7 +4,7 @@
  * Plugin Name:       Block Animations, Scroll & Motion Effects by ExtenderX
  * Plugin URI:        https://wpxero.com/plugins/extenderx
  * Description:       Add gutenberg block animations, scroll effects, and motion effects to any block — entrance, floating, 3D tilt, visibility, tooltips, and wrapper links. No extra blocks required.
- * Version:           1.7.1
+ * Version:           1.8.0
  * Author:            WPXERO
  * Author URI:        https://wpxero.com
  * Requires at least: 6.2
@@ -72,7 +72,7 @@ class XERO_EXTENDERX {
             define('XERO_EXTENDERX_SLUG', 'extenderx');
         }
         if (!defined('XERO_EXTENDERX_VERSION')) {
-            define('XERO_EXTENDERX_VERSION', '1.7.1');
+            define('XERO_EXTENDERX_VERSION', '1.8.0');
         }
         if (!defined('XERO_EXTENDERX_DIR_PATH')) {
             define('XERO_EXTENDERX_DIR_PATH', plugin_dir_path(__FILE__));
