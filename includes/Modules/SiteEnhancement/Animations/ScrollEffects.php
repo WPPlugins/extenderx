@@ -10,7 +10,7 @@ if (!defined('ABSPATH')) {
 }
 
 /**
- * Pro scroll-linked engine (parallax / scrub / sticky).
+ * Pro scroll-linked engine (parallax / scrub).
  *
  * Gated by the `scroll_animations` premium key (enforced in
  * Animations::initialize_features). Conditionally enqueues the rAF-batched
@@ -27,7 +27,10 @@ class ScrollEffects {
 
     private const PREFIX = 'global.animations.scroll_effects.';
 
-    private const TYPES = ['parallax', 'scrub', 'sticky'];
+    // 'sticky' was dropped in 1.10 — it only toggled position:sticky (no
+    // animation) and fought theme sticky headers; stored values coerce to
+    // 'parallax' via the whitelist below.
+    private const TYPES = ['parallax', 'scrub'];
 
     public function __construct() {
         $this->settings_cache = SettingsCache::instance();
@@ -46,7 +49,13 @@ class ScrollEffects {
 
         wp_enqueue_style('xero-scroll-effects');
         wp_enqueue_script('xero-scroll-effects');
-        wp_localize_script('xero-scroll-effects', 'xeroScrollConfig', $this->get_config());
+        // Not wp_localize_script: that string-casts every scalar ("30", "1"),
+        // leaving the runtime to coerce types back. json_encode preserves them.
+        wp_add_inline_script(
+            'xero-scroll-effects',
+            'window.xeroScrollConfig = ' . wp_json_encode($this->get_config()) . ';',
+            'before'
+        );
     }
 
     /**

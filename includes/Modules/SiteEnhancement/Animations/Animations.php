@@ -4,8 +4,6 @@ namespace WPXERO\ExtenderX\Modules\SiteEnhancement\Animations;
 
 use WPXERO\ExtenderX\Traits\Singleton;
 use WPXERO\ExtenderX\Core\ModuleBase;
-use WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\ParallaxEffects;
-use WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\FloatingElements;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\ScrollEffects;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\PageControl;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\SiteWide\SiteWide;
@@ -18,10 +16,9 @@ class Animations extends ModuleBase {
     private const SETTINGS_PREFIX = 'global.animations';
     private const MODULE_SETTINGS_KEY = 'global';
 
-    private const ANIMATION_FEATURES = [
-        'parallax_effects.enabled' => ParallaxEffects::class,
-        'floating_effects.enabled' => FloatingElements::class,
-    ];
+    // No map-based features — ScrollEffects and SiteWide boot in
+    // initialize_features() with their own gating.
+    private const ANIMATION_FEATURES = [];
 
     /**
      * Boot the per-page control (post meta) before the feature gates, so the

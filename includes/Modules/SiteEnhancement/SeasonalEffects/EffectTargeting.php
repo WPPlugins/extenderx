@@ -67,31 +67,9 @@ class EffectTargeting {
             }
         }
 
-        // 4. Page / 5. Post ID exclusions.
-        $current_id = (string) get_queried_object_id();
-        foreach (['exclude_page_ids', 'exclude_post_ids'] as $exclude_key) {
-            $excluded = $get($exclude_key, []);
-            if (is_array($excluded) && !empty($excluded) && in_array($current_id, $excluded, true)) {
-                return false;
-            }
-        }
-
-        // 6. URL pattern exclusions (wildcard).
-        $exclude_url_patterns = $get('exclude_url_patterns', []);
-        if (is_array($exclude_url_patterns) && !empty($exclude_url_patterns)) {
-            $current_url = isset($_SERVER['REQUEST_URI'])
-                ? sanitize_text_field(wp_unslash($_SERVER['REQUEST_URI']))
-                : '';
-            foreach ($exclude_url_patterns as $pattern) {
-                $pattern = trim((string) $pattern);
-                if ('' === $pattern) {
-                    continue;
-                }
-                $regex_pattern = str_replace(['*', '/'], ['.*', '\/'], $pattern);
-                if (preg_match('/^' . $regex_pattern . '$/i', $current_url)) {
-                    return false;
-                }
-            }
+        // 4. Page rules (include/exclude list; see Core\PageFilter).
+        if (\WPXERO\ExtenderX\Core\PageFilter::blocks_by($get)) {
+            return false;
         }
 
         return true;

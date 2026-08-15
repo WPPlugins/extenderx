@@ -104,7 +104,6 @@ class Settings extends \WP_REST_Controller {
                     'enabled' => true,
                 ],
                 'animations' => [
-                    'enabled'          => true,
                     'scroll_effects'   => [
                         'enabled'      => false,
                         'type'         => 'parallax',
@@ -112,8 +111,6 @@ class Settings extends \WP_REST_Controller {
                         'desktop_only' => true,
                         'selectors'    => '',
                     ],
-                    'parallax_effects' => ['enabled' => false],
-                    'floating_effects' => ['enabled' => false],
                     'site_wide'        => SiteWideCatalog::defaults(),
                 ],
             ],
@@ -281,15 +278,13 @@ class Settings extends \WP_REST_Controller {
     private function sanitize_animations(array $animations) {
         $is_pro = ProFeatures::instance()->has_pro_license();
 
-        $clean = [
-            'enabled' => isset($animations['enabled']) ? (bool) $animations['enabled'] : true,
-        ];
+        $clean = [];
 
         // Scroll-linked engine (pro only).
         $sin = isset($animations['scroll_effects']) && is_array($animations['scroll_effects'])
             ? $animations['scroll_effects']
             : [];
-        $scroll_types = ['parallax', 'scrub', 'sticky'];
+        $scroll_types = ['parallax', 'scrub'];
         $clean['scroll_effects'] = [
             'enabled'      => $is_pro ? !empty($sin['enabled']) : false,
             'type'         => in_array($sin['type'] ?? 'parallax', $scroll_types, true)
@@ -299,10 +294,6 @@ class Settings extends \WP_REST_Controller {
             'desktop_only' => isset($sin['desktop_only']) ? (bool) $sin['desktop_only'] : true,
             'selectors'    => $is_pro ? sanitize_text_field((string) ($sin['selectors'] ?? '')) : '',
         ];
-
-        // Pro feature flags.
-        $clean['parallax_effects'] = ['enabled' => $is_pro ? !empty($animations['parallax_effects']['enabled']) : false];
-        $clean['floating_effects'] = ['enabled' => !empty($animations['floating_effects']['enabled'])];
 
         // Site-wide reveal engine.
         $swin = isset($animations['site_wide']) && is_array($animations['site_wide'])
@@ -344,9 +335,47 @@ class Settings extends \WP_REST_Controller {
             'replay'    => $is_pro ? !empty($in['replay']) : false,
             'selectors' => $is_pro ? sanitize_text_field((string) ($in['selectors'] ?? '')) : '',
             'mobile'    => $this->sanitize_site_wide_mobile($in['mobile'] ?? null, $is_pro),
+            'page_filter_mode'     => 'include' === ($in['page_filter_mode'] ?? 'exclude') ? 'include' : 'exclude',
+            'exclude_page_ids'     => $is_pro ? $this->sanitize_id_list($in['exclude_page_ids'] ?? []) : [],
+            'exclude_post_ids'     => $is_pro ? $this->sanitize_id_list($in['exclude_post_ids'] ?? []) : [],
+            'exclude_url_patterns' => $is_pro ? $this->sanitize_pattern_list($in['exclude_url_patterns'] ?? []) : [],
         ];
 
         return $clean;
+    }
+
+    /**
+     * Sanitize a list of post/page IDs: positive integers only, de-duplicated.
+     *
+     * @param mixed $raw
+     * @return int[]
+     */
+    private function sanitize_id_list($raw) {
+        if (!is_array($raw)) {
+            return [];
+        }
+        $ids = array_filter(array_map('intval', $raw), static function ($id) {
+            return $id > 0;
+        });
+        return array_values(array_unique($ids));
+    }
+
+    /**
+     * Sanitize a list of URL exclusion patterns (plain strings, `*` wildcard).
+     *
+     * @param mixed $raw
+     * @return string[]
+     */
+    private function sanitize_pattern_list($raw) {
+        if (!is_array($raw)) {
+            return [];
+        }
+        $patterns = array_filter(array_map(static function ($p) {
+            return sanitize_text_field((string) $p);
+        }, $raw), static function ($p) {
+            return '' !== trim($p);
+        });
+        return array_values(array_unique($patterns));
     }
 
     /**
@@ -402,14 +431,36 @@ class Settings extends \WP_REST_Controller {
         $merged = $base;
 
         foreach ($override as $key => $value) {
-            if (is_array($value) && isset($merged[$key]) && is_array($merged[$key])) {
+            if (
+                is_array($value) && isset($merged[$key]) && is_array($merged[$key])
+                && !$this->is_list_array($value) && !$this->is_list_array($merged[$key])
+            ) {
                 $merged[$key] = $this->array_replace_recursive_safe($merged[$key], $value);
             } else {
+                // Scalars and LIST arrays replace wholly. Recursing into lists
+                // merges them index-wise, which makes it impossible to ever
+                // remove an item: stored [2] merged with incoming [] stays [2]
+                // (exclusion lists could not be cleared, unchecked `targets`
+                // resurrected, etc.).
                 $merged[$key] = $value;
             }
         }
 
         return $merged;
+    }
+
+    /**
+     * Whether an array is a sequential list (0..n-1 keys). Empty arrays count
+     * as lists. Polyfill for array_is_list() (PHP 8.1+); plugin supports 7.4.
+     *
+     * @param array $arr
+     * @return bool
+     */
+    private function is_list_array(array $arr) {
+        if (function_exists('array_is_list')) {
+            return array_is_list($arr);
+        }
+        return $arr === [] || array_keys($arr) === range(0, count($arr) - 1);
     }
 
     /**

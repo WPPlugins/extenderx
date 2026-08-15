@@ -15,6 +15,19 @@ class RegisterAssets {
         add_action('admin_enqueue_scripts', [$this, 'register_admin_assets']);
     }
 
+    /**
+     * Cache-busting version for a dist asset: plugin version + file mtime, so
+     * every rebuild produces a new URL and browsers can't serve stale copies.
+     *
+     * @param string $relative Path relative to the dist directory.
+     * @return string
+     */
+    private function dist_version(string $relative): string {
+        $file = XERO_EXTENDERX_DIR_PATH . 'dist/' . $relative;
+        $mtime = file_exists($file) ? (string) filemtime($file) : '';
+        return $mtime ? XERO_EXTENDERX_VERSION . '.' . $mtime : XERO_EXTENDERX_VERSION;
+    }
+
     public function register_admin_assets() {
         wp_register_script('darkreader', XERO_EXTENDERX_ASSETS_URL . 'vendor/darkreader/darkreader.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-dark-mode', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/dark-mode/index.js', array('darkreader'), XERO_EXTENDERX_VERSION, true);
@@ -40,10 +53,6 @@ class RegisterAssets {
         wp_register_script('xero-sticky-header', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/sticky-header/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-sticky-footer', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/sticky-footer/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-scroll-progress', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/scroll-progress/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-smart-scroll', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/smart-scroll/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-custom-cursor', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/custom-cursor/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-cursor-hover-effects', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/cursor-hover-effects/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-cursor-grab-mode', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/cursor-grab-mode/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-smooth-scrolling', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/smooth-scrolling/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-scrollspy', XERO_EXTENDERX_DIST_URL . 'modules/global/ui-enhancements/scrollspy/index.js', array(), XERO_EXTENDERX_VERSION, true);
 
@@ -69,24 +78,16 @@ class RegisterAssets {
 
         // Appearance scripts
         wp_register_script('xero-dark-mode', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/dark-mode/index.js', array('darkreader'), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-light-mode-toggle', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/light-mode-toggle/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-auto-mode', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/auto-mode/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-high-contrast-mode', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/high-contrast-mode/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-reading-mode', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/reading-mode/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-night-shift-mode', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/night-shift-mode/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-fade-in-load', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/fade-in-load/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-smooth-transitions', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/smooth-transitions/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-skeleton-loader', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/skeleton-loader/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-preloader', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/preloader/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-glassmorphism', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/glassmorphism/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-blur-background-on-scroll', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/blur-background-on-scroll/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-dim-background-on-idle', XERO_EXTENDERX_DIST_URL . 'modules/global/appearance/dim-background-on-idle/index.js', array(), XERO_EXTENDERX_VERSION, true);
 
-        // Animation scripts
-        wp_register_script('xero-parallax-effects', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/parallax-effects/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-floating-elements', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/floating-elements/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-scroll-effects', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/scroll-effects/index.js', array(), XERO_EXTENDERX_VERSION, true);
-        wp_register_script('xero-site-wide', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/site-wide/index.js', array(), XERO_EXTENDERX_VERSION, true);
+        // Animation scripts. Versioned by file mtime — the static plugin
+        // version left browsers holding stale cached runtimes across updates
+        // (the animation engines change often and a stale copy breaks the
+        // reveal contract with the PHP-injected critical CSS/bootstrap).
+        wp_register_script('xero-scroll-effects', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/scroll-effects/index.js', array(), $this->dist_version('modules/global/animations/scroll-effects/index.js'), true);
+        wp_register_script('xero-site-wide', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/site-wide/index.js', array(), $this->dist_version('modules/global/animations/site-wide/index.js'), true);
 
         // Marketing scripts
         wp_register_script('xero-announcement-bar', XERO_EXTENDERX_DIST_URL . 'modules/global/marketing/announcement-bar/index.js', array(), XERO_EXTENDERX_VERSION, true);
@@ -110,10 +111,6 @@ class RegisterAssets {
         $this->register_style_with_rtl('xero-sticky-header', 'modules/global/ui-enhancements/sticky-header/style-style.css');
         $this->register_style_with_rtl('xero-sticky-footer', 'modules/global/ui-enhancements/sticky-footer/style-style.css');
         $this->register_style_with_rtl('xero-scroll-progress', 'modules/global/ui-enhancements/scroll-progress/style-style.css');
-        $this->register_style_with_rtl('xero-smart-scroll', 'modules/global/ui-enhancements/smart-scroll/style-style.css');
-        $this->register_style_with_rtl('xero-custom-cursor', 'modules/global/ui-enhancements/custom-cursor/style-style.css');
-        $this->register_style_with_rtl('xero-cursor-hover-effects', 'modules/global/ui-enhancements/cursor-hover-effects/style-style.css');
-        $this->register_style_with_rtl('xero-cursor-grab-mode', 'modules/global/ui-enhancements/cursor-grab-mode/style-style.css');
         $this->register_style_with_rtl('xero-scrollbar-styler', 'modules/global/ui-enhancements/scrollbar-styler/style-style.css');
         $this->register_style_with_rtl('xero-smooth-scrolling', 'modules/global/ui-enhancements/smooth-scrolling/style-style.css');
         $this->register_style_with_rtl('xero-scrollspy', 'modules/global/ui-enhancements/scrollspy/style-style.css');
@@ -140,22 +137,11 @@ class RegisterAssets {
 
         // Appearance styles with RTL support
         $this->register_style_with_rtl('xero-dark-mode', 'modules/global/appearance/dark-mode/style-style.css');
-        $this->register_style_with_rtl('xero-light-mode-toggle', 'modules/global/appearance/light-mode-toggle/style-style.css');
         $this->register_style_with_rtl('xero-auto-mode', 'modules/global/appearance/auto-mode/style-style.css');
-        $this->register_style_with_rtl('xero-high-contrast-mode', 'modules/global/appearance/high-contrast-mode/style-style.css');
-        $this->register_style_with_rtl('xero-reading-mode', 'modules/global/appearance/reading-mode/style-style.css');
-        $this->register_style_with_rtl('xero-night-shift-mode', 'modules/global/appearance/night-shift-mode/style-style.css');
-        $this->register_style_with_rtl('xero-fade-in-load', 'modules/global/appearance/fade-in-load/style-style.css');
-        $this->register_style_with_rtl('xero-smooth-transitions', 'modules/global/appearance/smooth-transitions/style-style.css');
         $this->register_style_with_rtl('xero-skeleton-loader', 'modules/global/appearance/skeleton-loader/style-style.css');
         $this->register_style_with_rtl('xero-preloader', 'modules/global/appearance/preloader/style-style.css');
-        $this->register_style_with_rtl('xero-glassmorphism', 'modules/global/appearance/glassmorphism/style-style.css');
-        $this->register_style_with_rtl('xero-blur-background-on-scroll', 'modules/global/appearance/blur-background-on-scroll/style-style.css');
-        $this->register_style_with_rtl('xero-dim-background-on-idle', 'modules/global/appearance/dim-background-on-idle/style-style.css');
 
         // Animation styles with RTL support
-        $this->register_style_with_rtl('xero-parallax-effects', 'modules/global/animations/parallax-effects/style-style.css');
-        $this->register_style_with_rtl('xero-floating-elements', 'modules/global/animations/floating-elements/style-style.css');
         $this->register_style_with_rtl('xero-scroll-effects', 'modules/global/animations/scroll-effects/style-style.css');
         $this->register_style_with_rtl('xero-site-wide', 'modules/global/animations/site-wide/style-style.css');
 

@@ -3,6 +3,8 @@
 namespace WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\SiteWide;
 
 use WPXERO\ExtenderX\Core\Utils;
+use WPXERO\ExtenderX\Core\PageFilter;
+use WPXERO\ExtenderX\Core\ProFeatures;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\PageControl;
 
 defined('ABSPATH') || exit;
@@ -45,8 +47,12 @@ class SiteWideResolver {
             return false;
         }
 
-        // (b) per-page opt-out (shared post meta with the rest of Motion).
+        // (b) per-page opt-out (shared post meta with the rest of Motion),
+        // plus the Pro dashboard exclusion list (pages / posts / URL patterns).
         if (self::page_disabled()) {
+            return false;
+        }
+        if (self::page_excluded()) {
             return false;
         }
 
@@ -80,6 +86,28 @@ class SiteWideResolver {
             return false;
         }
         return (bool) get_post_meta($post_id, PageControl::META_KEY, true);
+    }
+
+    /**
+     * Whether the Pro dashboard page rules block the current request.
+     *
+     * Delegates to the shared {@see PageFilter} evaluator (include / exclude
+     * modes, empty lists = no restriction) so page rules behave identically
+     * across every feature that offers them. Pro-gated at runtime like the
+     * marketing modules.
+     *
+     * @return bool True when the runtime should NOT load on this request.
+     */
+    public static function page_excluded(): bool {
+        if (!ProFeatures::instance()->has_pro_license()) {
+            return false;
+        }
+
+        $utils = Utils::instance();
+
+        return PageFilter::blocks_by(static function ($key, $default) use ($utils) {
+            return $utils->extenderx_get_setting(self::PREFIX . $key, $default);
+        });
     }
 
     /**

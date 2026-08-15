@@ -26,36 +26,6 @@ class ProFeatures {
      */
     private const PRO_FEATURES = [
         // Appearance - Advanced Modes
-        'high_contrast_mode' => [
-            'title' => 'High Contrast Mode',
-            'category' => 'appearance',
-            'type' => 'premium'
-        ],
-        'reading_mode' => [
-            'title' => 'Reading Mode',
-            'category' => 'appearance',
-            'type' => 'premium'
-        ],
-        'night_shift_mode' => [
-            'title' => 'Night Shift Mode',
-            'category' => 'appearance',
-            'type' => 'premium'
-        ],
-        'glassmorphism' => [
-            'title' => 'Glassmorphism',
-            'category' => 'appearance',
-            'type' => 'premium'
-        ],
-        'blur_background_on_scroll' => [
-            'title' => 'Blur Background on Scroll',
-            'category' => 'appearance',
-            'type' => 'premium'
-        ],
-        'dim_background_on_idle' => [
-            'title' => 'Dim Background on Idle',
-            'category' => 'appearance',
-            'type' => 'premium'
-        ],
         'skeleton_loader' => [
             'title' => 'Skeleton Loader',
             'category' => 'appearance',
@@ -68,23 +38,10 @@ class ProFeatures {
         ],
 
         // Animations - Advanced
-        'parallax_effects' => [
-            'title' => 'Parallax Effects',
-            'category' => 'animations',
-            'type' => 'premium'
-        ],
         // Site-wide scroll-linked engine (parallax / scrub / sticky). Distinct
         // key from the gutenberg-category `scroll_effects` to avoid collision.
         'scroll_animations' => [
             'title' => 'Scroll-Linked Effects',
-            'category' => 'animations',
-            'type' => 'premium'
-        ],
-        // Advanced bundle for the otherwise-free site-wide entrance engine:
-        // full preset library, custom easing, per-block overrides, stagger,
-        // profiles, conditional rules and CSS-selector targeting.
-        'entrance_effects_advanced' => [
-            'title' => 'Entrance Animations — Advanced',
             'category' => 'animations',
             'type' => 'premium'
         ],

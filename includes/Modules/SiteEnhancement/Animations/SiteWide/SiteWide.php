@@ -97,7 +97,13 @@ class SiteWide {
 
         wp_enqueue_style(self::HANDLE);
         wp_enqueue_script(self::HANDLE);
-        wp_localize_script(self::HANDLE, 'xeroSiteWideConfig', $this->get_config());
+        // Not wp_localize_script: that string-casts every scalar ("500", "1"),
+        // leaving the runtime to coerce types back. json_encode preserves them.
+        wp_add_inline_script(
+            self::HANDLE,
+            'window.xeroSiteWideConfig = ' . wp_json_encode($this->get_config()) . ';',
+            'before'
+        );
     }
 
     /**
@@ -131,28 +137,38 @@ class SiteWide {
     /**
      * Build the critical (pre-paint) hide CSS.
      *
-     * Only emitted for `specific` mode without pro custom selectors, where the
-     * exact block selectors are known and safe to inline (catalog-derived,
-     * never raw user input). `auto` and custom-selector modes defer hiding to
-     * the runtime's shipped stylesheet (Phase 3).
+     * `specific` mode pre-hides the exact block selectors. `auto` mode
+     * pre-hides the catalog's content set inside safe content roots — without
+     * this, above-the-fold content paints visible, is hidden by the runtime at
+     * DOMContentLoaded, then animates back in (a visible double render on slow
+     * connections). Both sets are catalog-derived, never raw user input, and
+     * the runtime releases every pre-hidden element it does not animate. Pro
+     * custom selectors are never pre-hidden (raw user input; they flash-free
+     * only after the runtime marks them).
      *
      * @param array $config
      * @return string CSS (no surrounding <style>), or '' when not applicable.
      */
     private function build_critical_css(array $config): string {
-        if ('specific' !== $config['targetMode'] || !empty($config['selectors'])) {
-            return '';
+        if ('specific' === $config['targetMode']) {
+            // Pro custom selectors may extend the target set beyond the known
+            // blocks; the block set itself is still safe to pre-hide.
+            $selectors = SiteWideCatalog::selectors_for($config['targets']);
+        } else {
+            $selectors = $config['criticalSelectors'];
         }
 
-        $selectors = SiteWideCatalog::selectors_for($config['targets']);
         if (empty($selectors)) {
             return '';
         }
 
-        // html.xero-sw .wp-block-image:not(.xero-sw-in){opacity:0}
+        // html.xero-sw .wp-block-image:not(.xero-sw-in):not(.xero-sw-done){opacity:0}
+        // `.xero-sw-done` is the runtime's "finished, handed back to the theme"
+        // marker — it must stay excluded here or elements re-hide the moment
+        // the runtime strips `.xero-sw-in` after the reveal completes.
         $scoped = array_map(
             static function ($sel) {
-                return 'html.xero-sw ' . $sel . ':not(.xero-sw-in)';
+                return 'html.xero-sw ' . $sel . ':not(.xero-sw-in):not(.xero-sw-done)';
             },
             $selectors
         );
@@ -188,6 +204,11 @@ class SiteWide {
             'threshold'  => $this->clamp_float($get('threshold', $defaults['threshold']), 0, 1),
             'targetMode' => $target_mode,
             'targets'    => $targets,
+            // Selectors the head CSS pre-hides in auto mode; the runtime must
+            // release any matching element it does not animate.
+            'criticalSelectors' => 'auto' === $target_mode
+                ? SiteWideCatalog::auto_critical_selectors()
+                : [],
             'selectors'  => '',
             // Pro extras (off / neutral unless licensed).
             'offset'      => $defaults['offset'],

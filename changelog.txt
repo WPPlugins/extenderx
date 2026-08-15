@@ -1,3 +1,7 @@
+= 1.8.1 – July 22, 2026 =
+* New: "New" badge on the Scroll to Bottom Button card in the dashboard, highlighting the recently added feature.
+* Improved: Pro-only toggles (Scroll to Bottom, Skeleton Loader, Preloader, Scrollbar Styler, Smooth Scrolling, Scroll-Linked Effects, and the Seasonal Effects / Marketing / Site Access Modes cards) now link straight to the upgrade page when clicked, instead of just appearing disabled.
+
 = 1.8.0 – July 14, 2026 =
 * New (Pro, Beta): Motion & Animations — a new dashboard tab with two site-wide engines. Site-Wide Animations applies one reveal style to your content across every page, with block-type targeting, stagger, and per-page / per-block overrides in the editor. Scroll-Linked Effects adds parallax, scroll-progress scrub, and sticky reveals. Includes import/export of your animation setup. This feature set is in beta — behavior and options may change in upcoming releases.
 * New: Seasonal Effects — 18 site-wide effects across Seasons, Holidays, Sales, and Ambient groups. Winter Snow, Autumn Leaves, and Falling Hearts are free; Spring Petals, Summer Bubbles, Christmas Lights, Fireworks, Halloween Bats, Ramadan Lanterns, Black Friday & Cyber Monday confetti, Weather, Particle Background, Fireflies, Twinkling Stars, Floating Emojis, Floating Shapes, Light Beams, and Mouse Trail are Pro.

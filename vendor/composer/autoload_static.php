@@ -11,14 +11,14 @@ class ComposerStaticInitbc99d3f1ce0c2a2344b9e6dd5dced9ff
     );
 
     public static $prefixLengthsPsr4 = array (
-        'W' => 
+        'W' =>
         array (
             'WPXERO\\ExtenderX\\' => 17,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'WPXERO\\ExtenderX\\' => 
+        'WPXERO\\ExtenderX\\' =>
         array (
             0 => __DIR__ . '/../..' . '/includes',
         ),
@@ -32,6 +32,7 @@ class ComposerStaticInitbc99d3f1ce0c2a2344b9e6dd5dced9ff
         'WPXERO\\ExtenderX\\Admin\\Menu' => __DIR__ . '/../..' . '/includes/Admin/Menu.php',
         'WPXERO\\ExtenderX\\Admin\\ReviewPrompt' => __DIR__ . '/../..' . '/includes/Admin/ReviewPrompt.php',
         'WPXERO\\ExtenderX\\Core\\ModuleBase' => __DIR__ . '/../..' . '/includes/Core/ModuleBase.php',
+        'WPXERO\\ExtenderX\\Core\\PageFilter' => __DIR__ . '/../..' . '/includes/Core/PageFilter.php',
         'WPXERO\\ExtenderX\\Core\\ProFeatures' => __DIR__ . '/../..' . '/includes/Core/ProFeatures.php',
         'WPXERO\\ExtenderX\\Core\\RegisterAssets' => __DIR__ . '/../..' . '/includes/Core/RegisterAssets.php',
         'WPXERO\\ExtenderX\\Core\\Settings' => __DIR__ . '/../..' . '/includes/Core/Settings.php',
@@ -42,22 +43,16 @@ class ComposerStaticInitbc99d3f1ce0c2a2344b9e6dd5dced9ff
         'WPXERO\\ExtenderX\\Modules\\Gutenberg\\Gutenberg' => __DIR__ . '/../..' . '/includes/Modules/Gutenberg/Gutenberg.php',
         'WPXERO\\ExtenderX\\Modules\\Gutenberg\\Register' => __DIR__ . '/../..' . '/includes/Modules/Gutenberg/Register.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\Animations' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/Animations.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\EntranceEffects' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/EntranceEffects.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\FloatingElements' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/FloatingElements.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\ParallaxEffects' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/ParallaxEffects.php',
+        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\AssetResolver' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/AssetResolver.php',
+        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\PageControl' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/PageControl.php',
+        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\ScrollEffects' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/ScrollEffects.php',
+        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\SiteWide\\SiteWide' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/SiteWide/SiteWide.php',
+        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\SiteWide\\SiteWideCatalog' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/SiteWide/SiteWideCatalog.php',
+        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Animations\\SiteWide\\SiteWideResolver' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Animations/SiteWide/SiteWideResolver.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\Appearance' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/Appearance.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\BlurBackgroundOnScroll' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/BlurBackgroundOnScroll.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\DarkMode' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/DarkMode.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\DimBackgroundOnIdle' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/DimBackgroundOnIdle.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\FadeInLoad' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/FadeInLoad.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\Glassmorphism' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/Glassmorphism.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\HighContrastMode' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/HighContrastMode.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\LightModeToggle' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/LightModeToggle.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\NightShiftMode' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/NightShiftMode.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\Preloader' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/Preloader.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\ReadingMode' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/ReadingMode.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\SkeletonLoader' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/SkeletonLoader.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\Appearance\\SmoothTransitions' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/Appearance/SmoothTransitions.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\CustomCode\\ConditionalLogic' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/CustomCode/ConditionalLogic.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\CustomCode\\CustomCode' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/CustomCode/CustomCode.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\CustomCode\\SnippetEngine' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/CustomCode/SnippetEngine.php',
@@ -105,13 +100,10 @@ class ComposerStaticInitbc99d3f1ce0c2a2344b9e6dd5dced9ff
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\SiteModes\\SiteModeTargeting' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/SiteModes/SiteModeTargeting.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\SiteModes\\SiteModes' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/SiteModes/SiteModes.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\BackToTop' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/BackToTop.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\CursorGrabMode' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/CursorGrabMode.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\CursorHoverEffects' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/CursorHoverEffects.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\CustomCursor' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/CustomCursor.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\ScrollProgress' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/ScrollProgress.php',
+        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\ScrollToBottom' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/ScrollToBottom.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\ScrollbarStyler' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/ScrollbarStyler.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\Scrollspy' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/Scrollspy.php',
-        'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\SmartScroll' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/SmartScroll.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\SmoothScrolling' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/SmoothScrolling.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\StickyFooter' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/StickyFooter.php',
         'WPXERO\\ExtenderX\\Modules\\SiteEnhancement\\UIEnhancements\\StickyHeader' => __DIR__ . '/../..' . '/includes/Modules/SiteEnhancement/UIEnhancements/StickyHeader.php',

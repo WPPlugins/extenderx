@@ -51,8 +51,8 @@ class SiteWideCatalog {
      *
      * @var string[]
      */
-    // MUST stay in sync with the admin SPA's shared FREE_EASING_VALUES /
-    // getEasingOptions() (packages/admin/src/constants/motion.js) — the
+    // MUST stay in sync with the admin SPA's shared getEasingOptions()
+    // (packages/admin/src/constants/motion.js) — the
     // Site-Wide UI reuses that list, so any value the UI offers as free must
     // validate as free here, or the server silently rewrites the user's choice.
     public const FREE_EASINGS = [
@@ -124,6 +124,16 @@ class SiteWideCatalog {
                 'enabled' => true,     // run on mobile at all
                 'reduce'  => false,    // shorter distance / faster timing on small screens
             ],
+            // Page filter — the lists share their keys/semantics with the
+            // marketing modules (MarketingVisibility::is_excluded_page) so the
+            // dashboard UX is consistent across features. `page_filter_mode`
+            // decides how the lists apply: 'exclude' = run everywhere except
+            // the listed pages; 'include' = run only on the listed pages.
+            // Empty lists mean no restriction in either mode.
+            'page_filter_mode'     => 'exclude',
+            'exclude_page_ids'     => [],
+            'exclude_post_ids'     => [],
+            'exclude_url_patterns' => [],
         ];
     }
 
@@ -179,6 +189,56 @@ class SiteWideCatalog {
         $easing  = is_string($easing) ? $easing : '';
         $default = self::defaults()['easing'];
         return self::is_valid_easing($easing, $is_pro) ? $easing : $default;
+    }
+
+    /**
+     * Content roots used to scope the `auto`-mode critical (pre-paint) hide
+     * CSS. A deliberately small, safe subset of the runtime's CONTENT_ROOTS
+     * (packages/modules/global/animations/site-wide/index.js): only wrappers
+     * that unambiguously contain post content, so the pre-hide can never touch
+     * site chrome.
+     *
+     * @var string[]
+     */
+    public const AUTO_CRITICAL_ROOTS = [
+        '.wp-block-post-content',
+        '.entry-content',
+        'article',
+        'main',
+    ];
+
+    /**
+     * The `auto`-mode animatable content set. MUST mirror CONTENT_ELEMENTS in
+     * the JS runtime — the runtime releases (`.xero-sw-in`) every pre-hidden
+     * element it decides not to animate, so both sides must agree on the set.
+     *
+     * @var string[]
+     */
+    public const AUTO_CONTENT_SELECTORS = [
+        'h1', 'h2', 'h3', 'h4', 'h5', 'h6',
+        'p', 'img', 'figure', 'ul', 'ol', 'blockquote', 'table',
+        '.entry-meta', '.post-meta', // post meta rows (date / category / tags)
+        '.wp-block-image', '.wp-block-gallery', '.wp-block-cover',
+        '.wp-block-media-text', '.wp-block-button', '.wp-block-buttons',
+        '.wp-block-embed', '.wp-block-video', '.wp-block-audio',
+        '.wp-block-pullquote', '.wp-block-quote',
+    ];
+
+    /**
+     * Scoped selectors (`<root> <element>`) the auto-mode critical CSS
+     * pre-hides. Shared with the runtime (via config) so it can release
+     * whatever it does not animate.
+     *
+     * @return string[]
+     */
+    public static function auto_critical_selectors(): array {
+        $out = [];
+        foreach (self::AUTO_CRITICAL_ROOTS as $root) {
+            foreach (self::AUTO_CONTENT_SELECTORS as $el) {
+                $out[] = $root . ' ' . $el;
+            }
+        }
+        return $out;
     }
 
     /**

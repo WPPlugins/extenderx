@@ -83,36 +83,12 @@ trait MarketingVisibility {
         return false;
     }
 
+    /**
+     * Page rules: one list, include or exclude mode (`page_filter_mode`).
+     * Despite the method name, in include mode this returns true for every
+     * page NOT on the list. Delegates to the shared evaluator.
+     */
     protected function is_excluded_page(): bool {
-        $current_id = get_queried_object_id();
-
-        $exclude_page_ids = $this->settings['exclude_page_ids'] ?? [];
-        if (is_array($exclude_page_ids) && !empty($exclude_page_ids)
-            && in_array((string) $current_id, array_map('strval', $exclude_page_ids), true)) {
-            return true;
-        }
-
-        $exclude_post_ids = $this->settings['exclude_post_ids'] ?? [];
-        if (is_array($exclude_post_ids) && !empty($exclude_post_ids)
-            && in_array((string) $current_id, array_map('strval', $exclude_post_ids), true)) {
-            return true;
-        }
-
-        $exclude_url_patterns = $this->settings['exclude_url_patterns'] ?? [];
-        if (is_array($exclude_url_patterns) && !empty($exclude_url_patterns)) {
-            $current_url = isset($_SERVER['REQUEST_URI']) ? sanitize_text_field(wp_unslash($_SERVER['REQUEST_URI'])) : '';
-            foreach ($exclude_url_patterns as $pattern) {
-                $pattern = trim((string) $pattern);
-                if ($pattern === '') {
-                    continue;
-                }
-                $regex = str_replace(['*', '/'], ['.*', '\/'], $pattern);
-                if (preg_match('/^' . $regex . '$/i', $current_url)) {
-                    return true;
-                }
-            }
-        }
-
-        return false;
+        return \WPXERO\ExtenderX\Core\PageFilter::blocks($this->settings);
     }
 }

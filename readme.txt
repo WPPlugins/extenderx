@@ -1,422 +1,411 @@
-=== Block Animations, Scroll & Motion Effects by ExtenderX  ===
-Version: 1.7.1
+=== ExtenderX – Site Enhancements, Animations & Block Extensions ===
+Version: 1.8.1
 Author: WPXERO
 Author URI: https://wpxero.com/plugins/extenderx
 Donate link: https://wpxero.com/plugins/extenderx/pricing
 Contributors: wpxero
-Tags: animation, gutenberg, dark mode, maintenance mode, header footer
+Tags: animation, dark mode, maintenance mode, scroll effects, gutenberg blocks
 Requires at least: 6.2
 Tested up to: 7.0
-Stable tag: 1.8.0
+Stable tag: 1.8.1
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Animate any Gutenberg block — entrance scroll effects, floating motion, 3D tilt, visibility, tooltips & wrapper links. No extra blocks needed.
+All-in-one WordPress site enhancement toolkit: scroll animations, dark mode, sticky header, maintenance mode, code snippets, seasonal effects & more.
 
 == Description ==
 
-**ExtenderX adds Gutenberg block animations and scroll effects to every block in the Block Editor** — core WordPress blocks and third-party block libraries alike. No replacement blocks. No shortcodes. Open the block sidebar, pick an animation preset, and publish.
+**ExtenderX is a complete WordPress site enhancement toolkit** — one plugin that handles scroll animations, site-wide motion effects, dark mode, navigation tools, content protection, marketing widgets, code snippets, maintenance mode, and more. Enable only what you need. Everything else loads zero assets.
 
-Animate blocks on scroll with **entrance animations**, add continuous **floating motion**, apply **3D tilt on hover**, control **device visibility**, add **tooltips**, and wrap blocks with **wrapper links** — all from a single **ExtenderX** panel inside Gutenberg.
+It replaces a stack of single-purpose plugins with a single, well-organized dashboard covering three areas: **Site Enhancements** (site-wide tools for any theme), **Block Editor Extensions** (Gutenberg-specific block animations), and **Custom Code** (header/footer scripts and snippet management).
 
-### Why Use ExtenderX for Block Animations?
-
-Most animation plugins only work with their own blocks. ExtenderX extends **the blocks you already use** — including Kadence Blocks, Spectra, Stackable, Essential Blocks, Ultimate Blocks, Ghostkit, Greenshift, Otter Blocks, and more.
-
-- **6 animation & interaction types** in one block sidebar panel
-- **Scroll-triggered entrance animations** with duration, delay, and easing controls
-- **No coding required** — configure everything visually in the editor
-- **Conditional asset loading** — animation scripts load only when a block uses them
-- **Works with any theme** — no page builder lock-in
-
-**Ready for advanced motion? [Upgrade to Pro](https://wpxero.com/plugins/extenderx/pricing)** for parallax, custom CSS/JS per block, seasonal effects, and marketing tools.
+[View demo →](https://wordpress.org/plugins/extenderx/?preview=1) | [Pro pricing →](https://wpxero.com/plugins/extenderx/pricing)
 
 ---
 
-### How Block Animations Work
+### Site Enhancements
 
-1. **Activate ExtenderX** and enable **Gutenberg Block Extensions** from the dashboard.
-2. **Edit any page or post** in the Block Editor.
-3. **Select a block** and open the right sidebar.
-4. **Open the ExtenderX panel** and choose entrance, floating, tilt, visibility, tooltip, or wrapper link settings.
+Site Enhancements work on any WordPress theme — classic or block, with or without the Gutenberg editor.
 
-Your animations appear on the frontend immediately after publishing.
+**Appearance**
+- **Dark Mode** — visitor-facing dark/light toggle powered by DarkReader. Works with any theme, no configuration.
+- **Skeleton Loading Screen** (Pro) — show a skeleton placeholder while page content loads.
+- **Preloader** (Pro) — display a branded animation before the page reveals.
 
----
+**Navigation & Scrolling**
+- **Back to Top Button** — floating button with style presets, icon, position, and visibility options.
+- **Scroll to Bottom Button** (Pro) — one-click jump to the bottom of the page; stacks neatly alongside the Back to Top button.
+- **Sticky Header** — keeps your navigation fixed at the top of the viewport as visitors scroll.
+- **Sticky Footer Bar** — persistent footer strip across all pages.
+- **Scrollbar Styler** (Pro) — customize the browser scrollbar color and appearance.
+- **Smooth Scrolling** (Pro) — buttery page scrolling powered by Lenis.
+- **Scroll Progress Bar** — visual reading-progress indicator at the top of the page.
+- **Scrollspy** — automatically highlights the active navigation link based on scroll position.
+- **Smart Scroll** — auto-hides the header when scrolling down, reveals it when scrolling up.
 
-### Gutenberg Block Animations (Free)
+**Motion & Animations** (Pro, Beta)
+- **Site-Wide Animations** — set one reveal style and it applies automatically to your content across every page. Supports block-type targeting, stagger delays, and per-page or per-block overrides directly in the editor.
+- **Scroll-Linked Effects** — parallax drift and scroll-progress scrub for elements you target.
+- **Import / Export** — back up your Motion configuration or move it between sites.
 
-**✅ Entrance Animations (Scroll Effects)**
-Make blocks **animate on scroll** with fade in, slide up, zoom in, flip, bounce, and more. Customize duration, delay, and easing. Animations trigger when blocks enter the viewport — perfect for landing pages, portfolios, and storytelling layouts.
+**Seasonal Effects**
+Free: Winter Snow, Autumn Leaves, Falling Hearts.
+Pro: Spring Petals, Summer Bubbles, Christmas Lights, Fireworks, Halloween Bats, Ramadan Lanterns, Black Friday & Cyber Monday confetti, Weather, Particle Background, Fireflies, Twinkling Stars, Floating Emojis, Floating Shapes, Light Beams, Mouse Trail.
+All effects automatically honor visitors' "prefers-reduced-motion" system setting.
+Pro adds scheduling by date range, page targeting, and per-effect color customization.
 
-**✅ Floating Animations**
-Add subtle, continuous **floating motion** to any block. Ideal for hero sections, testimonials, and promotional banners.
-**Note:** Floating animations do not run simultaneously with Entrance or Tilt on the same block.
+**Content Protection**
+- Disable Right Click — prevent the browser context menu.
+- Disable Copy — prevent text selection and copying.
+- Disable Inspect — deter access to browser developer tools.
+- Disable Image Drag — stop images being saved by drag-and-drop.
+- Hide Admin Bar on Frontend — hide the WordPress toolbar for logged-in visitors.
 
-**✅ 3D Tilt Effect**
-Blocks respond to cursor movement with GPU-accelerated **3D tilt** powered by VanillaTilt.js. Great for cards, images, pricing tables, and portfolio items.
+**Marketing**
+- **Announcement Bar** — dismissible top or bottom banner for offers and notices.
+- **Floating CTA Button** — fixed call-to-action button that follows the visitor.
+- **CTA Pulse Animation** — draw attention to any button with a pulse ring.
+- **Sticky WhatsApp Button** (Pro) — floating WhatsApp chat widget.
+- **Global Countdown Banner** (Pro) — site-wide urgency timer for sales and launches.
 
-**✅ Responsive Visibility Control**
-Show or hide any block on **desktop**, **tablet**, or **mobile** independently using clean CSS — no duplicate content required.
-
-**✅ Tooltips**
-Add hover **tooltips to any Gutenberg block** powered by Tippy.js for accessible, smooth rendering.
-
-**✅ Wrapper Links**
-Turn **any Gutenberg block into a clickable link** — wrap images, groups, columns, and cards with a custom URL.
-
----
-
-### Block Library Compatibility
-
-ExtenderX extends the Gutenberg editor itself, not individual block plugins. Tested with:
-
-- Kadence Blocks
-- Spectra (UAG)
-- Stackable
-- Essential Blocks
-- Ultimate Blocks
-- Ghostkit
-- Gutenverse
-- GutenKit
-- Otter Blocks
-- Greenshift
-- CoBlocks
-- GenerateBlocks
-- All core WordPress blocks
-
----
-
-### Bonus Site Tools (Also Included Free)
-
-ExtenderX is more than block animations — it bundles a full suite of optional site-wide tools you can toggle from one dashboard, replacing several single-purpose plugins:
-
-**Dark Mode & Light Mode Toggle** — visitor-facing dark mode powered by DarkReader, plus a light-mode toggle. Works with any theme, no configuration.
-
-**Maintenance Mode & Coming Soon Page** — put your site behind a maintenance screen or launch a coming-soon page with a click, while you keep working in the dashboard.
-
-**Insert Headers & Footers + Custom Code Snippets** — add HTML, CSS, and JavaScript to your site's header (`<head>`), body, or footer without editing theme files. Manage reusable code snippets from one dashboard — perfect for Google Analytics, Google Tag Manager, Meta Pixel, AdSense, and site verification tags.
-
-**Content Protection** — disable right click, copy/paste, inspect element, and image drag to protect your content.
-
-**UI Enhancements** — back to top button, sticky header, sticky footer, scroll progress bar, smart scroll (auto-hide header), and scrollspy navigation. Pro adds a matching scroll to bottom button.
-
-**Announcement Bar & Floating CTA** — show a dismissible announcement / notification bar, a floating call-to-action button, and a CTA pulse animation to boost conversions.
-
-**Seasonal Effects** — add a falling snow effect (Winter Snow), Autumn Leaves, or Falling Hearts overlay for holidays and special campaigns.
-
-**Appearance Polish** — fade-in on page load and smooth CSS transitions site-wide.
-
-Enable only what you need. Every feature loads conditionally — disabled tools add zero CSS or JavaScript to your pages.
+**Site Access Modes**
+- **Maintenance Mode** — show visitors a maintenance page while you work; admins keep full site access.
+- **Coming Soon Mode** — full-page coming-soon screen before launch.
+- **Age Verification** (Pro) — require visitors to confirm their age before entering.
+- **Cookie Consent** (Pro) — GDPR-friendly cookie consent banner.
+- **GDPR Notice** (Pro) — compliance notice for EU visitors.
+- **Exit-Intent Popup** (Pro) — trigger a popup when a visitor is about to leave.
 
 ---
 
-### Insert Headers and Footers + Code Snippets (Free)
+### Block Editor Extensions
 
-ExtenderX includes a built-in **headers and footers** manager and **custom code snippet** library — no separate plugin required.
+Six extensions added to the Gutenberg sidebar panel for every registered block — core WordPress blocks and third-party block libraries alike. No replacement blocks. No shortcodes.
 
-**✅ Insert Header & Footer Code**
-Add scripts and meta tags to the `<head>`, after the opening `<body>`, or before the closing `</body>` — ideal for **Google Analytics**, **Google Tag Manager**, **Meta Pixel**, **site verification**, and other third-party code.
+**Entrance Animation** — scroll-triggered entrance effects (fade in, slide up, zoom, flip, bounce, and more) with duration, delay, and easing controls. Animations fire once when the block enters the viewport.
 
-**✅ HTML, CSS & JavaScript Snippets**
-Create, organize, and toggle reusable **code snippets** from a clean dashboard table. Enable or disable each snippet instantly — your code stays saved even when switched off.
+**Floating Animation** — smooth, continuous looping motion for hero sections, testimonial cards, and promotional banners.
 
-**✅ Safe & Conditional Output**
-Snippets only run where you allow them. **Custom PHP snippets, conditional display logic, and scheduling** are available in **ExtenderX Pro**.
+**Tilt Animation** — GPU-accelerated 3D tilt that responds to cursor movement, powered by VanillaTilt.js. Ideal for cards, images, and pricing tables.
+
+**Visibility Control** — show or hide any block on desktop, tablet, or mobile independently using clean CSS. No duplicate content in the HTML.
+
+**Wrapper Link** — make any block — group, column, image, card — fully clickable with a custom URL.
+
+**Tooltip** — accessible hover tooltips on any block, rendered by Tippy.js.
+
+All six extensions load conditionally: scripts and styles are added only to pages where at least one block actually uses them.
+
+**Compatible block libraries:** Kadence Blocks · Spectra (UAG) · Stackable · Essential Blocks · Ultimate Blocks · Ghostkit · Gutenverse · GutenKit · Otter Blocks · Greenshift · CoBlocks · GenerateBlocks · All core WordPress blocks
 
 ---
 
-### ExtenderX Pro
+### Custom Code
 
-**Pro unlocks advanced motion and site tools:** site-wide Motion & Animations with scroll-linked parallax, scrub and sticky reveals (beta), parallax effects, custom CSS/JS per block, advanced scroll effects, PHP code snippets with conditional display logic and scheduling, scroll to bottom button, scrollbar styler, custom cursor effects, smooth scrolling (Lenis), 16+ seasonal & particle effects (Christmas lights, fireworks, fireflies, confetti, weather, and more), marketing tools (sticky WhatsApp button, global countdown banner), compliance modes (cookie consent, GDPR notice, age verification, exit intent), and advanced appearance modes (high contrast, reading mode, night shift, glassmorphism, preloader, skeleton loader).
+**Insert Headers & Footers** — add HTML, CSS, or JavaScript to your site's `<head>`, after the opening `<body>`, or before the closing `</body>` — without editing theme files. Perfect for Google Analytics, Google Tag Manager, Meta Pixel, AdSense, and site verification tags.
 
-[View Pro pricing →](https://wpxero.com/plugins/extenderx/pricing)
+**Code Snippet Library** — create, name, and toggle reusable HTML, CSS, and JavaScript snippets from a clean table. Each snippet has its own on/off switch; disabled snippets stay saved but stop running.
+
+Pro adds PHP snippets, conditional display logic (show snippets on specific pages or post types), and scheduling.
+
+---
+
+### Free vs. Pro at a Glance
+
+**Free includes:**
+All 6 Block Editor extensions · Insert Headers & Footers + HTML/CSS/JS snippets · Dark Mode · Back to Top button · Sticky Header · Sticky Footer Bar · Scroll Progress Bar · Smart Scroll · Scrollspy · Maintenance Mode · Coming Soon Mode · Announcement Bar · Floating CTA Button · CTA Pulse Animation · Winter Snow · Autumn Leaves · Falling Hearts · All 5 Content Protection tools · Full RTL support
+
+**Pro unlocks:**
+Site-Wide Animations (beta) · Scroll-Linked Effects (parallax, scrub) · Motion Import/Export · Scroll to Bottom button · Smooth Scrolling (Lenis) · Scrollbar Styler · Skeleton Loading Screen · Preloader · Spring Petals · Summer Bubbles · 14 additional seasonal & particle effects · Advanced seasonal scheduling and targeting · Sticky WhatsApp Button · Global Countdown Banner · Age Verification · Cookie Consent · GDPR Notice · Exit-Intent Popup · PHP code snippets · Conditional snippet display · Snippet scheduling
+
+[See all Pro features →](https://wpxero.com/plugins/extenderx/pricing)
 
 == Installation ==
 
-1. **Download & Install:** Upload the `extenderx` folder to your `/wp-content/plugins/` directory, or search for **ExtenderX** in the WordPress Plugin Repository and click **Install Now**.
-
-2. **Activate the Plugin:** Navigate to **Plugins > Installed Plugins** and click **Activate** next to ExtenderX.
-
-3. **Enable Block Animations:** After activation, open the **ExtenderX Dashboard** and ensure **Gutenberg Blocks** is enabled.
-
-4. **Animate Your First Block:** Edit any page, select a block, open the **ExtenderX** panel in the block sidebar, and choose an **Entrance Animation** preset.
-
-5. **Publish** — your block animation is live.
+1. In your WordPress admin, go to **Plugins → Add New**, search for **ExtenderX**, then click **Install Now** and **Activate**. Or upload the `extenderx` folder to `/wp-content/plugins/` manually.
+2. After activation, open **ExtenderX** in the left admin menu.
+3. Use the **Quick Start** screen to enable the modules you want: Site Enhancements, Block Editor extensions, and/or Custom Code.
+4. Configure each module from the sidebar: **Site Enhancements** for site-wide tools, **Block Editor** for Gutenberg block extensions, **Custom Code** for header/footer scripts and snippets.
+5. For block animations: edit any page or post, select a block, and open the **ExtenderX** panel in the right sidebar.
 
 == Frequently Asked Questions ==
 
+= What makes ExtenderX different from other animation plugins? =
+
+Most animation plugins only animate their own blocks, or require you to switch to a different page builder. ExtenderX does two things others don't: it adds animations to every block you already use (any Gutenberg block, any plugin), and it bundles a full suite of site-wide tools — dark mode, sticky header, maintenance mode, seasonal effects, code snippets, marketing widgets — so you don't need a separate plugin for each. One dashboard, one plugin, conditional asset loading throughout.
+
+= Does ExtenderX work with any WordPress theme? =
+
+Yes. The Site Enhancements module (dark mode, sticky header, maintenance mode, seasonal effects, content protection, marketing tools, and more) works with any WordPress theme — classic or block themes. The Block Editor Extensions work within the Gutenberg editor and are compatible with any theme that supports the block editor.
+
+= Does ExtenderX work with page builders like Elementor or Divi? =
+
+The Site Enhancements tools (dark mode, sticky header, announcement bar, code snippets, seasonal effects, maintenance mode, and so on) work site-wide regardless of which builder or editor you use. The Block Editor Extensions are specific to the WordPress Gutenberg / block editor and do not add animation controls inside Elementor or Divi's own editors.
+
 = How do I add scroll animations to Gutenberg blocks? =
-Open any page or post in the Gutenberg editor, select any block, and look for the **ExtenderX** panel in the right sidebar. Click **Entrance Animation**, choose a preset (fade in, slide up, zoom, flip, etc.), set duration and delay, and publish. Blocks animate when they scroll into view.
 
-= What is the difference between entrance, floating, and tilt animations? =
-**Entrance animations** trigger once when a block scrolls into the viewport. **Floating animations** add continuous subtle motion. **3D tilt** responds to cursor movement. Only one motion type runs per block at a time — pick the effect that fits your design.
+Go to **ExtenderX → Block Editor** and make sure **Entrance Animation** is enabled. Then edit any page or post, select a block, and open the **ExtenderX** panel in the right sidebar. Choose a preset (fade in, slide up, zoom, flip, bounce, and more), set a duration and delay if you like, and publish. The animation fires once when the block scrolls into the visitor's viewport.
 
-= Does ExtenderX work with Kadence Blocks, Spectra, and Stackable? =
-Yes. ExtenderX extends the Gutenberg editor itself, so **Kadence Blocks**, **Spectra**, **Stackable**, **Essential Blocks**, **Ultimate Blocks**, **Ghostkit**, **Greenshift**, **Otter Blocks**, and other third-party block libraries automatically receive ExtenderX animation controls in the block sidebar.
+= What is the difference between entrance animations, floating animation, and tilt? =
 
-= Is ExtenderX compatible with all Gutenberg blocks? =
-Yes. Every core WordPress block and supported third-party block gets the ExtenderX panel with entrance, floating, tilt, visibility, tooltip, and wrapper link controls.
+Entrance animations fire once when a block scrolls into view. Floating animation is a continuous looping motion — useful for hero images or feature callouts. Tilt responds to the visitor's cursor position in real time. Only one motion type runs per block at a time.
 
-= What is the 3D Tilt Effect and how do I use it? =
-Select any block in the editor, open the ExtenderX panel, and enable **Tilt Effect**. Adjust intensity and perspective. Blocks tilt in 3D as visitors move their cursor — powered by VanillaTilt.js.
+= Does ExtenderX work with Kadence Blocks, Spectra, Stackable, and other third-party blocks? =
 
-= How do I show or hide blocks on mobile, tablet, or desktop? =
-Select a block, open the ExtenderX panel, and use **Visibility Control** to toggle desktop, tablet, and mobile visibility independently.
+Yes. ExtenderX extends the Gutenberg editor globally, so every registered block — Kadence, Spectra, Stackable, Essential Blocks, Ultimate Blocks, Ghostkit, Greenshift, Otter Blocks, and all core WordPress blocks — automatically gets the ExtenderX sidebar panel with all six extensions.
 
 = Will ExtenderX slow down my website? =
-No. ExtenderX uses **conditional asset loading** — animation JavaScript and CSS load only when a block on the current page actually uses an ExtenderX effect. Unused features add zero overhead.
 
-= Do I need coding knowledge to use ExtenderX block animations? =
-Not at all. Select a block, open the ExtenderX panel, pick a preset, and publish. No CSS or JavaScript required.
+No. Every module uses conditional asset loading. Animation scripts only load on pages where at least one block uses an effect. Site enhancement scripts only load when their feature is enabled. Disabled features add zero CSS or JavaScript to any page.
 
-= Does ExtenderX work with third-party block libraries? =
-Absolutely. ExtenderX hooks into the block editor globally, so any registered Gutenberg block — core or third-party — receives animation controls automatically.
+= What is Site-Wide Animations and how is it different from block entrance animations? =
 
-= How do I enable dark mode on my WordPress website? =
-Navigate to **ExtenderX > Site Enhancements > Appearance** and toggle **Dark Mode**. Visitors get a floating toggle to switch themes. Dark mode uses the DarkReader engine and works with any theme.
+Site-Wide Animations (Pro, beta) lets you set a single reveal style — such as Flip Y — once from the dashboard, and it applies automatically to your content across every page without manually configuring each block. You can still override it per page or per block inside the editor. Block entrance animations, by contrast, are configured individually per block and give you precise control over each effect.
 
-= How does content protection work in ExtenderX? =
-Enable **Disable Right Click**, **Disable Copy Paste**, **Disable Inspect Element**, and/or **Disable Image Drag** from **Site Enhancements > Utility & Protection**. Each layer can be toggled independently.
+= How do I enable dark mode on my WordPress site? =
 
-= Can I disable right click on my WordPress site? =
-Yes. Go to **ExtenderX > Site Enhancements > Utility & Protection** and enable **Disable Right Click**.
-
-= How do I insert header and footer code in WordPress? =
-Go to **ExtenderX > Custom Code**, create a new snippet, paste your code, and choose where it loads — the **header** (`<head>`), **body open** (after `<body>`), or **footer** (before `</body>`). It's perfect for Google Analytics, Google Tag Manager, Meta Pixel, and site verification tags — no theme file editing required.
-
-= Can I add custom CSS, HTML, or JavaScript snippets? =
-Yes. The **Custom Code** screen lets you create and manage reusable HTML, CSS, and JavaScript snippets, each with its own on/off toggle. Disabled snippets stay saved but stop running. **PHP snippets, conditional display logic, and scheduling** are available in **ExtenderX Pro**.
-
-= How do I add a back to top button to my WordPress site? =
-Enable **Back to Top** from **Site Enhancements > UI Enhancements**. ExtenderX Pro also adds a matching **Scroll to Bottom** button with the same style presets.
-
-= How do I add a scroll progress bar? =
-Enable **Scroll Progress Bar** from **Site Enhancements > UI Enhancements**.
-
-= How does the Sticky Header feature work? =
-Enable **Sticky Header** from **Site Enhancements > UI Enhancements**. Your navigation stays fixed at the top of the viewport as visitors scroll. Sticky Header is included in the **free version**.
-
-= How do I add a falling snow effect to WordPress? =
-Go to **ExtenderX > Site Enhancements > Seasonal Effects** and enable **Winter Snow** for an animated falling-snow overlay. **Autumn Leaves** and **Falling Hearts** are also free. Additional seasonal and particle effects (Christmas lights, fireworks, fireflies, confetti, and more) are available in **ExtenderX Pro**.
+Go to **ExtenderX → Site Enhancements → Appearance** and toggle **Dark Mode** on. Visitors get a floating button to switch between light and dark. The engine is DarkReader and works with any theme.
 
 = How do I put my WordPress site in maintenance mode? =
-Enable **Maintenance Mode** from **ExtenderX > Site Enhancements > Site Modes** to show visitors a maintenance screen while you work. Both **Maintenance Mode** and a **Coming Soon** launch page are included free.
+
+Go to **ExtenderX → Site Enhancements → Site Access Modes** and enable **Maintenance Mode**. Visitors see a maintenance screen; admins keep full access to the backend.
 
 = How do I create a coming soon page? =
-Enable **Coming Soon Mode** under **Site Enhancements > Site Modes**. ExtenderX displays a full-page coming-soon screen to visitors while administrators keep full access to the site. It's free, with no separate plugin required.
+
+Enable **Coming Soon Mode** under **ExtenderX → Site Enhancements → Site Access Modes**. Visitors see a full-page coming-soon screen before launch; administrators keep full site access.
+
+= How do I add Google Analytics or Google Tag Manager without editing theme files? =
+
+Go to **ExtenderX → Custom Code**, click **Add Snippet**, paste your tracking code, choose **Header** (`<head>`), **Body Open** (after `<body>`), or **Footer** (before `</body>`) as the injection point, and save. Works for Google Analytics, Google Tag Manager, Meta Pixel, AdSense, and verification tags — no theme file edits needed.
 
 = How do I add an announcement bar or notification bar? =
-Enable **Announcement Bar** from **Site Enhancements > Marketing**. You can set the message, colors, position, and make it dismissible. A **Floating CTA Button** and **CTA Pulse Animation** are also included free.
 
-= Can I add Google Analytics or Tag Manager without editing theme files? =
-Yes. Open **ExtenderX > Custom Code**, create a snippet, paste your tracking code, and choose where it loads — the `<head>`, after the opening `<body>`, or before the closing `</body>`. It works for Google Analytics, Google Tag Manager, Meta Pixel, AdSense, and site verification tags — no theme editing.
+Enable **Announcement Bar** under **ExtenderX → Site Enhancements → Marketing**. Set your message, colors, position, and whether visitors can dismiss it.
 
-= What is the difference between free and Pro? =
-The **free version** includes all 6 Gutenberg block extensions (entrance, floating, tilt, visibility, tooltip, wrapper link); the Insert Headers & Footers + HTML/CSS/JS code snippet manager; dark mode and light mode toggle; all 4 content protection features; back to top, sticky header, sticky footer, scroll progress bar, smart scroll and scrollspy; maintenance mode and coming soon page; announcement bar, floating CTA button and CTA pulse; and three seasonal effects (Winter Snow, Autumn Leaves, Falling Hearts). **ExtenderX Pro** unlocks parallax effects, custom CSS/JS per block, advanced scroll effects, PHP code snippets with conditional logic and scheduling, scroll to bottom button, scrollbar styler, custom cursor effects, smooth scrolling (Lenis), 16+ seasonal & particle effects, marketing tools (sticky WhatsApp button, countdown banner), compliance modes (cookie consent, GDPR, age verification, exit intent), and advanced appearance modes (high contrast, reading mode, night shift, glassmorphism, preloader, skeleton loader).
+= How do I add a sticky header to my WordPress site? =
 
-= How do I upgrade to ExtenderX Pro? =
-Click **Upgrade to Pro** in the ExtenderX dashboard or visit [wpxero.com/plugins/extenderx/pricing](https://wpxero.com/plugins/extenderx/pricing).
+Enable **Sticky Header** under **ExtenderX → Site Enhancements → Navigation & Scrolling**. Your existing header stays fixed at the top of the viewport as visitors scroll.
 
-= Does ExtenderX support RTL languages? =
-Yes. ExtenderX includes full RTL stylesheet support for Arabic, Hebrew, Persian, Urdu, and other RTL languages.
+= How do I add a scroll progress bar? =
+
+Enable **Scroll Progress Bar** under **ExtenderX → Site Enhancements → Navigation & Scrolling**.
+
+= How do I add a back to top button to my WordPress site? =
+
+Enable **Back to Top Button** under **ExtenderX → Site Enhancements → Navigation & Scrolling**. Pro adds a matching Scroll to Bottom button with the same style options; both can be active simultaneously.
+
+= How do I add a falling snow or seasonal animation effect? =
+
+Go to **ExtenderX → Site Enhancements → Seasonal Effects** and enable **Winter Snow**, **Autumn Leaves**, or **Falling Hearts** (all free). Pro unlocks Spring Petals, Summer Bubbles, Christmas Lights, Fireworks, Halloween Bats, Ramadan Lanterns, and more. All effects respect the visitor's "reduce motion" preference automatically.
+
+= How does content protection work? =
+
+Under **ExtenderX → Site Enhancements → Content Protection**, toggle any combination of: Disable Right Click, Disable Copy, Disable Inspect, Disable Image Drag, or Hide Admin Bar on Frontend. Each operates independently.
 
 = Can I add a WhatsApp chat button to my site? =
-Yes, with **ExtenderX Pro**. Enable **Sticky WhatsApp Button** from the Marketing section.
 
-= Does ExtenderX include cookie consent and GDPR compliance tools? =
-Yes, with **ExtenderX Pro** — Cookie Consent and GDPR Notice features are included.
+Yes, with ExtenderX Pro. Enable **Sticky WhatsApp Button** under **Site Enhancements → Marketing**.
+
+= Does ExtenderX include cookie consent and GDPR tools? =
+
+Yes, with ExtenderX Pro. Enable **Cookie Consent** or **GDPR Notice** under **Site Enhancements → Site Access Modes**.
+
+= Does ExtenderX support RTL languages? =
+
+Yes. ExtenderX ships full RTL stylesheet support for Arabic, Hebrew, Persian, Urdu, and other right-to-left languages.
+
+= How do I show or hide a block on mobile, tablet, or desktop? =
+
+In the Block Editor, select a block, open the **ExtenderX** panel, and use **Visibility Control** to toggle visibility per device independently. Visibility is applied with CSS — no duplicate HTML content.
+
+= How do I make an entire block clickable? =
+
+Enable **Wrapper Link** in the ExtenderX panel for any block and enter a URL. The entire block becomes a clickable link on the frontend.
+
+= How do I upgrade to ExtenderX Pro? =
+
+Click **Upgrade to Pro** inside the ExtenderX dashboard, or visit [wpxero.com/plugins/extenderx/pricing](https://wpxero.com/plugins/extenderx/pricing).
 
 == Screenshots ==
 
-1. **ExtenderX Block Sidebar** – Configure Gutenberg block animations directly from the block settings panel.
-2. **Entrance Animations** – Scroll-triggered entrance effects with customizable presets, duration, and easing.
-3. **3D Tilt Effect** – Interactive 3D tilt that responds to cursor movement on cards and images.
-4. **Floating Animations** – Continuous floating motion effects for hero sections and highlights.
-5. **Responsive Visibility** – Show or hide blocks on desktop, tablet, or mobile independently.
-6. **Block Library Compatibility** – Works with Kadence, Spectra, Stackable, and all core Gutenberg blocks.
-7. **ExtenderX Dashboard** – Enable Gutenberg extensions and site tools from one panel.
-8. **Performance** – Conditional asset loading keeps pages fast when animations are not in use.
-9. **Dark Mode** – Optional site-wide dark mode with visitor toggle (bonus feature).
-10. **Content Protection** – Optional disable right click, copy, inspect, and image drag tools.
+1. **Quick Start Dashboard** – Three-module overview: Site Enhancements, Gutenberg Block Extensions, and Custom Code, with at-a-glance active feature badges.
+2. **Site Enhancements — Appearance** – Dark Mode, Skeleton Loading Screen, and Preloader toggles with per-feature settings.
+3. **Site Enhancements — Navigation & Scrolling** – Back to Top, Scroll to Bottom (New), Sticky Header, Sticky Footer Bar, Scrollbar Styler, and Smooth Scrolling.
+4. **Site Enhancements — Motion & Animations (Beta)** – Site-Wide Animations and Scroll-Linked Effects engines with Import/Export for your motion configuration.
+5. **Site Enhancements — Seasonal Effects** – 18 site-wide effects grouped by Seasons, Holidays, Sales, and Ambient; Winter Snow, Autumn Leaves, and Falling Hearts are free.
+6. **Site Enhancements — Content Protection** – Disable Right Click, Copy, Inspect, Image Drag, and Hide Admin Bar controls.
+7. **Site Enhancements — Marketing** – Announcement Bar, Floating CTA Button, Sticky WhatsApp Button, CTA Pulse Animation, and Global Countdown Banner.
+8. **Site Access Modes** – Maintenance Mode, Coming Soon Mode, Age Verification, Cookie Consent, GDPR Notice, and Exit-Intent Popup.
+9. **Block Editor Extensions** – Six Gutenberg extensions (Entrance Animation, Floating Animation, Tilt, Visibility Control, Wrapper Link, Tooltip) with individual toggles.
+10. **Custom Code Snippets** – Snippet table with type (HTML/CSS/JS), injection location, logic rules, and per-snippet active toggle.
 
 == Changelog ==
 
+= 1.8.1 – July 22, 2026 =
+* New: "New" badge on the Scroll to Bottom Button card in the dashboard.
+* Improved: Pro-only toggles (Scroll to Bottom, Skeleton Loader, Preloader, Scrollbar Styler, Smooth Scrolling, Scroll-Linked Effects, and the Seasonal Effects / Marketing / Site Access Modes cards) now link directly to the upgrade page when clicked, rather than appearing as non-interactive disabled controls.
+
 = 1.8.0 – July 14, 2026 =
-* New (Pro, Beta): Motion & Animations — a new dashboard tab with two site-wide engines. Site-Wide Animations applies one reveal style to your content across every page, with block-type targeting, stagger, and per-page / per-block overrides in the editor. Scroll-Linked Effects adds parallax, scroll-progress scrub, and sticky reveals. Includes import/export of your animation setup. This feature set is in beta — behavior and options may change in upcoming releases.
-* New: Seasonal Effects — 18 site-wide effects across Seasons, Holidays, Sales, and Ambient groups. Winter Snow, Autumn Leaves, and Falling Hearts are free; Spring Petals, Summer Bubbles, Christmas Lights, Fireworks, Halloween Bats, Ramadan Lanterns, Black Friday & Cyber Monday confetti, Weather, Particle Background, Fireflies, Twinkling Stars, Floating Emojis, Floating Shapes, Light Beams, and Mouse Trail are Pro.
-* New (Pro): Advanced seasonal controls — schedule effects by date range, target specific pages, and customize effect colors and themes.
-* New (Pro): Scroll to Bottom button — a one-click jump to the end of the page, with the same style presets, icons, positions, colors, behavior, and visibility targeting as the Back to Top button. Enable both and they stack neatly in the same corner without overlapping.
+* New (Pro, Beta): Motion & Animations — Site-Wide Animations applies one reveal style across every page with block-type targeting, stagger delays, and per-page/per-block overrides in the editor. Scroll-Linked Effects adds parallax drift and scroll-progress scrub. Includes Import/Export for your motion configuration.
+* New: Seasonal Effects — 18 site-wide effects across Seasons, Holidays, Sales, and Ambient groups. Winter Snow, Autumn Leaves, and Falling Hearts are free; 15 additional effects are Pro.
+* New (Pro): Advanced seasonal controls — schedule effects by date range, target specific pages, and customize colors per effect.
+* New (Pro): Scroll to Bottom button with the same style presets, icon options, positions, and visibility targeting as Back to Top. Both buttons stack neatly when active simultaneously.
 * New (Pro): Custom Code power-ups — PHP snippets, conditional display logic, and snippet scheduling.
-* Improved: Every seasonal effect automatically honors visitors' "reduce motion" system preference.
-* Improved: Code snippets now live in a dedicated database table for faster, more reliable storage — existing snippets migrate automatically.
-* Improved: The Back to Top settings panel now powers both scroll buttons, so their customization options always stay in sync.
-* Performance: Settings storage is now split per module and no longer autoloads on every page, reducing memory use on the frontend and in the admin.
+* Improved: All seasonal effects automatically honor visitors' "prefers-reduced-motion" system preference.
+* Improved: Code snippets now use a dedicated database table for faster, more reliable storage. Existing snippets migrate automatically.
+* Improved: Back to Top settings panel now controls both scroll buttons to keep options in sync.
+* Performance: Settings storage split per module; no longer autoloads on every page request, reducing memory use site-wide.
 
 = 1.7.1 – June 21, 2026 =
-* Improved: Expanded and clarified the plugin listing so the free site tools — dark mode, maintenance mode, coming soon page, announcement bar, insert headers & footers, and seasonal snow effects — are easier to discover.
-* Added: New FAQ entries covering falling snow effects, maintenance mode, coming soon pages, announcement bars, and adding Google Analytics / Tag Manager without editing theme files.
-* Fixed: Corrected the documented free vs Pro feature split — Smart Scroll and three seasonal effects (Winter Snow, Autumn Leaves, Falling Hearts) are free; Smooth Scrolling (Lenis) is Pro.
+* Improved: Expanded plugin listing to make free site tools easier to discover.
+* Added: New FAQ entries for seasonal effects, maintenance mode, coming soon pages, announcement bars, and adding tracking scripts without editing theme files.
+* Fixed: Corrected free vs. Pro feature split — Smart Scroll and three seasonal effects are free; Smooth Scrolling (Lenis) is Pro.
 
 = 1.7.0 – June 20, 2026 =
-* New: Insert Headers & Footers + Custom Code Snippets — add HTML, CSS & JavaScript to your site's header, body, or footer and manage reusable code snippets from one dashboard. Perfect for Google Analytics, Google Tag Manager, Meta Pixel, and site verification — no theme file editing.
-* New: Site Modes section in Site Enhancements — maintenance mode, coming soon page, age verification, cookie consent, GDPR notice, and exit intent, all toggleable from the dashboard.
-* New: Redesigned admin dashboard with a cleaner, faster card-based layout for browsing block animations and site enhancement features at a glance.
-* Improved: Removed decorative emoji icons across the dashboard for a more professional, accessible interface.
-* Improved: Settings now save in a single batched request when you toggle several options quickly, with a cleaner, non-duplicating "saved" notice.
-* Improved: Consistent notification styling across every dashboard screen, including Custom Code snippets.
-* Improved: The "Upgrade to Pro" button now reflects your license — Pro users see a "Pro active" badge instead.
-* Improved: Admin dashboard accessibility — ARIA labels on feature toggles and a current-page indicator in the sidebar navigation.
-* Improved: Cleaner Gutenberg Editor and Site Enhancements screens with friendlier wording for disabled states.
-* Performance: Removed unused code from the settings dashboard for a lighter, faster admin interface.
+* New: Insert Headers & Footers + Custom Code Snippets — manage HTML, CSS, and JavaScript snippets with per-snippet toggles.
+* New: Site Access Modes — Maintenance Mode, Coming Soon Mode, Age Verification (Pro), Cookie Consent (Pro), GDPR Notice (Pro), Exit-Intent Popup (Pro).
+* New: Redesigned card-based admin dashboard.
+* Improved: Settings batch-save on rapid toggles with a clean non-duplicating notice.
+* Improved: Consistent notification styling across all dashboard screens.
+* Improved: License status reflected in the Upgrade button — Pro users see "Pro Active" badge.
+* Improved: ARIA labels on feature toggles and current-page indicator in sidebar navigation.
+* Performance: Removed unused code from the settings dashboard.
 
 = 1.6.6 – June 06, 2026 =
-* Improved: Animation-first WordPress.org listing, readme, and plugin metadata for Gutenberg block animation discoverability.
-* Added: Quick Start animation checklist and editor deep-link in the admin dashboard.
+* Improved: Animation-first plugin listing for better discoverability on WordPress.org.
+* Added: Quick Start checklist and editor deep-link in the dashboard.
 * Added: Review prompt and one-time block editor onboarding notice for new users.
 * Added: Documentation hub with block-library compatibility guides.
-* Improved: Aligned free vs Pro feature messaging across readme and licensing.
-* Removed: Scroll Effects "Coming Soon" placeholder — use Entrance Animations for scroll-triggered block motion.
+* Removed: Scroll Effects "Coming Soon" placeholder — use Entrance Animations instead.
 
 = 1.6.5 – May 11, 2026 =
-* Improved: Floating animations block wrapper and editor panel for a clearer setup flow.
+* Improved: Floating animations block wrapper and editor panel.
 * Improved: Toggle control visuals and reset button styling in block extension panels.
-* Improved: Tooltip behavior and shared extension helpers.
+* Improved: Tooltip rendering behavior and shared extension helpers.
 
 = 1.6.4 – April 11, 2026 =
-* Improved: Compatibility with latest WordPress and PHP versions.
-* Fixed: Issues with some features not working properly.
+* Improved: Compatibility with the latest WordPress and PHP versions.
+* Fixed: Several features not functioning correctly in certain environments.
 
 = 1.6.3 – April 08, 2026 =
-* Improved: Optimized memory management for enhanced plugin performance and reduced server resource consumption.
-* Improved: Redesigned settings page interface for a more intuitive and streamlined user experience.
+* Improved: Memory management and server resource optimization.
+* Improved: Settings page interface redesign.
 
 = 1.6.2 – February 24, 2026 =
-* Fixed: Resolved Sticky Header and Sticky Footer modules not functioning correctly on certain themes.
-* Fixed: Corrected gradient color rendering issues in Scrollbar Styler and Scroll Progress Bar modules.
-* Fixed: Addressed Hide Admin Bar on Frontend option not applying properly for logged-in users.
+* Fixed: Sticky Header and Sticky Footer not working correctly on certain themes.
+* Fixed: Gradient color rendering in the Scrollbar Styler and Scroll Progress Bar.
+* Fixed: Hide Admin Bar on Frontend not applying for logged-in users.
 
 = 1.6.1 – February 22, 2026 =
-* Tweaked: Dark Mode for admin dashboard.
-* Tweaked: Shortcodes for the dark mode.
-* Improved: unlock color settings for the dark mode.
-* Improved: top center and bottom center positions added for the back to top button.
-* Improved: Color settings added for the sticky header and footer.
-* Fixed: Scrollbar styler issues are resolved.
+* Improved: Dark mode admin dashboard styling.
+* Improved: Dark mode shortcode output and color settings.
+* Improved: Top center and bottom center positions for the Back to Top button.
+* Improved: Color settings for sticky header and footer.
+* Fixed: Scrollbar Styler rendering issues.
 
 = 1.6.0 – February 17, 2026 =
-* Added: Back to Top button module for enhanced site navigation and user convenience.
-* Added: Sticky Header module to keep headers visible while scrolling for better accessibility.
-* Added: Sticky Footer module for persistent footer visibility across all pages.
-* Added: Smooth Scroll module for seamless page navigation and improved browsing experience.
-* Added: Scrollspy module for automatic navigation highlighting based on scroll position.
-* Added: Scroll Progress Bar module to display reading progress indicator for visitors.
+* Added: Back to Top button.
+* Added: Sticky Header — navigation fixed at the top on scroll.
+* Added: Sticky Footer Bar — persistent footer strip.
+* Added: Smooth Scrolling (Pro) — Lenis-powered page scrolling.
+* Added: Scrollspy — active nav highlighting based on scroll position.
+* Added: Scroll Progress Bar — reading progress indicator.
 
 = 1.5.2 – February 09, 2026 =
-* Fixed: Resolved compatibility issues with WordPress 6.9 for improved stability.
-* Improved: Improved overall performance and system reliability.
-* Improved: Dark mode support for the website, providing a comfortable viewing experience in low-light environments.
+* Fixed: Compatibility with WordPress 6.9.
+* Improved: Performance, stability, and frontend dark mode support.
 
 = 1.5.1 – January 23, 2026 =
-* Added: Freemius SDK integration for better plugin management and updates.
+* Added: Freemius SDK integration.
 
 = 1.5.0 – January 23, 2026 =
-* Added: Dark Mode support for the website, providing a comfortable viewing experience in low-light environments.
-* Added: Disable Right Click functionality to protect your website content from unauthorized copying.
-* Added: Disable Copy Paste feature to prevent text content theft and improve content security.
-* Added: Disable Inspect Element option to deter users from accessing browser developer tools on your site.
-* Added: Disable Image Drag protection to prevent images from being easily downloaded via drag-and-drop.
-* Added: Hide Admin Bar on Frontend option for a cleaner visitor experience without the WordPress admin bar.
-* Improved: Introduced a comprehensive Dashboard for centralized plugin settings and feature management.
+* Added: Dark Mode for the frontend.
+* Added: Disable Right Click, Disable Copy, Disable Inspect, Disable Image Drag.
+* Added: Hide Admin Bar on Frontend.
+* Improved: Centralized ExtenderX dashboard introduced.
 
 = 1.4.5 – December 12, 2025 =
 * Improved: WordPress 6.9 compatibility.
 
 = 1.4.4 – November 11, 2025 =
-* Improved: Enhanced overall performance and system reliability.
+* Improved: Performance and reliability enhancements.
 
 = 1.4.3 – September 19, 2025 =
-* Fixed: Resolved compatibility issues with WordPress 6.8.2 for improved stability.
-* Improved: Enhanced overall performance and system reliability.
-* Fixed: Corrected preview rendering issues for floating animations in the block editor.
-* Fixed: Resolved preview display problems for tilt animations in the block editor.
+* Fixed: Compatibility with WordPress 6.8.2.
+* Fixed: Floating animation preview rendering in the block editor.
+* Fixed: Tilt animation preview rendering in the block editor.
 
 = 1.4.2 – August 17, 2025 =
-* Added: New animation presets for entrance effects.
-* Improved: Further optimized loading times for animation scripts.
-* Fixed: Compatibility issues with the latest WordPress 6.8.2.
-* Fixed: Edge case where animations wouldn't trigger on certain themes.
+* Added: New entrance animation presets.
+* Improved: Animation script loading times.
+* Fixed: Compatibility with WordPress 6.8.2.
+* Fixed: Animations not triggering on certain themes.
 
 = 1.4.1 – July 10, 2025 =
-* Improved: Enhanced tooltip styling and positioning for better user experience.
-* Improved: Optimized plugin assets for faster loading and improved performance.
-* Fixed: Resolved minor compatibility issues with WordPress 6.8.1.
-* Fixed: Addressed a bug where tooltips would not display correctly on some third-party blocks.
+* Improved: Tooltip styling, positioning, and asset optimization.
+* Fixed: Compatibility with WordPress 6.8.1.
+* Fixed: Tooltips not displaying correctly on some third-party blocks.
 
 = 1.4.0 – May 20, 2025 =
-* Added: Tooltips feature added.
+* Added: Tooltip extension for Gutenberg blocks.
 
 = 1.3.6 – May 01, 2025 =
-* Fixed: Compatibility issues with WordPress 6.8.1 have been resolved.
+* Fixed: Compatibility with WordPress 6.8.1.
 
 = 1.3.5 – March 04, 2025 =
-* Added: Unlock all pro features, happy designing:)
+* Added: Pro license activation flow.
 
 = 1.3.4 – February 17, 2025 =
-* Improved: General performance enhancements and code optimizations for a smoother user experience.
+* Improved: General performance and code optimizations.
 
 = 1.3.3 – December 21, 2024 =
-* Fixed: Resolved minor bugs and stability issues.
+* Fixed: Minor bugs and stability improvements.
 
 = 1.3.2 – December 21, 2024 =
-* Improved: System optimizations to enhance overall functionality.
+* Improved: System optimizations for overall functionality.
 
 = 1.3.1 – November 29, 2024 =
-* Fixed: Ensured full compatibility with WordPress 6.7.1, addressing any related issues.
+* Fixed: Full compatibility with WordPress 6.7.1.
 
 = 1.3.0 – November 01, 2024 =
-* Added: Wrapper Link feature introduced, allowing users to wrap entire blocks with custom links for better interaction.
-* Fixed: Compatibility issues with WordPress 6.7 have been resolved.
+* Added: Wrapper Link — make any block fully clickable with a custom URL.
+* Fixed: Compatibility with WordPress 6.7.
 
 = 1.2.0 – October 18, 2024 =
-* Added: Floating Animations feature introduced, providing new motion effects to enhance visual appeal.
-* Fixed: Resolved compatibility conflicts with Essential Blocks, Ultimate Blocks, and Kadence Blocks.
+* Added: Floating Animations.
+* Fixed: Compatibility with Essential Blocks, Ultimate Blocks, and Kadence Blocks.
 
 = 1.1.3 – October 10, 2024 =
-* Fixed: Compatibility fixes for Ghostkit and Otter Blocks to ensure seamless integration.
-* Fixed: Various minor bug fixes for improved stability.
+* Fixed: Compatibility with Ghostkit and Otter Blocks.
 
 = 1.1.2 – October 08, 2024 =
-* Fixed: Addressed compatibility issues with Spectra and GutenKit block plugins.
+* Fixed: Compatibility with Spectra and GutenKit.
 
 = 1.1.1 – October 04, 2024 =
-* Added: Easing Control added to Entrance Animations for smoother motion effects.
-* Added: Value Reset functionality implemented for Tilt Animation, allowing users to revert changes easily.
-* Improved: Enhanced Controls UI for a more intuitive user experience.
+* Added: Easing control for entrance animations.
+* Added: Value reset for tilt animation settings.
+* Improved: Block extension controls UI.
 
 = 1.1.0 – October 03, 2024 =
-* Added: Entrance Animations introduced, enabling blocks to animate on page load for better engagement.
+* Added: Entrance Animations — scroll-triggered block animations on viewport entry.
 
 = 1.0.0 – October 02, 2024 =
-* Initial Release: First official release of the plugin with core functionalities.
+* Initial release.
 
 == Upgrade Notice ==
 
 = 1.8.0 =
-Big feature release: 18 seasonal effects, the new Motion & Animations tab (Pro, beta), Scroll to Bottom button (Pro), PHP snippets with conditional logic & scheduling (Pro), plus faster snippet storage and lighter settings loading. Recommended for all users.
-
-= 1.7.1 =
-Listing and documentation update — easier discovery of the free site tools (dark mode, maintenance mode, announcement bar, snow effects, headers & footers) and a corrected free vs Pro feature breakdown. Recommended for all users.
+Major release: 18 seasonal effects, Motion & Animations with site-wide reveal and scroll-linked parallax (Pro, beta), Scroll to Bottom button (Pro), PHP snippets with conditional logic and scheduling (Pro), faster snippet storage, lighter settings loading. Recommended for all users.
 
 = 1.7.0 =
-Major free update: Insert Headers & Footers with HTML/CSS/JS code snippets, new Site Modes (maintenance, coming soon, GDPR & more), and a redesigned, faster admin dashboard. Recommended for all users.
+Major free release: Insert Headers & Footers, HTML/CSS/JS snippets, Site Access Modes (maintenance, coming soon, GDPR, and more), redesigned dashboard. Recommended for all users.
 
 = 1.6.6 =
-Animation-first listing update, onboarding checklist, and documentation hub. Recommended for all sites targeting Gutenberg block animations.
+Listing update, Quick Start checklist, documentation hub. Recommended for all sites.
 
 = 1.6.5 =
-Floating animations and block extension UI improvements; recommended update for all sites.
+Floating animations and block extension UI improvements.
 
 == License & Disclaimer ==
 

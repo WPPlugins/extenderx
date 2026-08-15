@@ -9,10 +9,6 @@ use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\ScrollToBottom;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\StickyHeader;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\StickyFooter;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\ScrollProgress;
-use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\SmartScroll;
-use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\CustomCursor;
-use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\CursorHoverEffects;
-use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\CursorGrabMode;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\ScrollbarStyler;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\SmoothScrolling;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements\Scrollspy;
@@ -33,10 +29,6 @@ class UIEnhancements extends ModuleBase {
         'sticky_header.enabled'        => StickyHeader::class,
         'sticky_footer.enabled'        => StickyFooter::class,
         'scroll_progress.enabled'      => ScrollProgress::class,
-        'smart_scroll.enabled'         => SmartScroll::class,
-        'custom_cursor.enabled'        => CustomCursor::class,
-        'cursor_hover_effects.enabled' => CursorHoverEffects::class,
-        'cursor_grab_mode.enabled'     => CursorGrabMode::class,
         'scrollbar_styler.enabled'     => ScrollbarStyler::class,
         'smooth_scrolling.enabled'     => SmoothScrolling::class,
         'scrollspy.enabled'            => Scrollspy::class,

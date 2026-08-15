@@ -4,6 +4,7 @@ namespace WPXERO\ExtenderX\Admin;
 
 use WPXERO\ExtenderX\Traits\Singleton;
 use WPXERO\ExtenderX\Core\SettingsCache;
+use WPXERO\ExtenderX\Core\ProFeatures;
 
 defined('ABSPATH') || exit;
 /**
@@ -62,6 +63,18 @@ class Enqueue {
             // Get current settings via centralized cache
             $complete_settings = SettingsCache::instance()->get_all_settings();
 
+            // Pro status, localized so the SPA has it on first paint instead
+            // of a background REST call — without this, every pro-gated
+            // switch briefly renders as "off" on each load until the async
+            // /pro-status request resolves (see audit/02-findings.md F-012).
+            // The REST route stays in place for a background refresh.
+            $pro_features = ProFeatures::instance();
+            $pro_status = [
+                'is_pro_active' => $pro_features->is_pro_active(),
+                'has_license'   => $pro_features->has_pro_license(),
+                'upgrade_url'   => $pro_features->get_upgrade_url('dashboard'),
+            ];
+
             global $wpdb;
             $theme = wp_get_theme();
 
@@ -108,6 +121,7 @@ class Enqueue {
                     'adminUrl' => admin_url(),
                     'system_info' => $system_info,
                     'site_data' => $this->get_cached_site_data(),
+                    'pro_status' => $pro_status,
                 ]
             );
 
