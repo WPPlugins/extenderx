@@ -1,3 +1,20 @@
+= 1.9.0 – August 30, 2026 =
+* New: Accessibility — a new dashboard tab with tools that let visitors adjust how your site is displayed. Free, and off until you enable it.
+* New: Accessibility toolbar — a floating button opening a panel of display controls, grouped into Text, Color, Content and Motion. Covers text size, a readable font, left-aligned text, high contrast, inverted colors, grayscale, a light background, underlined links, highlighted headings, hidden images and paused motion.
+* New: Quick profiles — Low vision, Dyslexia, Focus and Seizure safe presets that switch on a matching set of tools in one click, using only the tools you have enabled.
+* New: Visitor preferences are remembered from page to page, stored in the visitor's own browser. No cookies, and nothing is sent to a server.
+* New: Skip to Content link — lets keyboard visitors jump past your header to the main content, and moves focus properly rather than only scrolling.
+* New: Enhanced focus outlines — a configurable ring around whichever element the keyboard is on, for themes that hide the browser default.
+* New: Visitors can open the toolbar with Alt+A, and a badge on the button shows how many settings are active.
+* New (Pro): Seven more visitor tools — reading guide, reading mask, text spacing, content zoom, a dyslexia-friendly typeface, a large cursor and saturation control.
+* New (Pro): Toolbar branding — button and icon colors, icon choice, size, stacking order and hide-on-mobile.
+* New (Pro): Accessibility Statement generator — creates an editable draft page describing your accessibility work and how visitors can report problems.
+* New (Pro): Alt Text Audit — lists images in your media library with no alternative text, with a link to fix each one.
+* Improved: Premium features now stay marked with a PRO badge across the whole dashboard, including on licensed sites, so you can see what your licence provides.
+* Fixed: Premium features stayed unlocked when the ExtenderX Pro plugin was deactivated. Premium now requires the Pro plugin to be active as well as a valid licence.
+* Fixed: With a valid licence but the Pro plugin deactivated, premium features ran on the front end while the dashboard showed them locked behind an upgrade prompt. Both now agree.
+* Fixed: Settings migrations could be skipped on sites whose recorded version was already current, leaving a pending update unapplied.
+
 = 1.8.1 – July 22, 2026 =
 * New: "New" badge on the Scroll to Bottom Button card in the dashboard, highlighting the recently added feature.
 * Improved: Pro-only toggles (Scroll to Bottom, Skeleton Loader, Preloader, Scrollbar Styler, Smooth Scrolling, Scroll-Linked Effects, and the Seasonal Effects / Marketing / Site Access Modes cards) now link straight to the upgrade page when clicked, instead of just appearing disabled.

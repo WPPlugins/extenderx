@@ -12,6 +12,7 @@ use WP_Error;
 use WPXERO\ExtenderX\Traits\Singleton;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\CustomCode\SnippetTable;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\SiteWide\SiteWideCatalog;
+use WPXERO\ExtenderX\Modules\SiteEnhancement\Accessibility\AccessibilityCatalog;
 use WPXERO\ExtenderX\Core\ProFeatures;
 
 /**
@@ -58,7 +59,13 @@ class Settings extends \WP_REST_Controller {
     public function maybe_upgrade() {
         $installed = \get_option('extenderx_db_version', '0');
 
-        if (version_compare($installed, XERO_EXTENDERX_VERSION, '>=')) {
+        // The settings schema carries its own version, so check it separately:
+        // a site whose stored db_version is already current (a downgrade, or a
+        // hand-edited option) would otherwise never run a pending schema
+        // migration and would read defaults for the missing subtree forever.
+        $schema_stale = (int) \get_option(SettingsCache::MIGRATION_KEY, 0) < SettingsCache::SETTINGS_VERSION;
+
+        if (!$schema_stale && version_compare($installed, XERO_EXTENDERX_VERSION, '>=')) {
             return;
         }
 
@@ -113,6 +120,7 @@ class Settings extends \WP_REST_Controller {
                     ],
                     'site_wide'        => SiteWideCatalog::defaults(),
                 ],
+                'accessibility' => AccessibilityCatalog::defaults(),
             ],
             'builder_support' => [
                 'gutenberg' => [
@@ -262,6 +270,14 @@ class Settings extends \WP_REST_Controller {
         // Sanitize Motion & Animations settings against the catalog + pro tier.
         if (isset($settings['global']['animations']) && is_array($settings['global']['animations'])) {
             $settings['global']['animations'] = $this->sanitize_animations($settings['global']['animations']);
+        }
+
+        // Sanitize Accessibility settings against the catalog + pro tier.
+        if (isset($settings['global']['accessibility']) && is_array($settings['global']['accessibility'])) {
+            $settings['global']['accessibility'] = AccessibilityCatalog::sanitize(
+                $settings['global']['accessibility'],
+                ProFeatures::instance()->has_pro_license()
+            );
         }
 
         return $settings;

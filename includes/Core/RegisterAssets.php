@@ -89,6 +89,13 @@ class RegisterAssets {
         wp_register_script('xero-scroll-effects', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/scroll-effects/index.js', array(), $this->dist_version('modules/global/animations/scroll-effects/index.js'), true);
         wp_register_script('xero-site-wide', XERO_EXTENDERX_DIST_URL . 'modules/global/animations/site-wide/index.js', array(), $this->dist_version('modules/global/animations/site-wide/index.js'), true);
 
+        // Accessibility scripts. Versioned by file mtime — the toolbar's JS
+        // and its PHP-rendered markup share an ARIA contract, so a stale
+        // cached bundle would leave the widget half-wired.
+        wp_register_script('xero-a11y-toolbar', XERO_EXTENDERX_DIST_URL . 'modules/global/accessibility/toolbar/index.js', array(), $this->dist_version('modules/global/accessibility/toolbar/index.js'), true);
+        wp_register_script('xero-a11y-toolbar-pro', XERO_EXTENDERX_DIST_URL . 'modules/global/accessibility/toolbar-pro/index.js', array('xero-a11y-toolbar'), $this->dist_version('modules/global/accessibility/toolbar-pro/index.js'), true);
+        wp_register_script('xero-a11y-skip-link', XERO_EXTENDERX_DIST_URL . 'modules/global/accessibility/skip-link/index.js', array(), $this->dist_version('modules/global/accessibility/skip-link/index.js'), true);
+
         // Marketing scripts
         wp_register_script('xero-announcement-bar', XERO_EXTENDERX_DIST_URL . 'modules/global/marketing/announcement-bar/index.js', array(), XERO_EXTENDERX_VERSION, true);
         wp_register_script('xero-floating-cta-button', XERO_EXTENDERX_DIST_URL . 'modules/global/marketing/floating-cta-button/index.js', array(), XERO_EXTENDERX_VERSION, true);
@@ -144,6 +151,12 @@ class RegisterAssets {
         // Animation styles with RTL support
         $this->register_style_with_rtl('xero-scroll-effects', 'modules/global/animations/scroll-effects/style-style.css');
         $this->register_style_with_rtl('xero-site-wide', 'modules/global/animations/site-wide/style-style.css');
+
+        // Accessibility styles with RTL support
+        $this->register_style_with_rtl('xero-a11y-toolbar', 'modules/global/accessibility/toolbar/style-style.css');
+        $this->register_style_with_rtl('xero-a11y-toolbar-pro', 'modules/global/accessibility/toolbar-pro/style-style.css');
+        $this->register_style_with_rtl('xero-a11y-skip-link', 'modules/global/accessibility/skip-link/style-style.css');
+        $this->register_style_with_rtl('xero-a11y-focus', 'modules/global/accessibility/focus-outlines/style-style.css');
 
         // Marketing styles with RTL support
         $this->register_style_with_rtl('xero-announcement-bar', 'modules/global/marketing/announcement-bar/style-style.css');

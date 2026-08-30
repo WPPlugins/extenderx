@@ -197,21 +197,6 @@ class ProFeatures {
             'category' => 'marketing',
             'type' => 'premium'
         ],
-        'cursor_effects' => [
-            'title' => 'Custom Cursor',
-            'category' => 'ui_enhancements',
-            'type' => 'premium'
-        ],
-        'cursor_hover' => [
-            'title' => 'Cursor Hover Effects',
-            'category' => 'ui_enhancements',
-            'type' => 'premium'
-        ],
-        'cursor_grab' => [
-            'title' => 'Cursor Grab Mode',
-            'category' => 'ui_enhancements',
-            'type' => 'premium'
-        ],
         'scrollbar_style' => [
             'title' => 'Scrollbar Styler',
             'category' => 'ui_enhancements',
@@ -260,6 +245,61 @@ class ProFeatures {
             'type' => 'premium'
         ],
 
+        // Accessibility — the toolbar itself, the skip link and the focus
+        // indicator are FREE. The extra visitor tools, the widget branding
+        // bundle, preference persistence and the two admin tools below are
+        // premium. Keys match AccessibilityCatalog::PRO_TOOLS.
+        'reading_guide' => [
+            'title' => 'Reading Guide',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+        'reading_mask' => [
+            'title' => 'Reading Mask',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+        'text_spacing' => [
+            'title' => 'Text Spacing Controls',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+        'content_scaling' => [
+            'title' => 'Content Zoom',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+        'dyslexia_font' => [
+            'title' => 'Dyslexia-Friendly Font',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+        'big_cursor' => [
+            'title' => 'Large Cursor',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+        'saturation' => [
+            'title' => 'Saturation Controls',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+        'toolbar_advanced' => [
+            'title' => 'Accessibility Toolbar — Branding',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+        'statement_generator' => [
+            'title' => 'Accessibility Statement Generator',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+        'alt_text_audit' => [
+            'title' => 'Alt Text Audit',
+            'category' => 'accessibility',
+            'type' => 'premium'
+        ],
+
         // Custom Code — HTML/CSS/JS header & footer snippets are FREE.
         // Advanced capabilities are premium.
         'custom_code_php' => [
@@ -295,28 +335,35 @@ class ProFeatures {
      * @return bool
      */
     public function is_pro_active() {
+        // The constant is the signal: extenderx-pro defines it at load, so it
+        // is present exactly while that plugin is active. Note this method is
+        // itself the callback registered on the `extenderx_is_pro_active`
+        // filter, so it must never apply that filter here — doing so would
+        // recurse into itself.
         return defined('XERO_EXTENDERX_PRO_VERSION');
     }
 
     /**
      * Check if user has valid pro license
      *
+     * Premium requires BOTH the pro plugin and a valid license. The pro
+     * plugin is the gate: deactivating it locks premium features, which is
+     * the contract the dashboard and the docs describe.
+     *
+     * This deliberately does not fall back to the free plugin's own Freemius
+     * license. That fallback unlocked every premium feature on installs where
+     * the pro plugin was absent or deactivated, which made deactivating pro
+     * change nothing at all.
+     *
      * @return bool
      */
     public function has_pro_license() {
-        // First check if pro plugin is active
         if (!$this->is_pro_active()) {
-            // If no pro plugin, check free plugin Freemius for premium plan
-            if (function_exists('xero_extenderx_fs')) {
-                $freemius = xero_extenderx_fs();
-                if ($freemius && method_exists($freemius, 'can_use_premium_code')) {
-                    return $freemius->can_use_premium_code();
-                }
-            }
             return false;
         }
 
-        // Pro plugin is active, check its Freemius instance
+        // Pro is active — ask its Freemius instance (which reuses the free
+        // plugin's instance when one exists, see extenderx-pro/loader.php).
         if (function_exists('xero_extenderx_pro_fs')) {
             $freemius = xero_extenderx_pro_fs();
             if ($freemius && method_exists($freemius, 'can_use_premium_code')) {

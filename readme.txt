@@ -1,26 +1,26 @@
-=== ExtenderX – Site Enhancements, Animations & Block Extensions ===
-Version: 1.8.1
+=== ExtenderX – Accessibility, Block Animations & Site Enhancements ===
+Version: 1.9.0
 Author: WPXERO
-Author URI: https://wpxero.com/plugins/extenderx
+Author URI: https://wpxero.com
 Donate link: https://wpxero.com/plugins/extenderx/pricing
 Contributors: wpxero
-Tags: animation, dark mode, maintenance mode, scroll effects, gutenberg blocks
+Tags: accessibility, animation, dark mode, maintenance mode, scroll effects
 Requires at least: 6.2
-Tested up to: 7.0
-Stable tag: 1.8.1
+Tested up to: 7.1
+Stable tag: 1.9.0
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-All-in-one WordPress site enhancement toolkit: scroll animations, dark mode, sticky header, maintenance mode, code snippets, seasonal effects & more.
+Accessibility toolbar, scroll animations, dark mode, sticky header, maintenance mode, code snippets and 40+ more site tools in one plugin.
 
 == Description ==
 
-**ExtenderX is a complete WordPress site enhancement toolkit** — one plugin that handles scroll animations, site-wide motion effects, dark mode, navigation tools, content protection, marketing widgets, code snippets, maintenance mode, and more. Enable only what you need. Everything else loads zero assets.
+**ExtenderX is a complete WordPress site enhancement toolkit** — one plugin that handles accessibility tools, scroll animations, site-wide motion effects, dark mode, navigation tools, content protection, marketing widgets, code snippets, maintenance mode, and more. Enable only what you need. Everything else loads zero assets.
 
 It replaces a stack of single-purpose plugins with a single, well-organized dashboard covering three areas: **Site Enhancements** (site-wide tools for any theme), **Block Editor Extensions** (Gutenberg-specific block animations), and **Custom Code** (header/footer scripts and snippet management).
 
-[View demo →](https://wordpress.org/plugins/extenderx/?preview=1) | [Pro pricing →](https://wpxero.com/plugins/extenderx/pricing)
+[View demo →](https://wpxero.com/plugins/extenderx) | [Pro pricing →](https://wpxero.com/plugins/extenderx/pricing)
 
 ---
 
@@ -33,6 +33,26 @@ Site Enhancements work on any WordPress theme — classic or block, with or with
 - **Skeleton Loading Screen** (Pro) — show a skeleton placeholder while page content loads.
 - **Preloader** (Pro) — display a branded animation before the page reveals.
 
+**Accessibility**
+Tools that let visitors adjust how your site is displayed, so they can read and navigate it more comfortably. Everything is off until you enable it, nothing is fetched from an external service, and no visitor data leaves their browser. These tools are one part of an accessible site — your content, your markup and your own testing matter at least as much.
+
+- **Accessibility Toolbar** — a floating button that opens a panel of display controls, grouped into Text, Color, Content, and Motion & reading. Free tools: text size, a readable font, left-aligned text, high contrast, inverted colors, grayscale, a light background, underlined links, highlighted headings, hidden images, and paused motion.
+- **Quick profiles** — **Low vision**, **Dyslexia**, **Focus** and **Seizure safe** each switch on a matching set of tools in one click, using only the tools you have enabled. Press again to clear.
+- **Keyboard shortcut** — visitors open and close the panel with **Alt+A** from anywhere on the page. A badge on the button shows how many settings are active, and **Reset all** clears them.
+- **Remembered preferences** — a visitor's choices follow them from page to page, stored in their own browser. No cookies, nothing identifying recorded, and nothing sent to your server.
+- **Skip to Content Link** — lets keyboard visitors jump past the header straight to your main content. Hidden until focused, and it moves focus properly rather than only scrolling. If your target selector doesn't match, common landmarks are tried automatically.
+- **Enhanced Focus Outlines** — a configurable ring (color, thickness, offset) around whichever element the keyboard is on, for themes that hide or wash out the browser default. Appears for keyboard input, not mouse clicks.
+
+You choose which side the button sits on, how far up from the bottom, which tools appear, and whether the profiles row and the shortcut are offered.
+
+**Pro adds:**
+- **Seven more visitor tools** — reading guide, reading mask, text spacing, content zoom, a dyslexia-friendly typeface, a large cursor, and saturation control.
+- **Toolbar branding** — button and icon colors, four icon choices, button size, stacking order, and hide-on-mobile.
+- **Accessibility Statement** — generates an editable *draft* page describing the steps you take, what the site offers, what is still unfinished, and how visitors can report a problem. Written as prompts for you to complete; it asserts nothing about meeting any particular standard or law on your behalf.
+- **Alt Text Audit** — lists images in your media library with no alternative text, paginated for large libraries, with a link to fix each one.
+
+The toolbar is itself keyboard operable, announces changes to screen readers, and honors the visitor's "prefers-reduced-motion" system setting — motion starts paused for those visitors, and turning that off will not force animations back on for them.
+
 **Navigation & Scrolling**
 - **Back to Top Button** — floating button with style presets, icon, position, and visibility options.
 - **Scroll to Bottom Button** (Pro) — one-click jump to the bottom of the page; stacks neatly alongside the Back to Top button.
@@ -44,10 +64,10 @@ Site Enhancements work on any WordPress theme — classic or block, with or with
 - **Scrollspy** — automatically highlights the active navigation link based on scroll position.
 - **Smart Scroll** — auto-hides the header when scrolling down, reveals it when scrolling up.
 
-**Motion & Animations** (Pro, Beta)
-- **Site-Wide Animations** — set one reveal style and it applies automatically to your content across every page. Supports block-type targeting, stagger delays, and per-page or per-block overrides directly in the editor.
-- **Scroll-Linked Effects** — parallax drift and scroll-progress scrub for elements you target.
-- **Import / Export** — back up your Motion configuration or move it between sites.
+**Motion & Animations** (Beta)
+- **Site-Wide Animations** — set one reveal style and it applies automatically to your content across every page. Supports block-type targeting, stagger delays, and per-page or per-block overrides directly in the editor. Free.
+- **Scroll-Linked Effects** (Pro) — parallax drift and scroll-progress scrub for elements you target.
+- **Import / Export** (Pro) — back up your Motion configuration or move it between sites.
 
 **Seasonal Effects**
 Free: Winter Snow, Autumn Leaves, Falling Hearts.
@@ -114,10 +134,10 @@ Pro adds PHP snippets, conditional display logic (show snippets on specific page
 ### Free vs. Pro at a Glance
 
 **Free includes:**
-All 6 Block Editor extensions · Insert Headers & Footers + HTML/CSS/JS snippets · Dark Mode · Back to Top button · Sticky Header · Sticky Footer Bar · Scroll Progress Bar · Smart Scroll · Scrollspy · Maintenance Mode · Coming Soon Mode · Announcement Bar · Floating CTA Button · CTA Pulse Animation · Winter Snow · Autumn Leaves · Falling Hearts · All 5 Content Protection tools · Full RTL support
+All 6 Block Editor extensions · Accessibility Toolbar with 11 visitor tools, 4 quick profiles, Alt+A shortcut and remembered preferences · Skip to Content link · Enhanced Focus Outlines · Site-Wide Animations (beta) · Insert Headers & Footers + HTML/CSS/JS snippets · Dark Mode · Back to Top button · Sticky Header · Sticky Footer Bar · Scroll Progress Bar · Smart Scroll · Scrollspy · Maintenance Mode · Coming Soon Mode · Announcement Bar · Floating CTA Button · CTA Pulse Animation · Winter Snow · Autumn Leaves · Falling Hearts · All 5 Content Protection tools · Full RTL support
 
 **Pro unlocks:**
-Site-Wide Animations (beta) · Scroll-Linked Effects (parallax, scrub) · Motion Import/Export · Scroll to Bottom button · Smooth Scrolling (Lenis) · Scrollbar Styler · Skeleton Loading Screen · Preloader · Spring Petals · Summer Bubbles · 14 additional seasonal & particle effects · Advanced seasonal scheduling and targeting · Sticky WhatsApp Button · Global Countdown Banner · Age Verification · Cookie Consent · GDPR Notice · Exit-Intent Popup · PHP code snippets · Conditional snippet display · Snippet scheduling
+7 more accessibility visitor tools (reading guide, reading mask, text spacing, content zoom, dyslexia font, large cursor, saturation) · Accessibility toolbar branding · Accessibility Statement generator · Alt Text Audit · Scroll-Linked Effects (parallax, scrub) · Motion Import/Export · Scroll to Bottom button · Smooth Scrolling (Lenis) · Scrollbar Styler · Skeleton Loading Screen · Preloader · Spring Petals · Summer Bubbles · 14 additional seasonal & particle effects · Advanced seasonal scheduling and targeting · Sticky WhatsApp Button · Global Countdown Banner · Age Verification · Cookie Consent · GDPR Notice · Exit-Intent Popup · PHP code snippets · Conditional snippet display · Snippet scheduling
 
 [See all Pro features →](https://wpxero.com/plugins/extenderx/pricing)
 
@@ -126,7 +146,7 @@ Site-Wide Animations (beta) · Scroll-Linked Effects (parallax, scrub) · Motion
 1. In your WordPress admin, go to **Plugins → Add New**, search for **ExtenderX**, then click **Install Now** and **Activate**. Or upload the `extenderx` folder to `/wp-content/plugins/` manually.
 2. After activation, open **ExtenderX** in the left admin menu.
 3. Use the **Quick Start** screen to enable the modules you want: Site Enhancements, Block Editor extensions, and/or Custom Code.
-4. Configure each module from the sidebar: **Site Enhancements** for site-wide tools, **Block Editor** for Gutenberg block extensions, **Custom Code** for header/footer scripts and snippets.
+4. Configure each module from the sidebar: **Site Enhancements** for site-wide tools (including the **Accessibility** tab), **Block Editor** for Gutenberg block extensions, **Custom Code** for header/footer scripts and snippets.
 5. For block animations: edit any page or post, select a block, and open the **ExtenderX** panel in the right sidebar.
 
 == Frequently Asked Questions ==
@@ -134,6 +154,38 @@ Site-Wide Animations (beta) · Scroll-Linked Effects (parallax, scrub) · Motion
 = What makes ExtenderX different from other animation plugins? =
 
 Most animation plugins only animate their own blocks, or require you to switch to a different page builder. ExtenderX does two things others don't: it adds animations to every block you already use (any Gutenberg block, any plugin), and it bundles a full suite of site-wide tools — dark mode, sticky header, maintenance mode, seasonal effects, code snippets, marketing widgets — so you don't need a separate plugin for each. One dashboard, one plugin, conditional asset loading throughout.
+
+= What accessibility tools does ExtenderX include, and are they free? =
+
+The core tools are free: an **Accessibility Toolbar** with 11 visitor display controls (text size, readable font, left-aligned text, high contrast, inverted colors, grayscale, light background, underlined links, highlighted headings, hidden images, paused motion), four **quick profiles** (Low vision, Dyslexia, Focus, Seizure safe), an **Alt+A** keyboard shortcut, remembered preferences, a **Skip to Content** link, and **Enhanced Focus Outlines**. Pro adds seven more visitor tools, toolbar branding, an Accessibility Statement generator, and an Alt Text Audit.
+
+= Does this plugin make my site WCAG, ADA, or EAA compliant? =
+
+No — and be careful with any plugin that claims otherwise. ExtenderX gives visitors control over how your site is displayed and gives you two tools for finding problems in your own content. Compliance depends on your content, your markup, your theme, and your own testing with real assistive technology. Treat these tools as one part of the work, not a substitute for it.
+
+= How do I add an accessibility widget to my WordPress site? =
+
+Go to **ExtenderX → Site Enhancements → Accessibility** and enable **Accessibility Toolbar**. Use the gear icon to pick which side the button sits on, how far up from the bottom, which tools appear, and whether the quick profiles row and the Alt+A shortcut are offered. Nothing loads on your site until you enable it.
+
+= Does the accessibility toolbar set cookies or send visitor data anywhere? =
+
+No. A visitor's choices are stored in their own browser so they carry from page to page. No cookies are set, nothing identifying is recorded, nothing is sent to your server, and nothing is fetched from an external service. You can switch remembering off in the toolbar settings, though visitors then have to set their preferences again on every page.
+
+= How do I add a skip to content link? =
+
+Enable **Skip to Content Link** under **ExtenderX → Site Enhancements → Accessibility** and set **Target** to a CSS selector for your main content area — `#main` suits most themes. The link stays invisible until a keyboard visitor tabs to it, then moves focus into the content rather than only scrolling. If the selector matches nothing, common landmarks are tried automatically, so it keeps working if you change themes.
+
+= My theme hides the keyboard focus ring. Can ExtenderX fix that? =
+
+Yes. Enable **Enhanced Focus Outlines** under **ExtenderX → Site Enhancements → Accessibility** and set the ring's color, thickness, and offset. It appears for keyboard and similar input but not for mouse clicks.
+
+= How do I find images that are missing alt text? =
+
+With ExtenderX Pro, open **ExtenderX → Site Enhancements → Accessibility** and use **Alt Text Audit**. It lists media library images with no alternative text and links to each one for editing; results are paginated so it stays fast on large libraries. When writing alt text, describe what the image conveys in context. If an image is purely decorative, leaving it empty is the correct choice.
+
+= Does the accessibility toolbar respect the "reduce motion" system setting? =
+
+Yes. If a visitor's system asks for reduced motion, the toolbar starts with motion already paused, and switching that off will not force animations back on for them. The toolbar itself is keyboard operable and announces changes to screen readers.
 
 = Does ExtenderX work with any WordPress theme? =
 
@@ -161,7 +213,7 @@ No. Every module uses conditional asset loading. Animation scripts only load on 
 
 = What is Site-Wide Animations and how is it different from block entrance animations? =
 
-Site-Wide Animations (Pro, beta) lets you set a single reveal style — such as Flip Y — once from the dashboard, and it applies automatically to your content across every page without manually configuring each block. You can still override it per page or per block inside the editor. Block entrance animations, by contrast, are configured individually per block and give you precise control over each effect.
+Site-Wide Animations (free, beta) lets you set a single reveal style — such as Flip Y — once from the dashboard, and it applies automatically to your content across every page without manually configuring each block. You can still override it per page or per block inside the editor. Block entrance animations, by contrast, are configured individually per block and give you precise control over each effect.
 
 = How do I enable dark mode on my WordPress site? =
 
@@ -231,16 +283,35 @@ Click **Upgrade to Pro** inside the ExtenderX dashboard, or visit [wpxero.com/pl
 
 1. **Quick Start Dashboard** – Three-module overview: Site Enhancements, Gutenberg Block Extensions, and Custom Code, with at-a-glance active feature badges.
 2. **Site Enhancements — Appearance** – Dark Mode, Skeleton Loading Screen, and Preloader toggles with per-feature settings.
-3. **Site Enhancements — Navigation & Scrolling** – Back to Top, Scroll to Bottom (New), Sticky Header, Sticky Footer Bar, Scrollbar Styler, and Smooth Scrolling.
-4. **Site Enhancements — Motion & Animations (Beta)** – Site-Wide Animations and Scroll-Linked Effects engines with Import/Export for your motion configuration.
-5. **Site Enhancements — Seasonal Effects** – 18 site-wide effects grouped by Seasons, Holidays, Sales, and Ambient; Winter Snow, Autumn Leaves, and Falling Hearts are free.
-6. **Site Enhancements — Content Protection** – Disable Right Click, Copy, Inspect, Image Drag, and Hide Admin Bar controls.
-7. **Site Enhancements — Marketing** – Announcement Bar, Floating CTA Button, Sticky WhatsApp Button, CTA Pulse Animation, and Global Countdown Banner.
-8. **Site Access Modes** – Maintenance Mode, Coming Soon Mode, Age Verification, Cookie Consent, GDPR Notice, and Exit-Intent Popup.
-9. **Block Editor Extensions** – Six Gutenberg extensions (Entrance Animation, Floating Animation, Tilt, Visibility Control, Wrapper Link, Tooltip) with individual toggles.
-10. **Custom Code Snippets** – Snippet table with type (HTML/CSS/JS), injection location, logic rules, and per-snippet active toggle.
+3. **Site Enhancements — Accessibility** – Accessibility Toolbar, Skip to Content Link, Enhanced Focus Outlines, Accessibility Statement, and Alt Text Audit, with the toolbar's tool, profile, and branding settings.
+4. **Site Enhancements — Navigation & Scrolling** – Back to Top, Scroll to Bottom (New), Sticky Header, Sticky Footer Bar, Scrollbar Styler, and Smooth Scrolling.
+5. **Site Enhancements — Motion & Animations (Beta)** – Site-Wide Animations and Scroll-Linked Effects engines with Import/Export for your motion configuration.
+6. **Site Enhancements — Seasonal Effects** – 18 site-wide effects grouped by Seasons, Holidays, Sales, and Ambient; Winter Snow, Autumn Leaves, and Falling Hearts are free.
+7. **Site Enhancements — Content Protection** – Disable Right Click, Copy, Inspect, Image Drag, and Hide Admin Bar controls.
+8. **Site Enhancements — Marketing** – Announcement Bar, Floating CTA Button, Sticky WhatsApp Button, CTA Pulse Animation, and Global Countdown Banner.
+9. **Site Access Modes** – Maintenance Mode, Coming Soon Mode, Age Verification, Cookie Consent, GDPR Notice, and Exit-Intent Popup.
+10. **Block Editor Extensions** – Six Gutenberg extensions (Entrance Animation, Floating Animation, Tilt, Visibility Control, Wrapper Link, Tooltip) with individual toggles.
+11. **Custom Code Snippets** – Snippet table with type (HTML/CSS/JS), injection location, logic rules, and per-snippet active toggle.
 
 == Changelog ==
+
+= 1.9.0 – August 30, 2026 =
+* New: Accessibility — a new dashboard tab with tools that let visitors adjust how your site is displayed. Free, and off until you enable it.
+* New: Accessibility toolbar — a floating button opening a panel of display controls, grouped into Text, Color, Content and Motion. Covers text size, a readable font, left-aligned text, high contrast, inverted colors, grayscale, a light background, underlined links, highlighted headings, hidden images and paused motion.
+* New: Quick profiles — Low vision, Dyslexia, Focus and Seizure safe presets that switch on a matching set of tools in one click, using only the tools you have enabled.
+* New: Visitor preferences are remembered from page to page, stored in the visitor's own browser. No cookies, and nothing is sent to a server.
+* New: Skip to Content link — lets keyboard visitors jump past your header to the main content, and moves focus properly rather than only scrolling.
+* New: Enhanced focus outlines — a configurable ring around whichever element the keyboard is on, for themes that hide the browser default.
+* New: Visitors can open the toolbar with Alt+A, and a badge on the button shows how many settings are active.
+* New (Pro): Seven more visitor tools — reading guide, reading mask, text spacing, content zoom, a dyslexia-friendly typeface, a large cursor and saturation control.
+* New (Pro): Toolbar branding — button and icon colors, icon choice, size, stacking order and hide-on-mobile.
+* New (Pro): Accessibility Statement generator — creates an editable draft page describing your accessibility work and how visitors can report problems.
+* New (Pro): Alt Text Audit — lists images in your media library with no alternative text, with a link to fix each one.
+* Changed: Site-Wide Animations (beta) is now free for everyone. Scroll-Linked Effects and Motion Import/Export remain Pro.
+* Improved: Premium features now stay marked with a PRO badge across the whole dashboard, including on licensed sites, so you can see what your licence provides.
+* Fixed: Premium features stayed unlocked when the ExtenderX Pro plugin was deactivated. Premium now requires the Pro plugin to be active as well as a valid licence.
+* Fixed: With a valid licence but the Pro plugin deactivated, premium features ran on the front end while the dashboard showed them locked behind an upgrade prompt. Both now agree.
+* Fixed: Settings migrations could be skipped on sites whose recorded version was already current, leaving a pending update unapplied.
 
 = 1.8.1 – July 22, 2026 =
 * New: "New" badge on the Scroll to Bottom Button card in the dashboard.
@@ -394,6 +465,9 @@ Click **Upgrade to Pro** inside the ExtenderX dashboard, or visit [wpxero.com/pl
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.9.0 =
+Adds a free Accessibility module: a visitor toolbar with 11 display controls, quick profiles, an Alt+A shortcut and remembered preferences, plus a skip-to-content link and enhanced focus outlines. Site-Wide Animations (beta) is now free. Premium features now require the ExtenderX Pro plugin to be active as well as a valid licence.
 
 = 1.8.0 =
 Major release: 18 seasonal effects, Motion & Animations with site-wide reveal and scroll-linked parallax (Pro, beta), Scroll to Bottom button (Pro), PHP snippets with conditional logic and scheduling (Pro), faster snippet storage, lighter settings loading. Recommended for all users.

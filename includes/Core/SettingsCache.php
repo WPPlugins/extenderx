@@ -21,6 +21,7 @@ if (!defined('ABSPATH')) {
  *   - extenderx_mod_ui         (autoload=no)
  *   - extenderx_mod_utilities  (autoload=no)
  *   - extenderx_mod_marketing  (autoload=no)
+ *   - extenderx_mod_accessibility (autoload=no)
  *   - extenderx_mod_builders   (autoload=no)
  *
  * The REST API and React admin panel continue to work with the full
@@ -47,6 +48,7 @@ class SettingsCache {
         'utility_protection' => 'extenderx_mod_utilities',
         'marketing'          => 'extenderx_mod_marketing',
         'custom_code'        => 'extenderx_mod_custom_code',
+        'accessibility'      => 'extenderx_mod_accessibility',
     ];
 
     /** Core settings option (autoloaded — small) */
@@ -62,7 +64,7 @@ class SettingsCache {
     const MIGRATION_KEY = 'extenderx_settings_version';
 
     /** Current settings schema version */
-    const SETTINGS_VERSION = 4;
+    const SETTINGS_VERSION = 5;
 
     /**
      * Per-module lazy-loaded cache.
@@ -136,6 +138,11 @@ class SettingsCache {
         // the rebuilt `site_wide` engine, so upgrading users keep their reveal.
         if ($version < 4) {
             $this->migrate_to_v4();
+        }
+
+        // v4 → v5: introduce the Accessibility module option.
+        if ($version < 5) {
+            $this->migrate_to_v5();
         }
 
         update_option(self::MIGRATION_KEY, self::SETTINGS_VERSION, true);
@@ -215,6 +222,21 @@ class SettingsCache {
         $all['global']['animations']['entrance_effects']['enabled'] = false;
 
         $this->save_all_settings($all);
+    }
+
+    /**
+     * v4 → v5 migration: ensure the Accessibility module option exists.
+     *
+     * The module master switch defaults to enabled so its features are ready
+     * to turn on, but every individual feature ships off — nothing changes on
+     * the front end until an admin opts in.
+     *
+     * @return void
+     */
+    private function migrate_to_v5() {
+        if (get_option('extenderx_mod_accessibility', null) === null) {
+            update_option('extenderx_mod_accessibility', ['enabled' => true], false);
+        }
     }
 
     /**
