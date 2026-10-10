@@ -300,6 +300,44 @@ class ProFeatures {
             'type' => 'premium'
         ],
 
+        // Save & Go — the five navigation actions, both editor integrations
+        // and every supported post type are FREE. The premium tier adds the
+        // three actions below, the advanced button placements, choosing the
+        // default action, and Bulk Add. Keys match
+        // SaveAndGoCatalog::pro_feature_key() / its PRO_KEY_* constants.
+        'save_go_duplicate' => [
+            'title' => 'Save & Duplicate',
+            'category' => 'save_and_go',
+            'type' => 'premium'
+        ],
+        'save_go_return' => [
+            'title' => 'Save & Return',
+            'category' => 'save_and_go',
+            'type' => 'premium'
+        ],
+        'save_go_new_window' => [
+            'title' => 'Save & View in New Window',
+            'category' => 'save_and_go',
+            'type' => 'premium'
+        ],
+        'save_go_button_modes' => [
+            'title' => 'Save & Go — Classic Editor Button Placement',
+            'category' => 'save_and_go',
+            'type' => 'premium'
+        ],
+        'save_go_default_action' => [
+            'title' => 'Save & Go — Default Action',
+            'category' => 'save_and_go',
+            'type' => 'premium'
+        ],
+        // Matches the `bulk_add` settings subkey so ModuleBase derives this
+        // key from the Save & Go feature map on its own.
+        'bulk_add' => [
+            'title' => 'Save & Go — Bulk Add',
+            'category' => 'save_and_go',
+            'type' => 'premium'
+        ],
+
         // Custom Code — HTML/CSS/JS header & footer snippets are FREE.
         // Advanced capabilities are premium.
         'custom_code_php' => [

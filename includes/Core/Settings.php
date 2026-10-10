@@ -13,6 +13,7 @@ use WPXERO\ExtenderX\Traits\Singleton;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\CustomCode\SnippetTable;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\Animations\SiteWide\SiteWideCatalog;
 use WPXERO\ExtenderX\Modules\SiteEnhancement\Accessibility\AccessibilityCatalog;
+use WPXERO\ExtenderX\Modules\SiteEnhancement\SaveAndGo\SaveAndGoCatalog;
 use WPXERO\ExtenderX\Core\ProFeatures;
 
 /**
@@ -121,6 +122,7 @@ class Settings extends \WP_REST_Controller {
                     'site_wide'        => SiteWideCatalog::defaults(),
                 ],
                 'accessibility' => AccessibilityCatalog::defaults(),
+                'save_and_go' => SaveAndGoCatalog::defaults(),
             ],
             'builder_support' => [
                 'gutenberg' => [
@@ -276,6 +278,14 @@ class Settings extends \WP_REST_Controller {
         if (isset($settings['global']['accessibility']) && is_array($settings['global']['accessibility'])) {
             $settings['global']['accessibility'] = AccessibilityCatalog::sanitize(
                 $settings['global']['accessibility'],
+                ProFeatures::instance()->has_pro_license()
+            );
+        }
+
+        // Sanitize Save & Go settings against the catalog + pro tier.
+        if (isset($settings['global']['save_and_go']) && is_array($settings['global']['save_and_go'])) {
+            $settings['global']['save_and_go'] = SaveAndGoCatalog::sanitize(
+                $settings['global']['save_and_go'],
                 ProFeatures::instance()->has_pro_license()
             );
         }

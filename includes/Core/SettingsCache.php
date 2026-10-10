@@ -22,6 +22,7 @@ if (!defined('ABSPATH')) {
  *   - extenderx_mod_utilities  (autoload=no)
  *   - extenderx_mod_marketing  (autoload=no)
  *   - extenderx_mod_accessibility (autoload=no)
+ *   - extenderx_mod_save_and_go (autoload=no)
  *   - extenderx_mod_builders   (autoload=no)
  *
  * The REST API and React admin panel continue to work with the full
@@ -49,6 +50,7 @@ class SettingsCache {
         'marketing'          => 'extenderx_mod_marketing',
         'custom_code'        => 'extenderx_mod_custom_code',
         'accessibility'      => 'extenderx_mod_accessibility',
+        'save_and_go'        => 'extenderx_mod_save_and_go',
     ];
 
     /** Core settings option (autoloaded — small) */
@@ -64,7 +66,7 @@ class SettingsCache {
     const MIGRATION_KEY = 'extenderx_settings_version';
 
     /** Current settings schema version */
-    const SETTINGS_VERSION = 5;
+    const SETTINGS_VERSION = 6;
 
     /**
      * Per-module lazy-loaded cache.
@@ -143,6 +145,11 @@ class SettingsCache {
         // v4 → v5: introduce the Accessibility module option.
         if ($version < 5) {
             $this->migrate_to_v5();
+        }
+
+        // v5 → v6: introduce the Save & Go module option.
+        if ($version < 6) {
+            $this->migrate_to_v6();
         }
 
         update_option(self::MIGRATION_KEY, self::SETTINGS_VERSION, true);
@@ -236,6 +243,25 @@ class SettingsCache {
     private function migrate_to_v5() {
         if (get_option('extenderx_mod_accessibility', null) === null) {
             update_option('extenderx_mod_accessibility', ['enabled' => true], false);
+        }
+    }
+
+    /**
+     * v5 → v6 migration: ensure the Save & Go module option exists.
+     *
+     * The module master switch defaults to enabled and its free actions ship
+     * on, so the editor control is useful the moment someone looks for it.
+     * Nothing on the front end changes — Save & Go has no front-end side.
+     *
+     * @return void
+     */
+    private function migrate_to_v6() {
+        if (get_option('extenderx_mod_save_and_go', null) === null) {
+            update_option(
+                'extenderx_mod_save_and_go',
+                \WPXERO\ExtenderX\Modules\SiteEnhancement\SaveAndGo\SaveAndGoCatalog::defaults(),
+                false
+            );
         }
     }
 

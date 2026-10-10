@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ExtenderX – Accessibility, Block Animations & Site Enhancements 1.9.0\n"
+"Project-Id-Version: ExtenderX – Accessibility, Block Animations & Site Enhancements 1.10.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/extenderx\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-30T02:57:26+00:00\n"
+"POT-Creation-Date: 2026-09-19T10:07:19+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: extenderx\n"
@@ -53,6 +53,7 @@ msgstr ""
 
 #: includes/Admin/Enqueue.php:187
 #: includes/Admin/Enqueue.php:205
+#: includes/Modules/SiteEnhancement/SaveAndGo/Duplicator.php:150
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AltTextAuditPanel.js:75
 msgid "(no title)"
@@ -60,7 +61,7 @@ msgstr ""
 
 #: includes/Admin/Menu.php:20
 #: includes/Admin/Menu.php:21
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: dist/extensions/editor.js:1
 #: packages/admin/src/index.js:230
 #: packages/extensions/src/index.js:57
@@ -83,37 +84,37 @@ msgstr ""
 msgid "Maybe later"
 msgstr ""
 
-#: includes/Core/Settings.php:177
+#: includes/Core/Settings.php:179
 msgid "User don't have permissions to change options."
 msgstr ""
 
-#: includes/Core/Settings.php:190
+#: includes/Core/Settings.php:192
 msgid "User don't have permissions to view options."
 msgstr ""
 
-#: includes/Core/Settings.php:220
+#: includes/Core/Settings.php:222
 msgid "Settings updated successfully."
 msgstr ""
 
-#: includes/Core/Settings.php:225
+#: includes/Core/Settings.php:227
 msgid "Invalid settings data provided."
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/Accessibility/AccessibilityCatalog.php:166
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/components/AccessibilitySettingsModal.js:446
-#: packages/admin/src/pages/PageGlobalEffects.js:536
+#: packages/admin/src/pages/PageGlobalEffects.js:535
 msgid "Skip to content"
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:90
 #: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:107
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:217
-#: packages/admin/src/pages/PageGlobalEffects.js:809
-#: packages/admin/src/pages/PageGlobalEffects.js:814
+#: packages/admin/src/pages/PageGlobalEffects.js:808
+#: packages/admin/src/pages/PageGlobalEffects.js:813
 msgid "Accessibility Statement"
 msgstr ""
 
@@ -414,25 +415,27 @@ msgid "Could not create the snippet."
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:227
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:415
 msgid "Snippet created."
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:255
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:414
 msgid "Snippet updated."
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:280
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:375
 msgid "Snippet deleted."
 msgstr ""
 
 #. translators: %s: original snippet title.
+#. translators: %s: original post title.
 #: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:338
+#: includes/Modules/SiteEnhancement/SaveAndGo/Duplicator.php:154
 #, php-format
 msgid "%s (copy)"
 msgstr ""
@@ -442,7 +445,7 @@ msgid "Could not duplicate the snippet."
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:354
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:355
 msgid "Snippet duplicated."
 msgstr ""
@@ -500,6 +503,344 @@ msgstr ""
 msgid "Start Chat"
 msgstr ""
 
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:96
+#: includes/Modules/SiteEnhancement/SaveAndGo/RestController.php:210
+msgid "Save & Go is switched off for this site."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:104
+msgid "Bulk Add needs an active ExtenderX Pro licence."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:114
+msgid "Bulk Add is switched off for this site."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:122
+msgid "You are not allowed to create content."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:178
+#: dist/admin/admin.js:6
+#: packages/admin/src/components/BulkAddPanel.js:192
+msgid "Add at least one title."
+msgstr ""
+
+#. translators: %d: maximum number of posts per batch.
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:188
+#, php-format
+msgid "Bulk Add creates up to %d posts at a time."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:205
+#: includes/Modules/SiteEnhancement/SaveAndGo/Duplicator.php:84
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:301
+msgid "You are not allowed to create posts of this type."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:302
+msgid "That row could not be read."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:308
+msgid "A title is required."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:316
+msgid "You are not allowed to use that status."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:354
+msgid "That parent does not exist."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/BulkAdd.php:358
+msgid "You are not allowed to use that parent."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Duplicator.php:66
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:210
+msgid "That post could not be found."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Duplicator.php:74
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:218
+#: includes/Modules/SiteEnhancement/SaveAndGo/RestController.php:117
+msgid "You are not allowed to edit this post."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Duplicator.php:92
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:226
+msgid "Save & Go is not available for this post type."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:220
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorGutenberg.php:169
+msgid "Choose a Save & Go action"
+msgstr ""
+
+#. translators: %s: the WordPress save verb — "Save", "Update"…
+#. translators: %s: the WordPress save verb — "Save" or "Update".
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:222
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorGutenberg.php:171
+#, php-format
+msgctxt "Save & Go button label"
+msgid "%s only"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:223
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorGutenberg.php:167
+#: dist/admin/admin.js:2
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/components/FeatureSettingsModal.js:230
+#: packages/admin/src/components/SaveAndGoPlacementDrawer.js:219
+#: packages/admin/src/pages/PageCustomCode.js:1037
+msgid "Saving…"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:226
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorGutenberg.php:165
+msgid "Save"
+msgstr ""
+
+#. translators: %s: a Save & Go action name, e.g. "Save & Duplicate".
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:228
+#, php-format
+msgctxt "Save & Go action name with a Pro suffix"
+msgid "%s (Pro)"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:261
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:274
+#: packages/admin/src/pages/index.js:77
+#: packages/admin/src/pages/PageSaveAndGo.js:448
+msgid "Save & Go"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:392
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:283
+#: includes/Modules/SiteEnhancement/SaveAndGo/RestController.php:226
+msgid "That Save & Go action is not available."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:419
+msgid "Saved. Open this post on the front end:"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:421
+msgid "Open in a new tab"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorClassic.php:482
+msgid "Open"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorGutenberg.php:166
+msgid "Update"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/EditorGutenberg.php:168
+msgid "Saving the post. This tab will open it once the save is done."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:157
+msgid "You are at the last post."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:158
+msgid "You are at the first post."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:166
+msgid "This post type has no front end to open."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:333
+msgid "You are not allowed to browse posts of this type."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:367
+msgid "There is no next post to edit."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:368
+msgid "There is no previous post to edit."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:378
+msgid "That post cannot be opened in the editor."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:404
+msgid "This post type has no front-end page to open."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/Navigator.php:417
+msgid "This post does not have a front-end address yet."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/RestController.php:181
+msgid "The copy was created but could not be opened."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/RestController.php:218
+msgid "That Save & Go action needs an active ExtenderX Pro licence."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:165
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:285
+#: packages/admin/src/pages/PageSaveAndGo.js:49
+msgid "Save & New"
+msgstr ""
+
+#. translators: %s: the WordPress save verb — "Save" or "Update".
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:167
+#, php-format
+msgctxt "Save & Go button label"
+msgid "%s & New"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:168
+msgid "Save this post and start a new one of the same type."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:175
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:293
+#: packages/admin/src/pages/PageSaveAndGo.js:59
+msgid "Save & List"
+msgstr ""
+
+#. translators: %s: the WordPress save verb — "Save" or "Update".
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:177
+#, php-format
+msgctxt "Save & Go button label"
+msgid "%s & List"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:178
+msgid "Save this post and return to its post list."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:185
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:301
+#: packages/admin/src/pages/PageSaveAndGo.js:69
+msgid "Save & Next"
+msgstr ""
+
+#. translators: %s: the WordPress save verb — "Save" or "Update".
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:187
+#, php-format
+msgctxt "Save & Go button label"
+msgid "%s & Next"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:188
+msgid "Save this post and edit the next one in the list."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:195
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:309
+#: packages/admin/src/pages/PageSaveAndGo.js:79
+msgid "Save & Previous"
+msgstr ""
+
+#. translators: %s: the WordPress save verb — "Save" or "Update".
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:197
+#, php-format
+msgctxt "Save & Go button label"
+msgid "%s & Previous"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:198
+msgid "Save this post and edit the previous one in the list."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:205
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:317
+#: packages/admin/src/pages/PageSaveAndGo.js:89
+msgid "Save & View"
+msgstr ""
+
+#. translators: %s: the WordPress save verb — "Save" or "Update".
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:207
+#, php-format
+msgctxt "Save & Go button label"
+msgid "%s & View"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:208
+msgid "Save this post and open it on the front end."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:215
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:325
+#: packages/admin/src/pages/PageSaveAndGo.js:105
+msgid "Save & Duplicate"
+msgstr ""
+
+#. translators: %s: the WordPress save verb — "Save" or "Update".
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:217
+#, php-format
+msgctxt "Save & Go button label"
+msgid "%s & Duplicate"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:218
+msgid "Save this post, copy it to a new draft and edit the copy."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:225
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:334
+#: packages/admin/src/pages/PageSaveAndGo.js:115
+msgid "Save & Return"
+msgstr ""
+
+#. translators: %s: the WordPress save verb — "Save" or "Update".
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:227
+#, php-format
+msgctxt "Save & Go button label"
+msgid "%s & Return"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:228
+msgid "Save this post and go back where you came from."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:235
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:343
+#: packages/admin/src/pages/PageSaveAndGo.js:125
+msgid "Save & View in New Window"
+msgstr ""
+
+#. translators: %s: the WordPress save verb — "Save" or "Update".
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:237
+#, php-format
+msgctxt "Save & Go button label"
+msgid "%s & View in New Window"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SaveAndGo/SaveAndGoCatalog.php:238
+msgid "Save this post and open it on the front end in a new tab."
+msgstr ""
+
 #: includes/Modules/SiteEnhancement/SiteModes/CookieConsent.php:164
 msgid "Necessary"
 msgstr ""
@@ -509,10 +850,10 @@ msgid "Analytics"
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/SiteModes/CookieConsent.php:173
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:584
-#: packages/admin/src/pages/PageGlobalEffects.js:2478
-#: packages/admin/src/pages/PageGlobalEffects.js:2603
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:583
+#: packages/admin/src/pages/PageGlobalEffects.js:2477
+#: packages/admin/src/pages/PageGlobalEffects.js:2602
 msgid "Marketing"
 msgstr ""
 
@@ -525,88 +866,83 @@ msgid "Scroll to bottom"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/hooks/useSaveFeedback.js:27
+#: packages/admin/src/hooks/useSaveFeedback.js:22
 msgid "Failed to save settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/states/SavedIndicator.js:29
-msgid "Saved"
-msgstr ""
-
-#: dist/admin/admin.js:1
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:28
-#: packages/admin/src/pages/PageDashboard.js:34
-#: packages/admin/src/pages/PageGlobalEffects.js:894
-#: packages/admin/src/pages/PageGlobalEffects.js:917
+#: packages/admin/src/pages/PageDashboard.js:33
+#: packages/admin/src/pages/PageGlobalEffects.js:893
+#: packages/admin/src/pages/PageGlobalEffects.js:916
 msgid "Dark Mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/BackToTopSettingsModal.js:53
-#: packages/admin/src/pages/PageDashboard.js:35
+#: packages/admin/src/pages/PageDashboard.js:34
 msgid "Back to Top"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:767
 #: packages/admin/src/data/featureIndex.js:72
-#: packages/admin/src/pages/PageDashboard.js:36
-#: packages/admin/src/pages/PageGlobalEffects.js:1359
-#: packages/admin/src/pages/PageGlobalEffects.js:1382
+#: packages/admin/src/pages/PageDashboard.js:35
+#: packages/admin/src/pages/PageGlobalEffects.js:1358
+#: packages/admin/src/pages/PageGlobalEffects.js:1381
 msgid "Sticky Header"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/StickyFooterSettingsModal.js:695
-#: packages/admin/src/pages/PageDashboard.js:37
+#: packages/admin/src/pages/PageDashboard.js:36
 msgid "Sticky Footer"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/ScrollspySettingsModal.js:396
-#: packages/admin/src/pages/PageDashboard.js:38
+#: packages/admin/src/pages/PageDashboard.js:37
 msgid "Scrollspy"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:1036
-#: packages/admin/src/pages/PageDashboard.js:39
+#: packages/admin/src/pages/PageDashboard.js:38
 msgid "Scroll Progress"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:123
-#: packages/admin/src/pages/PageDashboard.js:40
-#: packages/admin/src/pages/PageGlobalEffects.js:1876
-#: packages/admin/src/pages/PageGlobalEffects.js:1929
-#: packages/admin/src/pages/PageGlobalEffects.js:1937
+#: packages/admin/src/pages/PageDashboard.js:39
+#: packages/admin/src/pages/PageGlobalEffects.js:1875
+#: packages/admin/src/pages/PageGlobalEffects.js:1928
+#: packages/admin/src/pages/PageGlobalEffects.js:1936
 msgid "Site-Wide Animations"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:149
-#: packages/admin/src/pages/PageDashboard.js:41
-#: packages/admin/src/pages/PageGlobalEffects.js:2193
-#: packages/admin/src/pages/PageGlobalEffects.js:2198
+#: packages/admin/src/pages/PageDashboard.js:40
+#: packages/admin/src/pages/PageGlobalEffects.js:2192
+#: packages/admin/src/pages/PageGlobalEffects.js:2197
 msgid "Disable Right Click"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:156
-#: packages/admin/src/pages/PageDashboard.js:42
-#: packages/admin/src/pages/PageGlobalEffects.js:2236
-#: packages/admin/src/pages/PageGlobalEffects.js:2241
+#: packages/admin/src/pages/PageDashboard.js:41
+#: packages/admin/src/pages/PageGlobalEffects.js:2235
+#: packages/admin/src/pages/PageGlobalEffects.js:2240
 msgid "Disable Copy"
 msgstr ""
 
@@ -614,38 +950,38 @@ msgstr ""
 #: dist/admin/admin.js:2
 #: packages/admin/src/components/MarketingSettingsModal.js:430
 #: packages/admin/src/data/effectsCatalog.js:191
-#: packages/admin/src/pages/PageDashboard.js:43
+#: packages/admin/src/pages/PageDashboard.js:42
 msgid "Announcement Bar"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
 #: packages/admin/src/data/effectsCatalog.js:197
-#: packages/admin/src/pages/PageDashboard.js:44
+#: packages/admin/src/pages/PageDashboard.js:43
 msgid "Floating CTA Button"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
 #: packages/admin/src/data/effectsCatalog.js:226
-#: packages/admin/src/pages/PageDashboard.js:45
+#: packages/admin/src/pages/PageDashboard.js:44
 msgid "Maintenance Mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
 #: packages/admin/src/data/effectsCatalog.js:235
-#: packages/admin/src/pages/PageDashboard.js:46
+#: packages/admin/src/pages/PageDashboard.js:45
 msgid "Coming Soon Mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:360
+#: packages/admin/src/pages/PageDashboard.js:356
 msgid "1 feature active"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:361
+#: packages/admin/src/pages/PageDashboard.js:357
 msgid "features active"
 msgstr ""
 
@@ -660,7 +996,7 @@ msgid "Unlock this control with Pro"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/ProControlLock.js:114
 #: packages/admin/src/index.js:313
 #: packages/admin/src/pages/PageCustomCode.js:714
@@ -687,10 +1023,12 @@ msgid "Upgrade to Pro to unlock this feature"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/AccessibilitySettingsModal.js:117
 #: packages/admin/src/components/ProControlLock.js:253
-#: packages/admin/src/pages/PageGlobalEffects.js:1176
+#: packages/admin/src/pages/PageGlobalEffects.js:1175
+#: packages/admin/src/pages/PageSaveAndGo.js:394
 msgid "Included with your Pro licence"
 msgstr ""
 
@@ -1123,7 +1461,8 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:7
 #: dist/extensions/editor.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:319
 #: packages/admin/src/components/PreloaderSettingsModal.js:182
@@ -1132,9 +1471,9 @@ msgstr ""
 #: packages/admin/src/components/SkeletonLoaderSettingsModal.js:181
 #: packages/admin/src/components/StickyFooterSettingsModal.js:177
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:199
-#: packages/admin/src/pages/PageGlobalEffects.js:579
-#: packages/admin/src/pages/PageGlobalEffects.js:868
-#: packages/admin/src/pages/PageGlobalEffects.js:2598
+#: packages/admin/src/pages/PageGlobalEffects.js:578
+#: packages/admin/src/pages/PageGlobalEffects.js:867
+#: packages/admin/src/pages/PageGlobalEffects.js:2597
 #: packages/extensions/src/tooltip/controls.js:135
 msgid "Appearance"
 msgstr ""
@@ -1331,12 +1670,12 @@ msgid "Automatically adjust colors for dark mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:646
 #: packages/admin/src/data/featureIndex.js:93
-#: packages/admin/src/pages/PageGlobalEffects.js:1566
-#: packages/admin/src/pages/PageGlobalEffects.js:1592
+#: packages/admin/src/pages/PageGlobalEffects.js:1565
+#: packages/admin/src/pages/PageGlobalEffects.js:1591
 msgid "Scrollbar Styler"
 msgstr ""
 
@@ -1486,12 +1825,12 @@ msgid "Allow scrolling to loop infinitely"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/SmoothScrollingSettingsModal.js:364
 #: packages/admin/src/data/featureIndex.js:101
-#: packages/admin/src/pages/PageGlobalEffects.js:1645
-#: packages/admin/src/pages/PageGlobalEffects.js:1671
+#: packages/admin/src/pages/PageGlobalEffects.js:1644
+#: packages/admin/src/pages/PageGlobalEffects.js:1670
 msgid "Smooth Scrolling"
 msgstr ""
 
@@ -1724,13 +2063,13 @@ msgid "Prevent scrolling while the preloader is shown"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/PreloaderSettingsModal.js:349
 #: packages/admin/src/data/featureIndex.js:45
-#: packages/admin/src/pages/PageGlobalEffects.js:1028
-#: packages/admin/src/pages/PageGlobalEffects.js:1044
-#: packages/admin/src/pages/PageGlobalEffects.js:1052
+#: packages/admin/src/pages/PageGlobalEffects.js:1027
+#: packages/admin/src/pages/PageGlobalEffects.js:1043
+#: packages/admin/src/pages/PageGlobalEffects.js:1051
 msgid "Preloader"
 msgstr ""
 
@@ -1747,7 +2086,7 @@ msgid "Schedule"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/MarketingSettingsModal.js:263
 #: packages/admin/src/pages/PageCustomCode.js:983
 msgid "Scheduling"
@@ -1892,10 +2231,10 @@ msgid "Animation & Behavior"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:2
+#: dist/admin/admin.js:6
 #: packages/admin/src/components/MarketingSettingsModal.js:406
 #: packages/admin/src/components/MarketingSettingsModal.js:761
-#: packages/admin/src/pages/PageGutenberg.js:23
+#: packages/admin/src/pages/PageGutenberg.js:22
 msgid "Entrance Animation"
 msgstr ""
 
@@ -2001,11 +2340,11 @@ msgid "Hide at Footer"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:2
+#: dist/admin/admin.js:6
 #: dist/extensions/editor.js:1
 #: packages/admin/src/components/MarketingSettingsModal.js:507
 #: packages/admin/src/components/MarketingSettingsModal.js:552
-#: packages/admin/src/pages/PageGutenberg.js:53
+#: packages/admin/src/pages/PageGutenberg.js:52
 #: packages/extensions/src/tooltip/controls.js:79
 msgid "Tooltip"
 msgstr ""
@@ -2246,7 +2585,9 @@ msgid "CTA Pulse"
 msgstr ""
 
 #: dist/admin/admin.js:1
+#: dist/admin/admin.js:2
 #: dist/library/index.js:1
+#: packages/admin/src/components/BulkAddPanel.js:238
 #: packages/admin/src/components/MarketingSettingsModal.js:682
 #: packages/library/src/controls/Repeatable/index.js:34
 msgid "Title"
@@ -2396,10 +2737,10 @@ msgid "Thank you for your patience."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: dist/extensions/editor.js:1
 #: packages/admin/src/components/SiteModesSettingsModal.js:442
-#: packages/admin/src/pages/PageGutenberg.js:128
+#: packages/admin/src/pages/PageGutenberg.js:127
 #: packages/extensions/components/ToggleButton/index.js:96
 msgid "Coming Soon"
 msgstr ""
@@ -2874,10 +3215,12 @@ msgid "Enable dark mode in the WordPress admin dashboard"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: dist/extensions/editor.js:1
 #: packages/admin/src/components/DarkModeSettingsModal.js:220
-#: packages/admin/src/pages/PageGlobalEffects.js:1193
+#: packages/admin/src/pages/PageGlobalEffects.js:1192
+#: packages/admin/src/pages/PageSaveAndGo.js:695
 #: packages/extensions/components/ResetButton/index.js:65
 msgid "Upgrade"
 msgstr ""
@@ -3363,9 +3706,9 @@ msgid "What to animate"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/components/SiteWideSettingsModal.js:390
-#: packages/admin/src/pages/PageGlobalEffects.js:1913
+#: packages/admin/src/pages/PageGlobalEffects.js:1912
 msgid "All content"
 msgstr ""
 
@@ -3593,7 +3936,7 @@ msgid "Hex color value"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/AccessibilitySettingsModal.js:208
 #: packages/admin/src/pages/PageCustomCode.js:896
 msgid "Placement"
@@ -4495,28 +4838,29 @@ msgid "Keep Editing"
 msgstr ""
 
 #: dist/admin/admin.js:2
+#: dist/admin/admin.js:6
 #: packages/admin/src/components/FeatureSettingsModal.js:157
+#: packages/admin/src/components/SaveAndGoPlacementDrawer.js:115
 msgid "Edited"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:5
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
+#: packages/admin/src/components/BulkAddPanel.js:516
 #: packages/admin/src/components/FeatureSettingsModal.js:216
+#: packages/admin/src/components/SaveAndGoPlacementDrawer.js:210
 #: packages/admin/src/pages/PageCustomCode.js:1023
-#: packages/admin/src/pages/PageGlobalEffects.js:614
+#: packages/admin/src/pages/PageGlobalEffects.js:613
 msgid "Cancel"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
-#: packages/admin/src/components/FeatureSettingsModal.js:230
-#: packages/admin/src/pages/PageCustomCode.js:1037
-msgid "Saving…"
-msgstr ""
-
-#: dist/admin/admin.js:2
+#: dist/admin/admin.js:6
 #: packages/admin/src/components/FeatureSettingsModal.js:231
+#: packages/admin/src/components/SaveAndGoPlacementDrawer.js:219
 msgid "Save Settings"
 msgstr ""
 
@@ -4881,7 +5225,7 @@ msgid "Tag"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:110
 #: packages/admin/src/pages/PageSystemInfo.js:182
 msgid "Author"
@@ -4963,1322 +5307,1795 @@ msgid "Only run between a start and end date/time"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGutenberg.js:24
+#: packages/admin/src/components/BulkAddPanel.js:32
+msgid "Draft"
+msgstr ""
+
+#: dist/admin/admin.js:2
+#: packages/admin/src/components/BulkAddPanel.js:33
+msgid "Pending review"
+msgstr ""
+
+#: dist/admin/admin.js:2
+#: packages/admin/src/components/BulkAddPanel.js:34
+msgid "Private"
+msgstr ""
+
+#: dist/admin/admin.js:2
+#: packages/admin/src/components/BulkAddPanel.js:35
+msgid "Published"
+msgstr ""
+
+#: dist/admin/admin.js:2
+#: packages/admin/src/components/BulkAddPanel.js:101
+msgid "The post type list could not be loaded."
+msgstr ""
+
+#: dist/admin/admin.js:2
+#: packages/admin/src/components/BulkAddPanel.js:247
+msgid "Post title"
+msgstr ""
+
+#. translators: %d: row number.
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:250
+#, js-format
+msgid "Title for row %d"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:261
+msgid "Slug"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:267
+msgid "optional"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:273
+msgid "Status"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:296
+#: packages/admin/src/components/BulkAddPanel.js:302
+msgid "Outdent"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:305
+msgid "Indent under the row above"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:311
+msgid "Indent"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:316
+#: packages/admin/src/components/BulkAddPanel.js:323
+msgid "Remove row"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: dist/admin/admin.js:8
+#: packages/admin/src/components/BulkAddPanel.js:370
+#: packages/admin/src/data/featureIndex.js:352
+#: packages/admin/src/pages/PageSaveAndGo.js:669
+#: packages/admin/src/pages/PageSaveAndGo.js:683
+msgid "Bulk Add"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:399
+msgid "Create"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:414
+msgid "Supports nesting"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:424
+msgid "Paste a list of titles"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:430
+msgid "One title per line"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:439
+msgid "Fill the list below"
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:449
+msgid "No rows yet."
+msgstr ""
+
+#: dist/admin/admin.js:3
+#: packages/admin/src/components/BulkAddPanel.js:457
+msgid "Add row"
+msgstr ""
+
+#. translators: 1: created count, 2: skipped count.
+#: dist/admin/admin.js:4
+#: packages/admin/src/components/BulkAddPanel.js:466
+#, js-format
+msgid "%1$d created, %2$d skipped."
+msgstr ""
+
+#. translators: 1: row number, 2: reason.
+#: dist/admin/admin.js:5
+#: packages/admin/src/components/BulkAddPanel.js:478
+#, js-format
+msgid "Row %1$d: %2$s"
+msgstr ""
+
+#: dist/admin/admin.js:5
+#: packages/admin/src/components/BulkAddPanel.js:489
+msgid "Open the post list"
+msgstr ""
+
+#. translators: %d: number of posts created.
+#: dist/admin/admin.js:6
+#: packages/admin/src/components/BulkAddPanel.js:216
+#, js-format
+msgid "%d created."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/components/BulkAddPanel.js:229
+msgid "The posts could not be created."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/components/BulkAddPanel.js:525
+msgid "Create posts"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:50
+msgid "Save what you are writing and start a fresh post of the same type."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:60
+msgid "Save and go back to the post list — with your filters and page number intact."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:70
+msgid "Save and open the next post in the list. Found by query, so gaps in IDs don't matter."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:80
+msgid "Save and open the previous post in the list."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:90
+msgid "Save and open the post on the front end. Drafts open in preview."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:106
+msgid "Save, copy the post to a new draft — content, taxonomies, featured image and custom fields — and edit the copy."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:116
+msgid "Save and go back to the admin screen you opened the editor from."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:126
+msgid "Save and open the front-end page in a new browser tab."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:140
+msgid "Next to the WordPress button (default)"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:141
+msgid "Sits beside the WordPress Save/Update button in the editor header — both keep their normal look."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:148
+msgid "In the Status & visibility panel"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:149
+msgid "Lives in the Status & visibility panel instead of the header, out of the way of the main toolbar."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:156
+msgid "Next to it, as the primary action"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:157
+msgid "Becomes the main-looking action next to the WordPress button, which stays available but no longer looks like the primary one."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:164
+#: packages/admin/src/pages/PageSaveAndGo.js:199
+msgid "Replace the WordPress Update button"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:165
+msgid "Replaces the Update button once a post is published. Drafts keep the normal publishing flow — visibility, scheduling and pre-publish checks are never skipped."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:175
+msgid "Next to Publish in the Publish box"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:176
+msgid "Sits beside WordPress's own Publish/Update button, in the same row. Both keep their normal look."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:183
+msgid "Lower down in the Publish box"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:184
+msgid "Tucked into the box's lower section, out of the way of the main Publish/Update button."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:191
+msgid "Next to Publish, as the primary action"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:192
+msgid "Becomes the main-looking action next to Publish/Update, which stays available."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageSaveAndGo.js:200
+msgid "The Publish/Update button is hidden once a post is published — Save & Go becomes the only save button, with a plain \"Update only\" option added to its menu. Drafts keep the normal publishing flow."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGutenberg.js:23
 msgid "Scroll-triggered entrance effects for your blocks"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGutenberg.js:29
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGutenberg.js:28
 msgid "Floating Animation"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGutenberg.js:30
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGutenberg.js:29
 msgid "Create smooth, continuous floating motion"
 msgstr ""
 
-#: dist/admin/admin.js:2
+#: dist/admin/admin.js:6
 #: dist/extensions/editor.js:1
-#: packages/admin/src/pages/PageGutenberg.js:35
+#: packages/admin/src/pages/PageGutenberg.js:34
 #: packages/extensions/src/tilt/controls.js:231
 msgid "Tilt Animation"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGutenberg.js:36
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGutenberg.js:35
 msgid "Add interactive 3D tilt effects on hover"
 msgstr ""
 
-#: dist/admin/admin.js:2
+#: dist/admin/admin.js:6
 #: dist/extensions/editor.js:1
-#: packages/admin/src/pages/PageGutenberg.js:41
+#: packages/admin/src/pages/PageGutenberg.js:40
 #: packages/extensions/src/visibility/controls.js:27
 msgid "Visibility Control"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGutenberg.js:42
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGutenberg.js:41
 msgid "Show or hide blocks based on conditions"
 msgstr ""
 
-#: dist/admin/admin.js:2
+#: dist/admin/admin.js:6
 #: dist/extensions/editor.js:1
-#: packages/admin/src/pages/PageGutenberg.js:47
+#: packages/admin/src/pages/PageGutenberg.js:46
 #: packages/extensions/src/wrapperlink/controls.js:29
 msgid "Wrapper Link"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGutenberg.js:48
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGutenberg.js:47
 msgid "Make an entire block clickable as one link"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGutenberg.js:54
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGutenberg.js:53
 msgid "Show helpful tooltips when hovering blocks"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/index.js:47
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/index.js:49
 msgid "Quick Start"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:132
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:131
 msgid "Block Editor Extensions"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
-#: packages/admin/src/data/featureIndex.js:273
-#: packages/admin/src/pages/index.js:65
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:366
+#: packages/admin/src/pages/index.js:67
 #: packages/admin/src/pages/PageCustomCode.js:587
-#: packages/admin/src/pages/PageDashboard.js:138
-#: packages/admin/src/pages/PageDashboard.js:180
+#: packages/admin/src/pages/PageDashboard.js:137
+#: packages/admin/src/pages/PageDashboard.js:179
 msgid "Custom Code"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/index.js:53
-#: packages/admin/src/pages/PageDashboard.js:150
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/index.js:55
+#: packages/admin/src/pages/PageDashboard.js:149
 msgid "Site Enhancements"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:151
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:150
 msgid "Dark mode, UI tools, marketing & content protection"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:157
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:156
 msgid "Toggle site enhancements"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:158
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:157
 msgid "Manage enhancements"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:165
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:164
 msgid "Gutenberg Blocks"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:166
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:165
 msgid "Entrance, floating, tilt, visibility, tooltips & links"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:172
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:171
 msgid "Toggle Gutenberg block extensions"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:173
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:172
 msgid "Configure extensions"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
-#: packages/admin/src/data/featureIndex.js:274
-#: packages/admin/src/pages/PageDashboard.js:181
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:367
+#: packages/admin/src/pages/PageDashboard.js:180
 msgid "Insert header & footer code plus HTML, CSS & JS snippets"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:187
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:186
 msgid "Toggle custom code output"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:188
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:187
 msgid "Manage snippets"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:203
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:202
 msgid "Get started"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:206
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:205
 msgid "Three quick ways to see ExtenderX working on your site."
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:210
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:209
 msgid "Dismiss"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:226
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:225
 msgid "Add an animation to a block"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:233
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:232
 msgid "Turn on a site-wide feature"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:242
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:241
 msgid "View your site"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:251
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:250
 msgid "Active on your site"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:276
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:275
 msgid "Nothing is active yet — turn on a feature below to see it here."
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:284
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:282
 msgid "Quick Actions"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageDashboard.js:286
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:284
 msgid "Toggle features or jump to detailed settings."
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/FeatureSearchInput.js:135
 #: packages/admin/src/pages/PageCustomCode.js:507
 #: packages/admin/src/pages/PageCustomCode.js:937
-#: packages/admin/src/pages/PageDashboard.js:316
+#: packages/admin/src/pages/PageDashboard.js:312
 msgid "Active"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/FeatureSearchInput.js:136
-#: packages/admin/src/pages/PageDashboard.js:320
+#: packages/admin/src/pages/PageDashboard.js:316
 msgid "Off"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/index.js:49
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/index.js:51
 msgid "Main dashboard overview"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:190
-#: packages/admin/src/pages/PageGlobalEffects.js:722
+#: packages/admin/src/pages/PageGlobalEffects.js:721
 msgid "Accessibility Toolbar"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:723
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:722
 msgid "A floating button opening display controls: text size, contrast, grayscale, link underlines and paused motion."
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:727
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:726
 msgid "Accessibility Toolbar Settings"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:201
-#: packages/admin/src/pages/PageGlobalEffects.js:750
+#: packages/admin/src/pages/PageGlobalEffects.js:749
 msgid "Skip to Content Link"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:751
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:750
 msgid "Lets keyboard visitors jump past the header straight to your main content."
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:755
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:754
 msgid "Skip to Content Settings"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:209
-#: packages/admin/src/pages/PageGlobalEffects.js:777
+#: packages/admin/src/pages/PageGlobalEffects.js:776
 msgid "Enhanced Focus Outlines"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:778
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:777
 msgid "Draws a clear ring around whatever the keyboard is on, for themes that hide the default."
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:782
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:781
 msgid "Focus Outline Settings"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:810
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:809
 msgid "Generate an editable draft page describing your accessibility work and how to report problems."
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:815
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:814
 msgid "Generate"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:226
-#: packages/admin/src/pages/PageGlobalEffects.js:838
-#: packages/admin/src/pages/PageGlobalEffects.js:843
+#: packages/admin/src/pages/PageGlobalEffects.js:837
+#: packages/admin/src/pages/PageGlobalEffects.js:842
 msgid "Alt Text Audit"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:839
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:838
 msgid "Find images in your media library that have no alternative text, and fix them."
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:844
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:843
 msgid "Scan"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:29
-#: packages/admin/src/pages/PageGlobalEffects.js:896
+#: packages/admin/src/pages/PageGlobalEffects.js:895
 msgid "Enable dark mode theme for your website"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:909
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:908
 msgid "Dark Mode Settings"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:36
-#: packages/admin/src/pages/PageGlobalEffects.js:954
-#: packages/admin/src/pages/PageGlobalEffects.js:977
-#: packages/admin/src/pages/PageGlobalEffects.js:985
+#: packages/admin/src/pages/PageGlobalEffects.js:953
+#: packages/admin/src/pages/PageGlobalEffects.js:976
+#: packages/admin/src/pages/PageGlobalEffects.js:984
 msgid "Skeleton Loading Screen"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:37
-#: packages/admin/src/pages/PageGlobalEffects.js:958
+#: packages/admin/src/pages/PageGlobalEffects.js:957
 msgid "Show skeleton loader while content loads"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:46
-#: packages/admin/src/pages/PageGlobalEffects.js:1031
+#: packages/admin/src/pages/PageGlobalEffects.js:1030
 msgid "Display preloader animation"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:586
-#: packages/admin/src/pages/PageGlobalEffects.js:1079
-#: packages/admin/src/pages/PageGlobalEffects.js:2605
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:585
+#: packages/admin/src/pages/PageGlobalEffects.js:1078
+#: packages/admin/src/pages/PageGlobalEffects.js:2604
 msgid "Accessibility"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:1088
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:1087
 msgid "Tools that let visitors adjust how your site is displayed"
 msgstr ""
 
-#: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageGlobalEffects.js:1092
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageGlobalEffects.js:1091
 msgid "These controls help visitors read and navigate your site more comfortably. They are one part of an accessible site, alongside your own content, markup and testing."
 msgstr ""
 
 #. translators: %s: feature name
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1131
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1130
 #, js-format
 msgid "Configure %s"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:580
-#: packages/admin/src/pages/PageGlobalEffects.js:1203
-#: packages/admin/src/pages/PageGlobalEffects.js:2599
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:579
+#: packages/admin/src/pages/PageGlobalEffects.js:1202
+#: packages/admin/src/pages/PageGlobalEffects.js:2598
 msgid "Navigation & Scrolling"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:57
-#: packages/admin/src/pages/PageGlobalEffects.js:1224
-#: packages/admin/src/pages/PageGlobalEffects.js:1247
+#: packages/admin/src/pages/PageGlobalEffects.js:1223
+#: packages/admin/src/pages/PageGlobalEffects.js:1246
 msgid "Back to Top Button"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:58
-#: packages/admin/src/pages/PageGlobalEffects.js:1225
+#: packages/admin/src/pages/PageGlobalEffects.js:1224
 msgid "Scroll to top button"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1239
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1238
 msgid "Back to Top Settings"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:64
-#: packages/admin/src/pages/PageGlobalEffects.js:1283
-#: packages/admin/src/pages/PageGlobalEffects.js:1310
+#: packages/admin/src/pages/PageGlobalEffects.js:1282
+#: packages/admin/src/pages/PageGlobalEffects.js:1309
 msgid "Scroll to Bottom Button"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:65
-#: packages/admin/src/pages/PageGlobalEffects.js:1287
+#: packages/admin/src/pages/PageGlobalEffects.js:1286
 msgid "Scroll to bottom button"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1302
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1301
 msgid "Scroll to Bottom Settings"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:73
-#: packages/admin/src/pages/PageGlobalEffects.js:1360
+#: packages/admin/src/pages/PageGlobalEffects.js:1359
 msgid "Keep header fixed on scroll"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1374
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1373
 msgid "Sticky Header Settings"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:79
-#: packages/admin/src/pages/PageGlobalEffects.js:1454
-#: packages/admin/src/pages/PageGlobalEffects.js:1477
+#: packages/admin/src/pages/PageGlobalEffects.js:1453
+#: packages/admin/src/pages/PageGlobalEffects.js:1476
 msgid "Sticky Footer Bar"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:80
-#: packages/admin/src/pages/PageGlobalEffects.js:1455
+#: packages/admin/src/pages/PageGlobalEffects.js:1454
 msgid "Fixed footer at bottom"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1469
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1468
 msgid "Sticky Footer Settings"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:94
-#: packages/admin/src/pages/PageGlobalEffects.js:1569
+#: packages/admin/src/pages/PageGlobalEffects.js:1568
 msgid "Customize scrollbar appearance"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1584
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1583
 msgid "Scrollbar Styler Settings"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:102
-#: packages/admin/src/pages/PageGlobalEffects.js:1648
+#: packages/admin/src/pages/PageGlobalEffects.js:1647
 msgid "Enable smooth scroll behavior"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1663
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1662
 msgid "Smooth Scrolling Settings"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:109
-#: packages/admin/src/pages/PageGlobalEffects.js:1714
-#: packages/admin/src/pages/PageGlobalEffects.js:1742
+#: packages/admin/src/pages/PageGlobalEffects.js:1713
+#: packages/admin/src/pages/PageGlobalEffects.js:1741
 msgid "Section Navigation Highlight"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:110
-#: packages/admin/src/pages/PageGlobalEffects.js:1716
+#: packages/admin/src/pages/PageGlobalEffects.js:1715
 msgid "Highlight navigation links as you scroll through page sections (also known as Scrollspy)"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1734
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1733
 msgid "Section Navigation Highlight Settings"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:86
-#: packages/admin/src/pages/PageGlobalEffects.js:1788
-#: packages/admin/src/pages/PageGlobalEffects.js:1811
+#: packages/admin/src/pages/PageGlobalEffects.js:1787
+#: packages/admin/src/pages/PageGlobalEffects.js:1810
 msgid "Scroll Progress Bar"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:87
-#: packages/admin/src/pages/PageGlobalEffects.js:1789
+#: packages/admin/src/pages/PageGlobalEffects.js:1788
 msgid "Visual scroll progress indicator"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1803
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1802
 msgid "Scroll Progress Settings"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: dist/extensions/editor.js:1
-#: packages/admin/src/pages/PageGlobalEffects.js:581
-#: packages/admin/src/pages/PageGlobalEffects.js:1833
-#: packages/admin/src/pages/PageGlobalEffects.js:2600
+#: packages/admin/src/pages/PageGlobalEffects.js:580
+#: packages/admin/src/pages/PageGlobalEffects.js:1832
+#: packages/admin/src/pages/PageGlobalEffects.js:2599
 #: packages/extensions/src/page-control/index.js:40
 msgid "Motion & Animations"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1835
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1834
 msgid "Beta"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1845
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1844
 msgid "How Motion & Animations works (Beta)"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1848
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1847
 msgid "Turn on an animation below, then click the settings icon to choose the effect and which content it applies to. It runs automatically across your site."
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1853
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1852
 msgid "To switch animations off for one page or block, use the controls in the block editor (page sidebar, or a block's settings)."
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1858
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1857
 msgid "Motion & Animations is currently in beta — behavior and options may change in upcoming releases."
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:124
-#: packages/admin/src/pages/PageGlobalEffects.js:1878
+#: packages/admin/src/pages/PageGlobalEffects.js:1877
 msgid "Set one reveal style once — it applies smoothly to your content across every page"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1912
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1911
 msgid "block types"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:134
-#: packages/admin/src/pages/PageGlobalEffects.js:1962
-#: packages/admin/src/pages/PageGlobalEffects.js:2009
-#: packages/admin/src/pages/PageGlobalEffects.js:2017
+#: packages/admin/src/pages/PageGlobalEffects.js:1961
+#: packages/admin/src/pages/PageGlobalEffects.js:2008
+#: packages/admin/src/pages/PageGlobalEffects.js:2016
 msgid "Scroll-Linked Effects"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:135
-#: packages/admin/src/pages/PageGlobalEffects.js:1966
+#: packages/admin/src/pages/PageGlobalEffects.js:1965
 msgid "Parallax drift and scroll-progress scrub for the elements you target"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:1989
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:1988
 msgid "Not active yet — open the settings and add at least one target CSS selector."
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:582
-#: packages/admin/src/pages/PageGlobalEffects.js:2051
-#: packages/admin/src/pages/PageGlobalEffects.js:2601
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:581
+#: packages/admin/src/pages/PageGlobalEffects.js:2050
+#: packages/admin/src/pages/PageGlobalEffects.js:2600
 msgid "Seasonal Effects"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:2126
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:2125
 msgid "Configure"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:2136
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:2135
 msgid "Pro feature"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:583
-#: packages/admin/src/pages/PageGlobalEffects.js:2168
-#: packages/admin/src/pages/PageGlobalEffects.js:2602
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:582
+#: packages/admin/src/pages/PageGlobalEffects.js:2167
+#: packages/admin/src/pages/PageGlobalEffects.js:2601
 msgid "Content Protection"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:150
-#: packages/admin/src/pages/PageGlobalEffects.js:2194
+#: packages/admin/src/pages/PageGlobalEffects.js:2193
 msgid "Prevent right-click context menu"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:157
-#: packages/admin/src/pages/PageGlobalEffects.js:2237
+#: packages/admin/src/pages/PageGlobalEffects.js:2236
 msgid "Prevent text copying"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:163
-#: packages/admin/src/pages/PageGlobalEffects.js:2328
-#: packages/admin/src/pages/PageGlobalEffects.js:2333
+#: packages/admin/src/pages/PageGlobalEffects.js:2327
+#: packages/admin/src/pages/PageGlobalEffects.js:2332
 msgid "Disable Inspect"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:164
-#: packages/admin/src/pages/PageGlobalEffects.js:2329
+#: packages/admin/src/pages/PageGlobalEffects.js:2328
 msgid "Disable developer tools"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:170
-#: packages/admin/src/pages/PageGlobalEffects.js:2390
-#: packages/admin/src/pages/PageGlobalEffects.js:2395
+#: packages/admin/src/pages/PageGlobalEffects.js:2389
+#: packages/admin/src/pages/PageGlobalEffects.js:2394
 msgid "Disable Image Drag"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:171
-#: packages/admin/src/pages/PageGlobalEffects.js:2391
+#: packages/admin/src/pages/PageGlobalEffects.js:2390
 msgid "Prevent image dragging"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:177
-#: packages/admin/src/pages/PageGlobalEffects.js:2449
-#: packages/admin/src/pages/PageGlobalEffects.js:2459
+#: packages/admin/src/pages/PageGlobalEffects.js:2448
+#: packages/admin/src/pages/PageGlobalEffects.js:2458
 msgid "Hide Admin Bar on Frontend"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:178
-#: packages/admin/src/pages/PageGlobalEffects.js:2451
+#: packages/admin/src/pages/PageGlobalEffects.js:2450
 msgid "Hide WordPress admin bar for logged-in users"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:585
-#: packages/admin/src/pages/PageGlobalEffects.js:2535
-#: packages/admin/src/pages/PageGlobalEffects.js:2604
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:584
+#: packages/admin/src/pages/PageGlobalEffects.js:2534
+#: packages/admin/src/pages/PageGlobalEffects.js:2603
 msgid "Site Access Modes"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:2616
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:2615
 msgid "Site Enhancements are turned off"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:2617
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:2616
 msgid "Nothing below is active on your site yet. Turn on the master switch, or enable any individual effect and it will turn on automatically."
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:2625
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:2624
 msgid "Enable site-wide effects"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:604
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:603
 msgid "Reset Tab Settings?"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:605
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:604
 msgid "This will reset all settings in the"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:608
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:607
 msgid "tab to their default values. Are you sure?"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:612
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:611
 msgid "Yes, Reset Tab"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:639
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:638
 msgid "settings have been reset to defaults"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:598
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:597
 msgid "Cannot reset this tab"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGlobalEffects.js:2655
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:2651
 #, js-format
 msgid "Reset “%s” to defaults"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/index.js:55
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/index.js:57
 msgid "Configure global animation effects"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/index.js:59
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/index.js:61
 msgid "Block Editor"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:177
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:176
 msgid "Block Editor Enhancements"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:182
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:181
 msgid "Enable to add effects to blocks in the editor"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:190
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:189
 msgid "Enable block editor enhancements"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:203
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:202
 msgid "Block effects are turned off"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:204
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:203
 msgid "Turn on the master switch to use block editor effects, then enable the individual effects you want below."
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:219
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:218
 msgid "Open an editor to try it"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:226
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:224
 msgid "How to Use"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:229
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:227
 msgid "Enable the extensions you want to use above"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:235
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:233
 msgid "Edit any page or post in the Block Editor"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:238
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:236
 msgid "Select a block and open the block settings sidebar"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/PageGutenberg.js:244
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGutenberg.js:242
 msgid "Look for the \"ExtenderX\" panel to configure effects"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: packages/admin/src/pages/index.js:61
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/index.js:63
 msgid "Block editor (Gutenberg) extensions"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:295
 msgid "Failed to load snippets."
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:450
 msgid "Name"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:455
 msgid "(untitled)"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:460
 msgid "Type"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:471
 #: packages/admin/src/pages/PageCustomCode.js:910
 msgid "Location"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:477
 msgid "Logic"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:493
 msgid "Conditional logic active"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:498
 msgid "Scheduled"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:339
 msgid "Could not update snippet."
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:519
 msgid "Actions"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:524
 msgid "Edit"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:531
 msgid "Duplicate"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:362
 msgid "Could not duplicate snippet."
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:539
 msgid "Delete this snippet?"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:540
 msgid "Delete"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:382
 msgid "Could not delete snippet."
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:596
 msgid "Enable to run your code snippets on the site"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:604
 msgid "Enable custom code output"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:614
 msgid "Snippet output is turned off"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:618
 msgid "Turn on the master switch to run your snippets on the site. Your saved snippets are kept but will not run until output is enabled."
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:638
 msgid "Insert Headers & Footers + Custom Code Snippets"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:642
 msgid "Add custom HTML, CSS, JavaScript and PHP to your site — site verification tags, tracking pixels, custom styles and scripts — with per-snippet placement, conditional logic and scheduling."
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:666
 msgid "Snippet output enabled"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:674
 msgid "Refresh"
 msgstr ""
 
-#: dist/admin/admin.js:3
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:7
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:681
 #: packages/admin/src/pages/PageCustomCode.js:797
 msgid "Add Snippet"
 msgstr ""
 
-#: dist/admin/admin.js:3
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageCustomCode.js:694
 msgid "Free plan snippet limit reached"
 msgstr ""
 
 #. translators: %d: free plan snippet limit.
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:700
 #, js-format
 msgid "The free plan includes up to %d snippets. Upgrade to Pro to add unlimited snippets."
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:733
 msgid "No snippets yet. Add your first one."
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:796
 msgid "Edit Snippet"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:830
 msgid "Snippet & Code"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:833
 msgid "Snippet name"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:836
 msgid "e.g. Google Analytics, Custom header CSS…"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:846
 msgid "Code type"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:861
 msgid "PHP snippets execute only when Pro is active."
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:875
 msgid "PHP editing is disabled on this site (insufficient capability or file editing is locked)."
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:882
 msgid "Code"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:923
 msgid "Priority"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:938
 msgid "Turn this snippet on or off"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:959
 msgid "Conditional Logic"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:392
 msgid "Please give the snippet a name."
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:423
 msgid "Could not save snippet."
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:1038
 msgid "Save Snippet"
 msgstr ""
 
-#: dist/admin/admin.js:4
-#: packages/admin/src/pages/index.js:67
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/index.js:69
 msgid "Insert headers & footers and manage custom code snippets"
 msgstr ""
 
-#: dist/admin/admin.js:4
-#: packages/admin/src/pages/index.js:75
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:451
+#: packages/admin/src/pages/PageSaveAndGo.js:501
+msgid "Adds the Save & Go menu to the post editor for everyone who can edit content."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:459
+#: packages/admin/src/pages/PageSaveAndGo.js:500
+#: packages/admin/src/pages/PageSaveAndGo.js:507
+msgid "Enable Save & Go"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:467
+msgid "Save & Go is turned off"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:468
+msgid "Turn on the master switch to add the Save & Go menu to the post editor, then choose which actions and editors to use below."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:485
+msgid "Save your content and move to the next task"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:489
+msgid "Save & Go adds one menu to the post editor: save, then go straight to a new post, the list, the next post, or the front end. It works in the block editor and the classic editor, on posts, pages and custom post types — and adds nothing at all to your front end."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:517
+msgid "Editors"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:522
+#: packages/admin/src/pages/PageSaveAndGo.js:538
+msgid "Block editor"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:523
+msgid "Show Save & Go in the block editor (Gutenberg)."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:532
+#: packages/admin/src/pages/PageSaveAndGo.js:707
+msgid "Block editor button placement"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:548
+#: packages/admin/src/pages/PageSaveAndGo.js:564
+msgid "Classic editor"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:549
+msgid "Show Save & Go in the classic editor's Publish box."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:558
+#: packages/admin/src/pages/PageSaveAndGo.js:729
+msgid "Classic editor button placement"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:578
+msgid "Free actions"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:579
+msgid "Included"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:595
+msgid "Pro actions"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:603
+msgid "Save & Go Pro actions"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:620
+msgid "Default action"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:628
+msgid "Save & Go default action"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:633
+msgid "What the button offers when the editor opens"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:636
+msgid "Pick an action to get that one every time, or \"Last used\" to have the button follow whatever each person ran last. Free installs always use the first available free action."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:657
+msgid "Last used"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:670
+msgid "Paste a list of titles and create them as posts, pages or custom post types — nested under each other where the post type allows it."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:678
+msgid "Open Bulk Add"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:708
+msgid "Where the button sits in the block editor."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:713
+#: packages/admin/src/pages/PageSaveAndGo.js:736
+msgid "Replacing the WordPress button only takes over Update on an already-published post. Drafts, scheduled and pending posts keep WordPress's own publishing flow, so visibility, scheduling and pre-publish checks are never bypassed."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:730
+msgid "Where the button sits in the classic editor's Publish box."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageSaveAndGo.js:743
+msgid "Free installs always use \"Next to Publish in the Publish box.\" A licence unlocks the other three placements above."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/index.js:79
+msgid "Save your content and move straight to your next task"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/index.js:87
 msgid "System Info"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:94
 msgid "OK"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:98
 msgid "Issue"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:60
 msgid "=== ExtenderX System Information ==="
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:62
 #, js-format
 msgid "WordPress Version: %s"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:63
 #, js-format
 msgid "Multisite: %s"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:63
 #: packages/admin/src/pages/PageSystemInfo.js:133
 msgid "Yes"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:63
 #: packages/admin/src/pages/PageSystemInfo.js:134
 msgid "No"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:64
 #, js-format
 msgid "Language: %s"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:65
 #, js-format
 msgid "Timezone: %s"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:67
 #, js-format
 msgid "PHP Version: %s"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:68
 #, js-format
 msgid "MySQL Version: %s"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:69
 #, js-format
 msgid "Web Server: %s"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:70
 #, js-format
 msgid "Max Execution Time: %ss"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:71
 #, js-format
 msgid "Memory Limit: %s"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:73
 #, js-format
 msgid "Active Theme: %s v%s"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:75
 msgid "Active Plugins:"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:78
 msgid "Debug:"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:86
 msgid "System information copied to clipboard!"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:119
 msgid "Copy to Clipboard"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:124
 msgid "WordPress Environment"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:128
 msgid "WordPress Version"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:131
 msgid "Multisite"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:136
 msgid "Language"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:139
 msgid "Timezone"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:146
 msgid "Server Environment"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:150
 msgid "PHP Version"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:153
 msgid "MySQL Version"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:156
 msgid "Web Server"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:159
 msgid "Max Execution Time"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:165
 msgid "Memory Limit"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:172
 msgid "Theme Information"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:176
 msgid "Active Theme"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:179
 msgid "Version"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:188
 msgid "Active Plugins"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:201
 msgid "Debug Information"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:205
 msgid "WP_DEBUG"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:210
 msgid "SCRIPT_DEBUG"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:215
 msgid "WP_DEBUG_LOG"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:223
 msgid "Shortcodes"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:225
 msgid "Place a dark mode toggle button anywhere with this shortcode."
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:237
 msgid "Attributes"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:245
 msgid "default, round, switch, toggle, or minimal"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:254
 msgid "Button size in pixels"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:260
 msgid "Extra CSS class for custom styling"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:266
 msgid "Accessible label for the button"
 msgstr ""
 
-#: dist/admin/admin.js:4
-#: packages/admin/src/pages/index.js:77
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/index.js:89
 msgid "System diagnostic information"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/store/settings/actions.js:118
 msgid "Something went wrong, please, try again…"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/states/ErrorBoundary.js:46
 #: packages/admin/src/components/states/InlineError.js:23
 msgid "Something went wrong"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/states/ErrorBoundary.js:49
 msgid "This screen hit an unexpected error. Your settings are safe — reloading usually fixes it."
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/states/ErrorBoundary.js:55
 msgid "Reload"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/FeatureSearchInput.js:89
 msgid "Search features…"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/FeatureSearchInput.js:108
 msgid "No features match your search"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:191
 msgid "Floating panel of display controls for visitors"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:202
 msgid "Jump past the header to main content"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:210
 msgid "Visible ring on keyboard-focused elements"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:218
 msgid "Generate an editable draft statement page"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:227
 msgid "Find images missing alternative text"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:275
+msgid "Save a post and go straight to the next task"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:286
+msgid "Save and start a new post"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:294
+msgid "Save and return to the post list"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:302
+msgid "Save and edit the next post"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:310
+msgid "Save and edit the previous post"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:318
+msgid "Save and open the post on the front end"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:326
+msgid "Save and edit a copy of the post"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:335
+msgid "Save and go back where you came from"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:344
+msgid "Save and open the post in a new tab"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:353
+msgid "Create several posts, pages or custom posts at once"
+msgstr ""
+
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/FeatureSearchPalette.js:82
 msgid "Search features"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/components/FeatureSearchPalette.js:83
 msgid "Search features (/)"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/index.js:266
 msgid "Leave a Review"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/index.js:279
 msgid "Support"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/index.js:290
 msgid "More options"
 msgstr ""
 
-#: dist/admin/admin.js:4
+#: dist/admin/admin.js:8
 #: packages/admin/src/index.js:300
 msgid "Pro active"
 msgstr ""
@@ -6611,6 +7428,54 @@ msgstr ""
 
 #: dist/library/index.js:1
 msgid "Multi Range"
+msgstr ""
+
+#: dist/modules/editor/save-and-go/gutenberg/index.js:1
+#: packages/modules/editor/save-and-go/gutenberg/index.js:346
+msgid "The post could not be saved."
+msgstr ""
+
+#: dist/modules/editor/save-and-go/gutenberg/index.js:1
+#: packages/modules/editor/save-and-go/gutenberg/index.js:276
+#: packages/modules/editor/save-and-go/gutenberg/index.js:338
+msgid "Add a title or some content before saving."
+msgstr ""
+
+#: dist/modules/editor/save-and-go/gutenberg/index.js:1
+#: packages/modules/editor/save-and-go/gutenberg/index.js:262
+msgid "Save this post once before using Save & Go."
+msgstr ""
+
+#: dist/modules/editor/save-and-go/gutenberg/index.js:1
+#: packages/modules/editor/save-and-go/gutenberg/index.js:290
+msgid "The post could not be saved, so nothing was opened."
+msgstr ""
+
+#: dist/modules/editor/save-and-go/gutenberg/index.js:1
+#: packages/modules/editor/save-and-go/gutenberg/index.js:305
+msgid "No destination was returned."
+msgstr ""
+
+#: dist/modules/editor/save-and-go/gutenberg/index.js:1
+#: packages/modules/editor/save-and-go/gutenberg/index.js:209
+msgid "Saved. Your browser blocked the new tab."
+msgstr ""
+
+#: dist/modules/editor/save-and-go/gutenberg/index.js:1
+#: packages/modules/editor/save-and-go/gutenberg/index.js:210
+msgid "Open it"
+msgstr ""
+
+#: dist/modules/editor/save-and-go/gutenberg/index.js:1
+#: packages/modules/editor/save-and-go/gutenberg/index.js:317
+msgid "Save & Go could not finish that action."
+msgstr ""
+
+#. translators: %s: Save & Go action name.
+#: dist/modules/editor/save-and-go/gutenberg/index.js:2
+#: packages/modules/editor/save-and-go/gutenberg/index.js:596
+#, js-format
+msgid "%s (Pro)"
 msgstr ""
 
 #: packages/admin/src/components/states/InlineError.js:35
