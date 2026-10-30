@@ -43,7 +43,8 @@ class ReviewPrompt {
     }
 
     /**
-     * Show review notice when the user has engaged with block animations.
+     * Show review notice when the user has engaged with the accessibility
+     * toolbar or block animations.
      */
     public function render_notice() {
         if (!current_user_can('manage_options')) {
@@ -58,7 +59,7 @@ class ReviewPrompt {
             return;
         }
 
-        if (!$this->has_animation_engagement()) {
+        if (!$this->has_engagement()) {
             return;
         }
 
@@ -74,8 +75,8 @@ class ReviewPrompt {
 ?>
         <div class="notice notice-info is-dismissible extenderx-review-notice">
             <p>
-                <strong><?php esc_html_e('Enjoying ExtenderX block animations?', 'extenderx'); ?></strong>
-                <?php esc_html_e('A quick WordPress.org review helps other site owners discover Gutenberg animation tools.', 'extenderx'); ?>
+                <strong><?php esc_html_e('Enjoying ExtenderX?', 'extenderx'); ?></strong>
+                <?php esc_html_e('A quick WordPress.org review helps other site owners find a free, private accessibility toolbar.', 'extenderx'); ?>
                 <a href="<?php echo esc_url(self::REVIEW_URL); ?>" target="_blank" rel="noopener noreferrer">
                     <?php esc_html_e('Leave a review', 'extenderx'); ?>
                 </a>
@@ -102,9 +103,21 @@ class ReviewPrompt {
         return (time() - $activated_at) >= (self::MIN_DAYS * DAY_IN_SECONDS);
     }
 
-    private function has_animation_engagement() {
+    private function has_engagement() {
         $settings = SettingsCache::instance()->get_all_settings();
 
+        return $this->has_accessibility_engagement($settings) || $this->has_animation_engagement($settings);
+    }
+
+    private function has_accessibility_engagement(array $settings) {
+        $global = $settings['global'] ?? [];
+
+        return !empty($global['enabled'])
+            && !empty($global['accessibility']['enabled'])
+            && !empty($global['accessibility']['toolbar']['enabled']);
+    }
+
+    private function has_animation_engagement(array $settings) {
         if (empty($settings['builder_support']['gutenberg']['enabled'])) {
             return false;
         }

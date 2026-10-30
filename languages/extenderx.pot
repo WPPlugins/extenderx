@@ -2,21 +2,21 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ExtenderX – Accessibility, Block Animations & Site Enhancements 1.10.0\n"
+"Project-Id-Version: ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools 1.11.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/extenderx\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-19T10:07:19+00:00\n"
+"POT-Creation-Date: 2026-10-30T16:40:00+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: extenderx\n"
 
 #. Plugin Name of the plugin
 #: extenderx.php
-msgid "ExtenderX – Accessibility, Block Animations & Site Enhancements"
+msgid "ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools"
 msgstr ""
 
 #. Plugin URI of the plugin
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the plugin
 #: extenderx.php
-msgid "Accessibility toolbar, block animations, scroll effects, dark mode, sticky header, maintenance mode, code snippets and 40+ more site tools."
+msgid "Free accessibility toolbar with text size, contrast and dyslexia/low-vision profiles. No cookies, no external service. Plus dark mode, block animations, sticky header, maintenance mode and code snippets."
 msgstr ""
 
 #. Author of the plugin
@@ -68,19 +68,19 @@ msgstr ""
 msgid "ExtenderX"
 msgstr ""
 
-#: includes/Admin/ReviewPrompt.php:77
-msgid "Enjoying ExtenderX block animations?"
-msgstr ""
-
 #: includes/Admin/ReviewPrompt.php:78
-msgid "A quick WordPress.org review helps other site owners discover Gutenberg animation tools."
+msgid "Enjoying ExtenderX?"
 msgstr ""
 
-#: includes/Admin/ReviewPrompt.php:80
+#: includes/Admin/ReviewPrompt.php:79
+msgid "A quick WordPress.org review helps other site owners find a free, private accessibility toolbar."
+msgstr ""
+
+#: includes/Admin/ReviewPrompt.php:81
 msgid "Leave a review"
 msgstr ""
 
-#: includes/Admin/ReviewPrompt.php:84
+#: includes/Admin/ReviewPrompt.php:85
 msgid "Maybe later"
 msgstr ""
 
@@ -873,8 +873,17 @@ msgstr ""
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:6
 #: dist/admin/admin.js:8
+#: packages/admin/src/data/featureIndex.js:190
+#: packages/admin/src/pages/PageDashboard.js:35
+#: packages/admin/src/pages/PageGlobalEffects.js:721
+msgid "Accessibility Toolbar"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:28
-#: packages/admin/src/pages/PageDashboard.js:33
+#: packages/admin/src/pages/PageDashboard.js:36
 #: packages/admin/src/pages/PageGlobalEffects.js:893
 #: packages/admin/src/pages/PageGlobalEffects.js:916
 msgid "Dark Mode"
@@ -882,7 +891,7 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/BackToTopSettingsModal.js:53
-#: packages/admin/src/pages/PageDashboard.js:34
+#: packages/admin/src/pages/PageDashboard.js:37
 msgid "Back to Top"
 msgstr ""
 
@@ -891,7 +900,7 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:767
 #: packages/admin/src/data/featureIndex.js:72
-#: packages/admin/src/pages/PageDashboard.js:35
+#: packages/admin/src/pages/PageDashboard.js:38
 #: packages/admin/src/pages/PageGlobalEffects.js:1358
 #: packages/admin/src/pages/PageGlobalEffects.js:1381
 msgid "Sticky Header"
@@ -899,19 +908,19 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/StickyFooterSettingsModal.js:695
-#: packages/admin/src/pages/PageDashboard.js:36
+#: packages/admin/src/pages/PageDashboard.js:39
 msgid "Sticky Footer"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/ScrollspySettingsModal.js:396
-#: packages/admin/src/pages/PageDashboard.js:37
+#: packages/admin/src/pages/PageDashboard.js:40
 msgid "Scrollspy"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:1036
-#: packages/admin/src/pages/PageDashboard.js:38
+#: packages/admin/src/pages/PageDashboard.js:41
 msgid "Scroll Progress"
 msgstr ""
 
@@ -919,7 +928,7 @@ msgstr ""
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:123
-#: packages/admin/src/pages/PageDashboard.js:39
+#: packages/admin/src/pages/PageDashboard.js:42
 #: packages/admin/src/pages/PageGlobalEffects.js:1875
 #: packages/admin/src/pages/PageGlobalEffects.js:1928
 #: packages/admin/src/pages/PageGlobalEffects.js:1936
@@ -930,7 +939,7 @@ msgstr ""
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:149
-#: packages/admin/src/pages/PageDashboard.js:40
+#: packages/admin/src/pages/PageDashboard.js:43
 #: packages/admin/src/pages/PageGlobalEffects.js:2192
 #: packages/admin/src/pages/PageGlobalEffects.js:2197
 msgid "Disable Right Click"
@@ -940,7 +949,7 @@ msgstr ""
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:156
-#: packages/admin/src/pages/PageDashboard.js:41
+#: packages/admin/src/pages/PageDashboard.js:44
 #: packages/admin/src/pages/PageGlobalEffects.js:2235
 #: packages/admin/src/pages/PageGlobalEffects.js:2240
 msgid "Disable Copy"
@@ -950,38 +959,38 @@ msgstr ""
 #: dist/admin/admin.js:2
 #: packages/admin/src/components/MarketingSettingsModal.js:430
 #: packages/admin/src/data/effectsCatalog.js:191
-#: packages/admin/src/pages/PageDashboard.js:42
+#: packages/admin/src/pages/PageDashboard.js:45
 msgid "Announcement Bar"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
 #: packages/admin/src/data/effectsCatalog.js:197
-#: packages/admin/src/pages/PageDashboard.js:43
+#: packages/admin/src/pages/PageDashboard.js:46
 msgid "Floating CTA Button"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
 #: packages/admin/src/data/effectsCatalog.js:226
-#: packages/admin/src/pages/PageDashboard.js:44
+#: packages/admin/src/pages/PageDashboard.js:47
 msgid "Maintenance Mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
 #: packages/admin/src/data/effectsCatalog.js:235
-#: packages/admin/src/pages/PageDashboard.js:45
+#: packages/admin/src/pages/PageDashboard.js:48
 msgid "Coming Soon Mode"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:356
+#: packages/admin/src/pages/PageDashboard.js:434
 msgid "1 feature active"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/pages/PageDashboard.js:357
+#: packages/admin/src/pages/PageDashboard.js:435
 msgid "features active"
 msgstr ""
 
@@ -1177,8 +1186,10 @@ msgid "Style Presets"
 msgstr ""
 
 #: dist/admin/admin.js:1
+#: dist/admin/admin.js:6
 #: packages/admin/src/components/BackToTopSettingsModal.js:729
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:434
+#: packages/admin/src/pages/PageDashboard.js:266
 msgid "Customize"
 msgstr ""
 
@@ -5638,7 +5649,7 @@ msgid "Quick Start"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:131
+#: packages/admin/src/pages/PageDashboard.js:155
 msgid "Block Editor Extensions"
 msgstr ""
 
@@ -5648,116 +5659,146 @@ msgstr ""
 #: packages/admin/src/data/featureIndex.js:366
 #: packages/admin/src/pages/index.js:67
 #: packages/admin/src/pages/PageCustomCode.js:587
-#: packages/admin/src/pages/PageDashboard.js:137
-#: packages/admin/src/pages/PageDashboard.js:179
+#: packages/admin/src/pages/PageDashboard.js:161
+#: packages/admin/src/pages/PageDashboard.js:203
 msgid "Custom Code"
 msgstr ""
 
 #: dist/admin/admin.js:6
 #: packages/admin/src/pages/index.js:55
-#: packages/admin/src/pages/PageDashboard.js:149
+#: packages/admin/src/pages/PageDashboard.js:173
 msgid "Site Enhancements"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:150
+#: packages/admin/src/pages/PageDashboard.js:174
 msgid "Dark mode, UI tools, marketing & content protection"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:156
+#: packages/admin/src/pages/PageDashboard.js:180
 msgid "Toggle site enhancements"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:157
+#: packages/admin/src/pages/PageDashboard.js:181
 msgid "Manage enhancements"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:164
+#: packages/admin/src/pages/PageDashboard.js:188
 msgid "Gutenberg Blocks"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:165
+#: packages/admin/src/pages/PageDashboard.js:189
 msgid "Entrance, floating, tilt, visibility, tooltips & links"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:171
+#: packages/admin/src/pages/PageDashboard.js:195
 msgid "Toggle Gutenberg block extensions"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:172
+#: packages/admin/src/pages/PageDashboard.js:196
 msgid "Configure extensions"
 msgstr ""
 
 #: dist/admin/admin.js:6
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:367
-#: packages/admin/src/pages/PageDashboard.js:180
+#: packages/admin/src/pages/PageDashboard.js:204
 msgid "Insert header & footer code plus HTML, CSS & JS snippets"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:186
+#: packages/admin/src/pages/PageDashboard.js:210
 msgid "Toggle custom code output"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:187
+#: packages/admin/src/pages/PageDashboard.js:211
 msgid "Manage snippets"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:202
+#: packages/admin/src/pages/PageDashboard.js:227
+msgid "Accessibility toolbar"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:230
+msgid "Live on your site"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:236
+msgid "Visitors can open it with the floating button or Alt+A to adjust text size, contrast, fonts and motion."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:237
+msgid "Let visitors adjust text size, contrast, fonts and motion, with one-click profiles for low vision and dyslexia. Free, no cookies, nothing sent to an external service."
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:248
+msgid "Turn on accessibility toolbar"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:259
+msgid "Preview on your site"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: packages/admin/src/pages/PageDashboard.js:280
 msgid "Get started"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:205
+#: packages/admin/src/pages/PageDashboard.js:283
 msgid "Three quick ways to see ExtenderX working on your site."
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:209
+#: packages/admin/src/pages/PageDashboard.js:287
 msgid "Dismiss"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:225
+#: packages/admin/src/pages/PageDashboard.js:303
 msgid "Add an animation to a block"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:232
+#: packages/admin/src/pages/PageDashboard.js:310
 msgid "Turn on a site-wide feature"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:241
+#: packages/admin/src/pages/PageDashboard.js:319
 msgid "View your site"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:250
+#: packages/admin/src/pages/PageDashboard.js:328
 msgid "Active on your site"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:275
+#: packages/admin/src/pages/PageDashboard.js:353
 msgid "Nothing is active yet — turn on a feature below to see it here."
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:282
+#: packages/admin/src/pages/PageDashboard.js:360
 msgid "Quick Actions"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageDashboard.js:284
+#: packages/admin/src/pages/PageDashboard.js:362
 msgid "Toggle features or jump to detailed settings."
 msgstr ""
 
@@ -5767,27 +5808,20 @@ msgstr ""
 #: packages/admin/src/components/FeatureSearchInput.js:135
 #: packages/admin/src/pages/PageCustomCode.js:507
 #: packages/admin/src/pages/PageCustomCode.js:937
-#: packages/admin/src/pages/PageDashboard.js:312
+#: packages/admin/src/pages/PageDashboard.js:390
 msgid "Active"
 msgstr ""
 
 #: dist/admin/admin.js:6
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/FeatureSearchInput.js:136
-#: packages/admin/src/pages/PageDashboard.js:316
+#: packages/admin/src/pages/PageDashboard.js:394
 msgid "Off"
 msgstr ""
 
 #: dist/admin/admin.js:6
 #: packages/admin/src/pages/index.js:51
 msgid "Main dashboard overview"
-msgstr ""
-
-#: dist/admin/admin.js:6
-#: dist/admin/admin.js:8
-#: packages/admin/src/data/featureIndex.js:190
-#: packages/admin/src/pages/PageGlobalEffects.js:721
-msgid "Accessibility Toolbar"
 msgstr ""
 
 #: dist/admin/admin.js:6

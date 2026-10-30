@@ -1,10 +1,10 @@
 <?php
 
 /**
- * Plugin Name:       ExtenderX – Accessibility, Block Animations & Site Enhancements
+ * Plugin Name:       ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools
  * Plugin URI:        https://wpxero.com/plugins/extenderx
- * Description:       Accessibility toolbar, block animations, scroll effects, dark mode, sticky header, maintenance mode, code snippets and 40+ more site tools.
- * Version:           1.10.0
+ * Description:       Free accessibility toolbar with text size, contrast and dyslexia/low-vision profiles. No cookies, no external service. Plus dark mode, block animations, sticky header, maintenance mode and code snippets.
+ * Version:           1.11.0
  * Author:            WPXERO
  * Author URI:        https://wpxero.com
  * Requires at least: 6.2
@@ -72,7 +72,7 @@ class XERO_EXTENDERX {
             define('XERO_EXTENDERX_SLUG', 'extenderx');
         }
         if (!defined('XERO_EXTENDERX_VERSION')) {
-            define('XERO_EXTENDERX_VERSION', '1.10.0');
+            define('XERO_EXTENDERX_VERSION', '1.11.0');
         }
         if (!defined('XERO_EXTENDERX_DIR_PATH')) {
             define('XERO_EXTENDERX_DIR_PATH', plugin_dir_path(__FILE__));

@@ -1,3 +1,14 @@
+= 1.11.0 – October 30, 2026 =
+* New: The dashboard now opens with an Accessibility toolbar card. Turn the toolbar on with one click, then preview it on your site.
+* Improved: The plugin is now named "ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools". Nothing about your settings or the plugin's features changes.
+* Improved: The WordPress.org review reminder now also appears on sites using the accessibility toolbar, not only those using block animations.
+
+= 1.10.0 – September 19, 2026 =
+* New: Save & Go — adds a menu to the post editor (block and classic) that saves and then jumps straight to a new post, the post list, the next or previous post, or the front end. Five actions ship free.
+* New (Pro): Three more actions — Save & Duplicate, Save & Return, and Save & View in New Window — plus a choice of default action and control over where the button sits in each editor.
+* New (Pro): Bulk Add — paste a list of titles and create them as posts, pages or custom post types in one go, nested under each other where the post type supports it.
+* Improved: Removed a duplicate "Saved" indicator that appeared alongside the dashboard's toast notifications.
+
 = 1.9.0 – August 30, 2026 =
 * New: Accessibility — a new dashboard tab with tools that let visitors adjust how your site is displayed. Free, and off until you enable it.
 * New: Accessibility toolbar — a floating button opening a panel of display controls, grouped into Text, Color, Content and Motion. Covers text size, a readable font, left-aligned text, high contrast, inverted colors, grayscale, a light background, underlined links, highlighted headings, hidden images and paused motion.
