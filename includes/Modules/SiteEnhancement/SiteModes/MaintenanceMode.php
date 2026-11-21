@@ -65,6 +65,7 @@ class MaintenanceMode {
         $this->load_settings();
 
         add_action('template_redirect', [$this, 'maybe_show_page']);
+        SiteModeFullPage::instance()->add_admin_bar_notice(__('Maintenance mode on', 'extenderx'));
     }
 
     private function load_settings() {

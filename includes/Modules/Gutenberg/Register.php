@@ -3,6 +3,7 @@
 namespace WPXERO\ExtenderX\Modules\Gutenberg;
 
 use WPXERO\ExtenderX\Core\SettingsCache;
+use WPXERO\ExtenderX\Core\Settings;
 use WPXERO\ExtenderX\Core\ProFeatures;
 
 defined( 'ABSPATH' ) || exit;
@@ -45,6 +46,24 @@ class Register {
     private static $extension_dirs = null;
 
     /**
+     * Stored `builder_support` settings merged over the defaults.
+     *
+     * The dashboard's "Gutenberg Blocks" switch stores only
+     * `gutenberg.enabled`, so reading the raw option left every extension
+     * "off" here (no editor controls, no front-end output) while the Block
+     * Editor page — which shows the defaults — said they were on.
+     *
+     * @return array
+     */
+    private static function builder_support_settings() {
+        $stored   = SettingsCache::instance()->get_setting( 'builder_support', [] );
+        $defaults = Settings::instance()->get_default_settings();
+        $defaults = isset( $defaults['builder_support'] ) && is_array( $defaults['builder_support'] ) ? $defaults['builder_support'] : [];
+
+        return array_replace_recursive( $defaults, is_array( $stored ) ? $stored : [] );
+    }
+
+    /**
      * Get builder-support settings via SettingsCache (no raw get_option).
      *
      * @return array
@@ -52,8 +71,7 @@ class Register {
     private function get_builder_settings() {
 
         if ( $this->builder_settings === null ) {
-            $cache                  = SettingsCache::instance();
-            $this->builder_settings = $cache->get_setting( 'builder_support', [] );
+            $this->builder_settings = self::builder_support_settings();
         }
 
         return $this->builder_settings;
@@ -103,7 +121,7 @@ class Register {
      * @return bool
      */
     public static function is_extension_globally_enabled( $extension_name ) {
-        $settings      = SettingsCache::instance()->get_setting( 'builder_support', [] );
+        $settings      = self::builder_support_settings();
         $extension_key = self::$extension_key_map[$extension_name] ?? $extension_name;
 
         if ( empty( $settings['gutenberg']['enabled'] ) ) {

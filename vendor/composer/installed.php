@@ -1,13 +1,13 @@
 <?php return array(
     'root' => array(
         'name' => 'wpxero/extenderx',
-        'pretty_version' => 'dev-main',
-        'version' => 'dev-main',
-        'reference' => '9c87603a6319d10145b58cf0d4a7413d7c5f53f6',
+        'pretty_version' => '1.11.1',
+        'version' => '1.11.1.0',
+        'reference' => 'f028e7310cba176aefccb5e5784f4ea68b9cd060',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
-        'dev' => true,
+        'dev' => false,
     ),
     'versions' => array(
         'freemius/wordpress-sdk' => array(
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'wpxero/extenderx' => array(
-            'pretty_version' => 'dev-main',
-            'version' => 'dev-main',
-            'reference' => '9c87603a6319d10145b58cf0d4a7413d7c5f53f6',
+            'pretty_version' => '1.11.1',
+            'version' => '1.11.1.0',
+            'reference' => 'f028e7310cba176aefccb5e5784f4ea68b9cd060',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

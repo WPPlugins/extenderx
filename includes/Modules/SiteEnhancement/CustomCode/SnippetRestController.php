@@ -476,6 +476,26 @@ class SnippetRestController {
         // snippets. Only unslash the transport escaping.
         $code = isset($raw['code']) ? (string) wp_unslash($raw['code']) : '';
 
+        // A PHP snippet with a syntax error never runs (SnippetExecutor traps
+        // the ParseError), yet it used to save and show as active. Refuse it
+        // instead and say where the error is. token_get_all() only parses —
+        // nothing is executed.
+        if ($type === 'php') {
+            $syntax_error = self::php_syntax_error($code);
+            if ($syntax_error !== null) {
+                return new WP_Error(
+                    'extenderx_php_syntax',
+                    sprintf(
+                        /* translators: 1: line number, 2: PHP parser message */
+                        __('PHP syntax error on line %1$d: %2$s. The snippet was not saved.', 'extenderx'),
+                        $syntax_error['line'],
+                        $syntax_error['message']
+                    ),
+                    ['status' => 400]
+                );
+            }
+        }
+
         $priority = isset($raw['priority']) ? (int) $raw['priority'] : $defaults['priority'];
         $priority = max(-99999, min(99999, $priority));
 
@@ -489,6 +509,32 @@ class SnippetRestController {
             'conditions' => $this->sanitize_conditions($raw['conditions'] ?? []),
             'schedule'   => $this->sanitize_schedule($raw['schedule'] ?? []),
         ];
+    }
+
+    /**
+     * Parse (never run) PHP snippet code and report its first syntax error.
+     *
+     * Accepts code with or without an opening <?php tag, like the executor.
+     *
+     * @param string $code Snippet code.
+     * @return array{line:int,message:string}|null Null when the code parses.
+     */
+    private static function php_syntax_error(string $code): ?array {
+        $code = (string) preg_replace('/^\s*<\?(php)?/i', '', $code, 1);
+        if (trim($code) === '') {
+            return null;
+        }
+
+        try {
+            token_get_all('<?php ' . $code, TOKEN_PARSE);
+        } catch (\ParseError $e) {
+            return [
+                'line'    => (int) $e->getLine(),
+                'message' => $e->getMessage(),
+            ];
+        }
+
+        return null;
     }
 
     /**

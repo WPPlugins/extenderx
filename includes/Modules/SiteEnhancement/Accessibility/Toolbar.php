@@ -108,6 +108,33 @@ class Toolbar {
      * @since 1.9.0
      * @return string[]
      */
+    /**
+     * @font-face rules for the bundled OpenDyslexic (SIL OFL 1.1, see
+     * assets/fonts/opendyslexic/OFL.txt).
+     *
+     * Served from the plugin itself — no third-party request. Browsers only
+     * download a face once an element actually uses it, so the ~100 KB file
+     * is fetched only after a visitor turns the Dyslexia font tool on.
+     * Declared from PHP (not the SCSS) so the URL points at the plugin's
+     * assets folder wherever WordPress is installed.
+     *
+     * @return string CSS.
+     */
+    private function dyslexia_font_face(): string {
+        $base = XERO_EXTENDERX_ASSETS_URL . 'fonts/opendyslexic/';
+        $ver  = rawurlencode(XERO_EXTENDERX_VERSION);
+        $css  = '';
+        foreach (['Regular' => 400, 'Bold' => 700] as $style => $weight) {
+            $css .= sprintf(
+                '@font-face{font-family:"OpenDyslexic";src:local("OpenDyslexic %1$s"),local("OpenDyslexic-%1$s"),url("%2$s") format("woff2");font-weight:%3$d;font-style:normal;font-display:swap;}',
+                $style,
+                esc_url_raw($base . 'OpenDyslexic-' . $style . '.woff2?ver=' . $ver),
+                $weight
+            );
+        }
+        return $css;
+    }
+
     private function active_pro_tools(): array {
         return array_values(array_intersect(
             $this->active_tools(),
@@ -209,6 +236,10 @@ class Toolbar {
         if ($this->is_pro && !empty($this->active_pro_tools())) {
             wp_enqueue_script('xero-a11y-toolbar-pro');
             wp_enqueue_style('xero-a11y-toolbar-pro');
+
+            if (in_array('dyslexia_font', $this->active_pro_tools(), true)) {
+                wp_add_inline_style('xero-a11y-toolbar-pro', $this->dyslexia_font_face());
+            }
         }
 
         $inline_css = $this->generate_inline_css();

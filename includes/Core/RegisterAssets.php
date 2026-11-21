@@ -178,6 +178,12 @@ class RegisterAssets {
     private function register_style_with_rtl($handle, $src_path, $deps = array(), $ver = null, $media = 'all') {
         $src = XERO_EXTENDERX_DIST_URL . $src_path;
 
+        // A null version printed no ?ver at all, so browsers and page caches
+        // kept serving a module's old CSS after a plugin update.
+        if (null === $ver) {
+            $ver = $this->dist_version($src_path);
+        }
+
         wp_register_style($handle, $src, $deps, $ver, $media);
 
         // Add RTL stylesheet if available

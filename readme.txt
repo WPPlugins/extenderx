@@ -1,5 +1,5 @@
 === ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools ===
-Version: 1.11.0
+Version: 1.11.1
 Author: WPXERO
 Author URI: https://wpxero.com
 Donate link: https://wpxero.com/plugins/extenderx/pricing
@@ -7,7 +7,7 @@ Contributors: wpxero
 Tags: accessibility, accessibility toolbar, accessibility widget, a11y, wcag
 Requires at least: 6.2
 Tested up to: 7.1
-Stable tag: 1.11.0
+Stable tag: 1.11.1
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -48,7 +48,7 @@ ExtenderX does not rewrite your markup, inject fixes from a remote service, or c
 
 ### Pro accessibility tools
 
-- **Seven more visitor tools** — reading guide, reading mask, text spacing, content zoom, a dyslexia-friendly typeface, a large cursor, and saturation control.
+- **Seven more visitor tools** — reading guide, reading mask, text spacing, content zoom, the OpenDyslexic typeface (bundled with the plugin and served from your own site, downloaded only when a visitor turns it on), a large cursor, and saturation control.
 - **Toolbar branding** — button and icon colors, four icon choices, button size, stacking order, and hide-on-mobile.
 - **Accessibility Statement** — generates an editable *draft* page describing the steps you take, what the site offers, what is still unfinished, and how visitors can report a problem. Written as prompts for you to complete; it asserts nothing about meeting any particular standard or law on your behalf.
 - **Alt Text Audit** — lists images in your media library with no alternative text, paginated for large libraries, with a link to fix each one.
@@ -145,6 +145,10 @@ All 6 Block Editor extensions · Accessibility Toolbar with 11 visitor tools, 4 
 
 **Pro — when you need more:**
 7 more accessibility tools · Accessibility toolbar branding · Accessibility Statement generator · Alt Text Audit · Scroll-Linked Effects (parallax, scrub) · Motion Import/Export · Scroll to Bottom button · Smooth Scrolling (Lenis) · Scrollbar Styler · Skeleton Loading Screen · Preloader · 16 more seasonal and ambient effects · Seasonal scheduling, targeting and colors · Sticky WhatsApp Button · Global Countdown Banner · Advanced marketing widget options · Age Verification · Cookie Consent · GDPR Notice · Exit-Intent Popup · PHP snippets · Conditional snippet display · Snippet scheduling · 3 more Save & Go actions · Bulk Add
+
+### Credits
+
+The Dyslexia font tool uses [OpenDyslexic](https://opendyslexic.org/) by Abbie Gonzalez, licensed under the SIL Open Font License 1.1 (included in `assets/fonts/opendyslexic/OFL.txt`).
 
 ### Is ExtenderX Pro right for you?
 
@@ -331,6 +335,25 @@ Click **Upgrade to Pro** inside the ExtenderX dashboard, or visit [wpxero.com/pl
 
 == Changelog ==
 
+= 1.11.1 – November 21, 2026 =
+* Fix: With the accessibility toolbar on, the Dark Mode switch, Back to Top, Scroll to Bottom, Floating CTA and WhatsApp buttons were hidden underneath its button. They now stack above it.
+* Fix: The toolbar's "Pause animations" option and the Seizure-safe profile now also stop the seasonal effects (snow, leaves, hearts and the rest), not only CSS animations.
+* Fix: Copy and right-click protection no longer blocks form fields — visitors can select, copy, paste and use spell-check in inputs and text areas again.
+* Fix: The Announcement Bar and Countdown Banner no longer hide behind the WordPress admin bar when you are logged in, and no longer run 40 px past the right edge.
+* Fix: Updated stylesheets now reach visitors right after a plugin update instead of being served from the browser or page cache.
+* Fix: Particle Background no longer blocks clicks — links, buttons and form fields under it work again.
+* Fix: Block animations (Entrance, Floating, Tilt), Tooltip, Visibility and Wrapper Link now appear in the block editor as soon as you turn on Gutenberg Blocks, instead of only after saving the Block Editor page.
+* Fix: Zoom content (Pro) no longer enlarges the accessibility toolbar off the screen, and the reading guide and mask stay on the pointer while zoomed.
+* Fix: The accessibility toolbar button moves above the Cookie Consent / GDPR bar while it is showing, so visitors can reach it straight away.
+* Improved: The Dyslexia font tool (Pro) now ships the OpenDyslexic typeface, so every visitor gets it — not only those who have it installed. It is served from your own site and downloaded only when a visitor turns the tool on.
+* Improved: A cleaner dashboard — every Site Enhancements section is visible at once, each page shows its title, the layout uses the full width on tablets and small laptops, settings buttons are easier to find, and keyboard focus is clearly visible.
+* Improved: PHP snippets (Pro) with a syntax error are refused on save with the line number, instead of saving as active and silently not running.
+* Improved: The Accessibility Statement (Pro) lists only the accessibility tools that are switched on.
+* Improved: Sticky WhatsApp and Countdown Banner cards say what to fill in when they are on but not yet showing; the Alt Text Audit tells you when the media library has no images.
+* Improved: While Maintenance or Coming Soon mode is on, administrators see a reminder in the admin bar that links to its settings.
+* Improved: The Dark Mode switch announces its on/off state to screen readers.
+* Improved: Updated the Freemius SDK to 2.13.5.
+
 = 1.11.0 – October 30, 2026 =
 * New: The dashboard now opens with an Accessibility toolbar card. Turn the toolbar on with one click, then preview it on your site.
 * Improved: The plugin is now named "ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools". Nothing about your settings or the plugin's features changes.
@@ -433,6 +456,9 @@ Click **Upgrade to Pro** inside the ExtenderX dashboard, or visit [wpxero.com/pl
 Older versions: see [changelog.txt](https://plugins.svn.wordpress.org/extenderx/trunk/changelog.txt).
 
 == Upgrade Notice ==
+
+= 1.11.1 =
+Fixes floating buttons hidden under the accessibility toolbar, block animations missing from the editor, and Particle Background blocking clicks; "Pause animations" now stops seasonal effects and copy protection no longer blocks form fields.
 
 = 1.11.0 =
 Adds a dashboard card that turns the free accessibility toolbar on in one click, with a link to preview it on your site. The plugin also has a new name; your settings are unchanged.

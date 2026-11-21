@@ -373,7 +373,7 @@ class DarkMode {
         <div id="extenderx-dark-reader-toggle"
             class="extenderx-dark-reader-toggle <?php echo esc_attr($position); ?> style-<?php echo esc_attr($style); ?>"
             <?php if ($inline_style) : ?>style="<?php echo esc_attr($inline_style); ?>" <?php endif; ?>>
-            <button aria-label="<?php echo esc_attr__('Toggle Dark Mode', 'extenderx'); ?>" aria-pressed="false" role="switch">
+            <button aria-label="<?php echo esc_attr__('Dark mode', 'extenderx'); ?>" aria-checked="false" role="switch">
                 <?php $this->render_toggle_style($style); ?>
             </button>
         </div>
@@ -463,7 +463,7 @@ class DarkMode {
         ?>
         <div class="extenderx-dark-reader-shortcode-toggle extenderx-dark-reader-toggle style-<?php echo esc_attr($style_name); ?> <?php echo esc_attr($extra_class); ?>"
             <?php if ($inline_style) : ?>style="<?php echo esc_attr($inline_style); ?>"<?php endif; ?>>
-            <button aria-label="<?php echo $label; ?>" aria-pressed="false" role="switch">
+            <button aria-label="<?php echo $label; ?>" aria-checked="false" role="switch">
                 <?php $this->render_toggle_style($style_name); ?>
             </button>
         </div>

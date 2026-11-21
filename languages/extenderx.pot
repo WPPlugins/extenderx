@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools 1.11.0\n"
+"Project-Id-Version: ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools 1.11.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/extenderx\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-30T16:40:00+00:00\n"
+"POT-Creation-Date: 2026-11-21T08:10:00+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: extenderx\n"
@@ -51,11 +51,11 @@ msgstr ""
 msgid "Got it"
 msgstr ""
 
-#: includes/Admin/Enqueue.php:187
-#: includes/Admin/Enqueue.php:205
+#: includes/Admin/Enqueue.php:193
+#: includes/Admin/Enqueue.php:211
 #: includes/Modules/SiteEnhancement/SaveAndGo/Duplicator.php:150
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/AltTextAuditPanel.js:75
+#: packages/admin/src/components/AltTextAuditPanel.js:79
 msgid "(no title)"
 msgstr ""
 
@@ -108,8 +108,8 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:90
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:107
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:91
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:108
 #: dist/admin/admin.js:6
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:217
@@ -118,246 +118,250 @@ msgstr ""
 msgid "Accessibility Statement"
 msgstr ""
 
-#. translators: %s: site name
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:149
+msgid "A toolbar that lets you change text size, contrast and colours, and pause motion."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:155
+msgid "A link that lets keyboard users skip straight to the main content."
+msgstr ""
+
 #: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:158
+msgid "A visible outline showing which element the keyboard is on."
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:161
+msgid "List the accessibility tools or features your site offers, or remove this section."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:192
 #, php-format
 msgid "We want %s to be usable by as many people as possible, and we treat accessibility as ongoing work rather than a finished task."
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:164
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:198
 msgid "What we are doing"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:165
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:199
 msgid "Describe here the steps you take — for example writing alternative text for images, checking colour contrast, testing with a keyboard, or reviewing new pages before they go live. Replace this paragraph with what is true of your site."
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:169
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:203
 msgid "Tools available on this site"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:170
-msgid "A toolbar that lets you change text size, contrast and colours, and pause motion."
-msgstr ""
-
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:174
-msgid "A link that lets keyboard users skip straight to the main content."
-msgstr ""
-
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:175
-msgid "A visible outline showing which element the keyboard is on."
-msgstr ""
-
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:176
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:207
 msgid "Known limitations"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:177
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:208
 msgid "List anything you know is not yet accessible, and when you expect to address it. Being specific here is more useful to visitors than a general assurance."
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:181
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:212
 msgid "Contact us"
 msgstr ""
 
 #. translators: %s: admin email address
-#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:184
+#: includes/Modules/SiteEnhancement/Accessibility/StatementGenerator.php:215
 #, php-format
 msgid "If you run into a barrier on this site, please tell us at %s and describe what you were trying to do. We will do our best to help and to fix the underlying problem."
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:173
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:200
 #, php-format
 msgid "Text size: %s%%"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:174
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:201
 #, php-format
 msgid "%s turned on"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:175
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:202
 #, php-format
 msgid "%s turned off"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:176
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:203
 msgid "All accessibility preferences reset"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:177
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:204
 #, php-format
 msgid "%s profile applied"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:178
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:205
 #, php-format
 msgid "%s profile turned off"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:179
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:206
 #, php-format
 msgid "%s settings active"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:291
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:322
 msgid "Open accessibility tools"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:299
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:304
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:330
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:335
 msgid "Accessibility tools"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:313
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:344
 msgid "Close accessibility tools"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:326
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:329
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:357
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:360
 msgid "Quick profiles"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:356
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:359
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:387
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:390
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:57
 msgid "Text size"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:364
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:395
 msgid "Decrease text size"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:371
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:402
 msgid "Increase text size"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:423
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:454
 msgid "Reset all"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:441
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:472
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:60
 msgid "High contrast"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:442
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:473
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:61
 msgid "Invert colors"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:443
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:474
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:62
 msgid "Grayscale"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:444
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:475
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:63
 msgid "Light background"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:445
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:476
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:64
 msgid "Underline links"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:446
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:477
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:65
 msgid "Highlight headings"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:447
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:478
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:66
 msgid "Hide images"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:448
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:479
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:58
 msgid "Readable font"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:449
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:480
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:59
 msgid "Align text left"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:450
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:481
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:67
 msgid "Pause animations"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:451
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:482
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:71
 msgid "Reading guide"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:452
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:483
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:72
 msgid "Reading mask"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:453
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:484
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:73
 msgid "Text spacing"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:454
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:485
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:74
 msgid "Zoom content"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:455
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:486
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:75
 msgid "Dyslexia font"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:456
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:487
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:76
 msgid "Large cursor"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:457
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:488
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/AccessibilitySettingsModal.js:77
 msgid "Low saturation"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:469
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:500
 msgid "Low vision"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:470
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:501
 msgid "Dyslexia"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:471
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:502
 #: dist/extensions/editor.js:1
 #: packages/extensions/src/tooltip/controls.js:70
 msgid "Focus"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:472
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:503
 msgid "Seizure safe"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:486
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:517
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/SiteModesSettingsModal.js:516
 #: packages/admin/src/components/SiteModesSettingsModal.js:580
@@ -366,7 +370,7 @@ msgstr ""
 msgid "Text"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:488
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:519
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
 #: packages/admin/src/components/AccessibilitySettingsModal.js:494
@@ -376,7 +380,7 @@ msgstr ""
 msgid "Color"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:490
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:521
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/MarketingSettingsModal.js:437
 #: packages/admin/src/components/MarketingSettingsModal.js:522
@@ -389,11 +393,14 @@ msgstr ""
 msgid "Content"
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:492
+#: includes/Modules/SiteEnhancement/Accessibility/Toolbar.php:523
 msgid "Motion & reading"
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/Appearance/DarkMode.php:376
+msgid "Dark mode"
+msgstr ""
+
 #: includes/Modules/SiteEnhancement/Appearance/DarkMode.php:445
 msgid "Toggle Dark Mode"
 msgstr ""
@@ -462,13 +469,19 @@ msgstr ""
 msgid "Untitled snippet"
 msgstr ""
 
+#. translators: 1: line number, 2: PHP parser message
+#: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:490
+#, php-format
+msgid "PHP syntax error on line %1$d: %2$s. The snippet was not saved."
+msgstr ""
+
 #. translators: %d: maximum number of snippets allowed on the free plan.
-#: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:587
+#: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:633
 #, php-format
 msgid "The free plan is limited to %d snippets. Upgrade to Pro to add unlimited snippets."
 msgstr ""
 
-#: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:600
+#: includes/Modules/SiteEnhancement/CustomCode/SnippetRestController.php:646
 msgid "Snippet not found."
 msgstr ""
 
@@ -476,26 +489,28 @@ msgstr ""
 #: includes/Modules/SiteEnhancement/Marketing/GlobalCountdownBanner.php:162
 #: includes/Modules/SiteEnhancement/Marketing/StickyWhatsAppButton.php:165
 #: includes/Modules/SiteEnhancement/SiteModes/ExitIntent.php:148
+#: dist/admin/admin.js:2
+#: packages/admin/src/components/FeatureSettingsModal.js:221
 msgid "Close"
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/Marketing/GlobalCountdownBanner.php:135
-#: includes/Modules/SiteEnhancement/SiteModes/SiteModeFullPage.php:214
+#: includes/Modules/SiteEnhancement/SiteModes/SiteModeFullPage.php:258
 msgid "Days"
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/Marketing/GlobalCountdownBanner.php:136
-#: includes/Modules/SiteEnhancement/SiteModes/SiteModeFullPage.php:215
+#: includes/Modules/SiteEnhancement/SiteModes/SiteModeFullPage.php:259
 msgid "Hours"
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/Marketing/GlobalCountdownBanner.php:137
-#: includes/Modules/SiteEnhancement/SiteModes/SiteModeFullPage.php:216
+#: includes/Modules/SiteEnhancement/SiteModes/SiteModeFullPage.php:260
 msgid "Minutes"
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/Marketing/GlobalCountdownBanner.php:138
-#: includes/Modules/SiteEnhancement/SiteModes/SiteModeFullPage.php:217
+#: includes/Modules/SiteEnhancement/SiteModes/SiteModeFullPage.php:261
 msgid "Seconds"
 msgstr ""
 
@@ -593,9 +608,9 @@ msgstr ""
 #: dist/admin/admin.js:2
 #: dist/admin/admin.js:6
 #: dist/admin/admin.js:8
-#: packages/admin/src/components/FeatureSettingsModal.js:230
+#: packages/admin/src/components/FeatureSettingsModal.js:233
 #: packages/admin/src/components/SaveAndGoPlacementDrawer.js:219
-#: packages/admin/src/pages/PageCustomCode.js:1037
+#: packages/admin/src/pages/PageCustomCode.js:1061
 msgid "Saving…"
 msgstr ""
 
@@ -841,6 +856,10 @@ msgstr ""
 msgid "Save this post and open it on the front end in a new tab."
 msgstr ""
 
+#: includes/Modules/SiteEnhancement/SiteModes/ComingSoonMode.php:67
+msgid "Coming Soon mode on"
+msgstr ""
+
 #: includes/Modules/SiteEnhancement/SiteModes/CookieConsent.php:164
 msgid "Necessary"
 msgstr ""
@@ -852,9 +871,13 @@ msgstr ""
 #: includes/Modules/SiteEnhancement/SiteModes/CookieConsent.php:173
 #: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageGlobalEffects.js:583
-#: packages/admin/src/pages/PageGlobalEffects.js:2477
-#: packages/admin/src/pages/PageGlobalEffects.js:2602
+#: packages/admin/src/pages/PageGlobalEffects.js:2485
+#: packages/admin/src/pages/PageGlobalEffects.js:2653
 msgid "Marketing"
+msgstr ""
+
+#: includes/Modules/SiteEnhancement/SiteModes/MaintenanceMode.php:68
+msgid "Maintenance mode on"
 msgstr ""
 
 #: includes/Modules/SiteEnhancement/UIEnhancements/BackToTop.php:243
@@ -885,7 +908,7 @@ msgstr ""
 #: packages/admin/src/data/featureIndex.js:28
 #: packages/admin/src/pages/PageDashboard.js:36
 #: packages/admin/src/pages/PageGlobalEffects.js:893
-#: packages/admin/src/pages/PageGlobalEffects.js:916
+#: packages/admin/src/pages/PageGlobalEffects.js:917
 msgid "Dark Mode"
 msgstr ""
 
@@ -901,8 +924,8 @@ msgstr ""
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:767
 #: packages/admin/src/data/featureIndex.js:72
 #: packages/admin/src/pages/PageDashboard.js:38
-#: packages/admin/src/pages/PageGlobalEffects.js:1358
-#: packages/admin/src/pages/PageGlobalEffects.js:1381
+#: packages/admin/src/pages/PageGlobalEffects.js:1360
+#: packages/admin/src/pages/PageGlobalEffects.js:1384
 msgid "Sticky Header"
 msgstr ""
 
@@ -929,9 +952,10 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:123
 #: packages/admin/src/pages/PageDashboard.js:42
-#: packages/admin/src/pages/PageGlobalEffects.js:1875
-#: packages/admin/src/pages/PageGlobalEffects.js:1928
-#: packages/admin/src/pages/PageGlobalEffects.js:1936
+#: packages/admin/src/pages/PageGlobalEffects.js:1881
+#: packages/admin/src/pages/PageGlobalEffects.js:1932
+#: packages/admin/src/pages/PageGlobalEffects.js:1935
+#: packages/admin/src/pages/PageGlobalEffects.js:1943
 msgid "Site-Wide Animations"
 msgstr ""
 
@@ -940,8 +964,8 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:149
 #: packages/admin/src/pages/PageDashboard.js:43
-#: packages/admin/src/pages/PageGlobalEffects.js:2192
-#: packages/admin/src/pages/PageGlobalEffects.js:2197
+#: packages/admin/src/pages/PageGlobalEffects.js:2200
+#: packages/admin/src/pages/PageGlobalEffects.js:2205
 msgid "Disable Right Click"
 msgstr ""
 
@@ -950,8 +974,8 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:156
 #: packages/admin/src/pages/PageDashboard.js:44
-#: packages/admin/src/pages/PageGlobalEffects.js:2235
-#: packages/admin/src/pages/PageGlobalEffects.js:2240
+#: packages/admin/src/pages/PageGlobalEffects.js:2243
+#: packages/admin/src/pages/PageGlobalEffects.js:2248
 msgid "Disable Copy"
 msgstr ""
 
@@ -1007,8 +1031,8 @@ msgstr ""
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/ProControlLock.js:114
-#: packages/admin/src/index.js:313
-#: packages/admin/src/pages/PageCustomCode.js:714
+#: packages/admin/src/index.js:318
+#: packages/admin/src/pages/PageCustomCode.js:717
 #: packages/extensions/src/index.js:70
 msgid "Upgrade to Pro"
 msgstr ""
@@ -1020,14 +1044,14 @@ msgstr ""
 
 #: dist/admin/admin.js:1
 #: packages/admin/src/components/ProControlLock.js:145
-#: packages/admin/src/components/ProControlLock.js:254
+#: packages/admin/src/components/ProControlLock.js:277
 #: packages/admin/src/components/SiteWideSettingsModal.js:201
 #: packages/admin/src/components/SiteWideSettingsModal.js:264
 msgid "Available in Pro version"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/ProControlLock.js:251
+#: packages/admin/src/components/ProControlLock.js:274
 msgid "Upgrade to Pro to unlock this feature"
 msgstr ""
 
@@ -1035,15 +1059,20 @@ msgstr ""
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/AccessibilitySettingsModal.js:117
-#: packages/admin/src/components/ProControlLock.js:253
+#: packages/admin/src/components/ProControlLock.js:276
 #: packages/admin/src/pages/PageGlobalEffects.js:1175
 #: packages/admin/src/pages/PageSaveAndGo.js:394
 msgid "Included with your Pro licence"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/ProControlLock.js:282
+#: packages/admin/src/components/ProControlLock.js:292
 msgid "NEW"
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/ProControlLock.js:301
+msgid "Beta"
 msgstr ""
 
 #: dist/admin/admin.js:1
@@ -1117,7 +1146,7 @@ msgstr ""
 #: dist/admin/admin.js:2
 #: packages/admin/src/components/SiteWideSettingsModal.js:499
 #: packages/admin/src/components/VisibilityControls.js:67
-#: packages/admin/src/pages/PageCustomCode.js:1134
+#: packages/admin/src/pages/PageCustomCode.js:1158
 msgid "Mobile"
 msgstr ""
 
@@ -1129,7 +1158,7 @@ msgstr ""
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
 #: packages/admin/src/components/VisibilityControls.js:69
-#: packages/admin/src/pages/PageCustomCode.js:1133
+#: packages/admin/src/pages/PageCustomCode.js:1157
 msgid "Desktop"
 msgstr ""
 
@@ -1279,7 +1308,7 @@ msgstr ""
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:444
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:785
 #: packages/admin/src/components/SeasonalEffectControls.js:608
-#: packages/admin/src/pages/PageCustomCode.js:1300
+#: packages/admin/src/pages/PageCustomCode.js:1324
 msgid "Start"
 msgstr ""
 
@@ -1289,7 +1318,7 @@ msgstr ""
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:450
 #: packages/admin/src/components/ScrollProgressSettingsModal.js:790
 #: packages/admin/src/components/SeasonalEffectControls.js:623
-#: packages/admin/src/pages/PageCustomCode.js:1309
+#: packages/admin/src/pages/PageCustomCode.js:1333
 msgid "End"
 msgstr ""
 
@@ -1484,14 +1513,14 @@ msgstr ""
 #: packages/admin/src/components/StickyHeaderSettingsModal.js:199
 #: packages/admin/src/pages/PageGlobalEffects.js:578
 #: packages/admin/src/pages/PageGlobalEffects.js:867
-#: packages/admin/src/pages/PageGlobalEffects.js:2597
+#: packages/admin/src/pages/PageGlobalEffects.js:2648
 #: packages/extensions/src/tooltip/controls.js:135
 msgid "Appearance"
 msgstr ""
 
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:2
-#: packages/admin/src/components/DarkModeSettingsModal.js:344
+#: packages/admin/src/components/DarkModeSettingsModal.js:332
 #: packages/admin/src/components/EffectSettingsModals.js:623
 #: packages/admin/src/components/PreloaderSettingsModal.js:246
 #: packages/admin/src/components/SkeletonLoaderSettingsModal.js:219
@@ -1501,7 +1530,7 @@ msgid "Background Color"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:357
+#: packages/admin/src/components/DarkModeSettingsModal.js:345
 #: packages/admin/src/components/MarketingSettingsModal.js:346
 #: packages/admin/src/components/MarketingSettingsModal.js:464
 #: packages/admin/src/components/MarketingSettingsModal.js:707
@@ -1685,8 +1714,8 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/ScrollbarStylerSettingsModal.js:646
 #: packages/admin/src/data/featureIndex.js:93
-#: packages/admin/src/pages/PageGlobalEffects.js:1565
-#: packages/admin/src/pages/PageGlobalEffects.js:1591
+#: packages/admin/src/pages/PageGlobalEffects.js:1569
+#: packages/admin/src/pages/PageGlobalEffects.js:1596
 msgid "Scrollbar Styler"
 msgstr ""
 
@@ -1840,8 +1869,8 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/SmoothScrollingSettingsModal.js:364
 #: packages/admin/src/data/featureIndex.js:101
-#: packages/admin/src/pages/PageGlobalEffects.js:1644
-#: packages/admin/src/pages/PageGlobalEffects.js:1670
+#: packages/admin/src/pages/PageGlobalEffects.js:1649
+#: packages/admin/src/pages/PageGlobalEffects.js:1676
 msgid "Smooth Scrolling"
 msgstr ""
 
@@ -2078,9 +2107,10 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/PreloaderSettingsModal.js:349
 #: packages/admin/src/data/featureIndex.js:45
-#: packages/admin/src/pages/PageGlobalEffects.js:1027
+#: packages/admin/src/pages/PageGlobalEffects.js:1029
 #: packages/admin/src/pages/PageGlobalEffects.js:1043
-#: packages/admin/src/pages/PageGlobalEffects.js:1051
+#: packages/admin/src/pages/PageGlobalEffects.js:1046
+#: packages/admin/src/pages/PageGlobalEffects.js:1054
 msgid "Preloader"
 msgstr ""
 
@@ -2099,7 +2129,7 @@ msgstr ""
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/MarketingSettingsModal.js:263
-#: packages/admin/src/pages/PageCustomCode.js:983
+#: packages/admin/src/pages/PageCustomCode.js:1007
 msgid "Scheduling"
 msgstr ""
 
@@ -2720,7 +2750,7 @@ msgid "Targeting & Schedule"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1179
+#: packages/admin/src/components/DarkModeSettingsModal.js:1167
 #: packages/admin/src/components/SiteModesSettingsModal.js:337
 #: packages/admin/src/components/SiteModesSettingsModal.js:338
 #: packages/admin/src/components/SiteModesSettingsModal.js:341
@@ -3229,7 +3259,7 @@ msgstr ""
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: dist/extensions/editor.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:220
+#: packages/admin/src/components/DarkModeSettingsModal.js:208
 #: packages/admin/src/pages/PageGlobalEffects.js:1192
 #: packages/admin/src/pages/PageSaveAndGo.js:695
 #: packages/extensions/components/ResetButton/index.js:65
@@ -3237,122 +3267,122 @@ msgid "Upgrade"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:259
+#: packages/admin/src/components/DarkModeSettingsModal.js:247
 msgid "If dark mode doesn't respond as expected, make sure your OS appearance setting (System Preferences > Appearance) and your browser's color scheme preference are both set correctly."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:292
+#: packages/admin/src/components/DarkModeSettingsModal.js:280
 msgid "Transition Speed"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:333
+#: packages/admin/src/components/DarkModeSettingsModal.js:321
 msgid "Color Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:517
+#: packages/admin/src/components/DarkModeSettingsModal.js:505
 msgid "Filter Adjustments"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:637
+#: packages/admin/src/components/DarkModeSettingsModal.js:625
 msgid "Toggle Button Settings"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:677
+#: packages/admin/src/components/DarkModeSettingsModal.js:665
 msgid "Show Toggle Button"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:680
+#: packages/admin/src/components/DarkModeSettingsModal.js:668
 msgid "Display the floating dark mode toggle on the frontend"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:700
+#: packages/admin/src/components/DarkModeSettingsModal.js:688
 msgid "Button Position"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:769
+#: packages/admin/src/components/DarkModeSettingsModal.js:757
 msgid "Toggle Style"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:833
+#: packages/admin/src/components/DarkModeSettingsModal.js:821
 msgid "Button Size"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:878
+#: packages/admin/src/components/DarkModeSettingsModal.js:866
 msgid "Keyboard Shortcut"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:918
+#: packages/admin/src/components/DarkModeSettingsModal.js:906
 msgid "Enable Keyboard Shortcut"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:921
+#: packages/admin/src/components/DarkModeSettingsModal.js:909
 msgid "Allow users to toggle dark mode with a keyboard shortcut"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:939
+#: packages/admin/src/components/DarkModeSettingsModal.js:927
 msgid "Shortcut Key Combination"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:961
+#: packages/admin/src/components/DarkModeSettingsModal.js:949
 msgid "The shortcut won't trigger when typing in input fields or text areas."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:986
+#: packages/admin/src/components/DarkModeSettingsModal.js:974
 msgid "Time-Based Scheduling"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1026
+#: packages/admin/src/components/DarkModeSettingsModal.js:1014
 msgid "Enable Scheduling"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1029
+#: packages/admin/src/components/DarkModeSettingsModal.js:1017
 msgid "Automatically enable dark mode during specific hours"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1054
+#: packages/admin/src/components/DarkModeSettingsModal.js:1042
 msgid "Start Time"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1064
+#: packages/admin/src/components/DarkModeSettingsModal.js:1052
 msgid "End Time"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1076
+#: packages/admin/src/components/DarkModeSettingsModal.js:1064
 msgid "Dark mode will activate between the start and end times. Overnight schedules (e.g., 8 PM to 6 AM) are supported. Manual toggle by the user always takes priority."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1103
+#: packages/admin/src/components/DarkModeSettingsModal.js:1091
 msgid "Exclusions"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1133
+#: packages/admin/src/components/DarkModeSettingsModal.js:1121
 msgid "Exclude CSS Selectors"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1140
+#: packages/admin/src/components/DarkModeSettingsModal.js:1128
 msgid ""
 "Enter CSS selectors (one per line):\n"
 ".my-logo\n"
@@ -3361,17 +3391,17 @@ msgid ""
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1155
+#: packages/admin/src/components/DarkModeSettingsModal.js:1143
 msgid "These elements will keep their original colors in dark mode. Use // to comment out a line."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1201
+#: packages/admin/src/components/DarkModeSettingsModal.js:1189
 msgid "Custom Dark Mode CSS"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1206
+#: packages/admin/src/components/DarkModeSettingsModal.js:1194
 msgid ""
 "/* Your custom CSS here */\n"
 "/* Wrapped automatically inside body.dark-mode { } */\n"
@@ -3380,89 +3410,89 @@ msgid ""
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1221
+#: packages/admin/src/components/DarkModeSettingsModal.js:1209
 msgid "This CSS is automatically scoped inside body.dark-mode { }. Add custom overrides for dark mode appearance."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1245
+#: packages/admin/src/components/DarkModeSettingsModal.js:1233
 msgid "Shortcode"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1273
+#: packages/admin/src/components/DarkModeSettingsModal.js:1261
 msgid "Place the dark mode toggle anywhere"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1282
+#: packages/admin/src/components/DarkModeSettingsModal.js:1270
 msgid "Use the shortcode below to embed a dark mode toggle button in any post, page, widget, or template."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1291
+#: packages/admin/src/components/DarkModeSettingsModal.js:1279
 msgid "Basic Usage"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1296
-#: packages/admin/src/components/DarkModeSettingsModal.js:1374
+#: packages/admin/src/components/DarkModeSettingsModal.js:1284
+#: packages/admin/src/components/DarkModeSettingsModal.js:1362
 msgid "Copy shortcode"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1336
-#: packages/admin/src/components/DarkModeSettingsModal.js:1416
+#: packages/admin/src/components/DarkModeSettingsModal.js:1324
+#: packages/admin/src/components/DarkModeSettingsModal.js:1404
 msgid "Copied!"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1337
+#: packages/admin/src/components/DarkModeSettingsModal.js:1325
 msgid "Click to copy"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1344
+#: packages/admin/src/components/DarkModeSettingsModal.js:1332
 msgid "With Options"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1357
+#: packages/admin/src/components/DarkModeSettingsModal.js:1345
 msgid "Switch style"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1362
+#: packages/admin/src/components/DarkModeSettingsModal.js:1350
 msgid "Minimal, smaller"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1367
+#: packages/admin/src/components/DarkModeSettingsModal.js:1355
 msgid "Toggle, larger"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1436
+#: packages/admin/src/components/DarkModeSettingsModal.js:1424
 msgid "Available attributes:"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1441
+#: packages/admin/src/components/DarkModeSettingsModal.js:1429
 msgid "default, round, switch, toggle, minimal"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1448
+#: packages/admin/src/components/DarkModeSettingsModal.js:1436
 msgid "button size in pixels (e.g. 36, 48, 56)"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1455
+#: packages/admin/src/components/DarkModeSettingsModal.js:1443
 msgid "custom CSS class name"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/DarkModeSettingsModal.js:1459
+#: packages/admin/src/components/DarkModeSettingsModal.js:1447
 msgid "custom aria-label for accessibility"
 msgstr ""
 
@@ -3719,7 +3749,7 @@ msgstr ""
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:7
 #: packages/admin/src/components/SiteWideSettingsModal.js:390
-#: packages/admin/src/pages/PageGlobalEffects.js:1912
+#: packages/admin/src/pages/PageGlobalEffects.js:1918
 msgid "All content"
 msgstr ""
 
@@ -3949,7 +3979,7 @@ msgstr ""
 #: dist/admin/admin.js:1
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/AccessibilitySettingsModal.js:208
-#: packages/admin/src/pages/PageCustomCode.js:896
+#: packages/admin/src/pages/PageCustomCode.js:920
 msgid "Placement"
 msgstr ""
 
@@ -4223,43 +4253,48 @@ msgid "Create draft page"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/AltTextAuditPanel.js:40
+#: packages/admin/src/components/AltTextAuditPanel.js:44
 msgid "Could not load the media library."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/AltTextAuditPanel.js:52
+#: packages/admin/src/components/AltTextAuditPanel.js:56
 msgid "Image"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/AltTextAuditPanel.js:70
+#: packages/admin/src/components/AltTextAuditPanel.js:74
 msgid "File"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/AltTextAuditPanel.js:84
+#: packages/admin/src/components/AltTextAuditPanel.js:88
 msgid "Action"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/AltTextAuditPanel.js:94
+#: packages/admin/src/components/AltTextAuditPanel.js:98
 msgid "Add alt text"
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/AltTextAuditPanel.js:103
+#: packages/admin/src/components/AltTextAuditPanel.js:107
 msgid "Images without alternative text are invisible to screen readers and to anyone whose images fail to load. Describe what the image conveys; if it is purely decorative, leaving the text empty is the correct choice."
 msgstr ""
 
 #: dist/admin/admin.js:1
-#: packages/admin/src/components/AltTextAuditPanel.js:121
+#: packages/admin/src/components/AltTextAuditPanel.js:127
+msgid "Your media library has no images yet."
+msgstr ""
+
+#: dist/admin/admin.js:1
+#: packages/admin/src/components/AltTextAuditPanel.js:128
 msgid "Every image in your library has alt text."
 msgstr ""
 
 #. translators: %d: number of images
 #: dist/admin/admin.js:2
-#: packages/admin/src/components/AltTextAuditPanel.js:136
+#: packages/admin/src/components/AltTextAuditPanel.js:141
 #, js-format
 msgid "%d images are missing alt text"
 msgstr ""
@@ -4850,7 +4885,7 @@ msgstr ""
 
 #: dist/admin/admin.js:2
 #: dist/admin/admin.js:6
-#: packages/admin/src/components/FeatureSettingsModal.js:157
+#: packages/admin/src/components/FeatureSettingsModal.js:161
 #: packages/admin/src/components/SaveAndGoPlacementDrawer.js:115
 msgid "Edited"
 msgstr ""
@@ -4861,16 +4896,16 @@ msgstr ""
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/BulkAddPanel.js:516
-#: packages/admin/src/components/FeatureSettingsModal.js:216
+#: packages/admin/src/components/FeatureSettingsModal.js:222
 #: packages/admin/src/components/SaveAndGoPlacementDrawer.js:210
-#: packages/admin/src/pages/PageCustomCode.js:1023
+#: packages/admin/src/pages/PageCustomCode.js:1047
 #: packages/admin/src/pages/PageGlobalEffects.js:613
 msgid "Cancel"
 msgstr ""
 
 #: dist/admin/admin.js:2
 #: dist/admin/admin.js:6
-#: packages/admin/src/components/FeatureSettingsModal.js:231
+#: packages/admin/src/components/FeatureSettingsModal.js:234
 #: packages/admin/src/components/SaveAndGoPlacementDrawer.js:219
 msgid "Save Settings"
 msgstr ""
@@ -5248,72 +5283,72 @@ msgid "404 not found"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1128
+#: packages/admin/src/pages/PageCustomCode.js:1152
 msgid "Logged in"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1129
+#: packages/admin/src/pages/PageCustomCode.js:1153
 msgid "Logged out"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1149
+#: packages/admin/src/pages/PageCustomCode.js:1173
 msgid "Only run this snippet when…"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1164
+#: packages/admin/src/pages/PageCustomCode.js:1188
 msgid "Show"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1165
+#: packages/admin/src/pages/PageCustomCode.js:1189
 msgid "Hide"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1168
+#: packages/admin/src/pages/PageCustomCode.js:1192
 msgid "when"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1174
+#: packages/admin/src/pages/PageCustomCode.js:1198
 msgid "all"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1175
+#: packages/admin/src/pages/PageCustomCode.js:1199
 msgid "any"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1179
+#: packages/admin/src/pages/PageCustomCode.js:1203
 msgid "of these rules match:"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1213
+#: packages/admin/src/pages/PageCustomCode.js:1237
 msgid "is"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1217
+#: packages/admin/src/pages/PageCustomCode.js:1241
 msgid "is not"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1236
+#: packages/admin/src/pages/PageCustomCode.js:1260
 msgid "text to match"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1263
+#: packages/admin/src/pages/PageCustomCode.js:1287
 msgid "Add rule"
 msgstr ""
 
 #: dist/admin/admin.js:2
-#: packages/admin/src/pages/PageCustomCode.js:1290
+#: packages/admin/src/pages/PageCustomCode.js:1314
 msgid "Only run between a start and end date/time"
 msgstr ""
 
@@ -5807,7 +5842,7 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/components/FeatureSearchInput.js:135
 #: packages/admin/src/pages/PageCustomCode.js:507
-#: packages/admin/src/pages/PageCustomCode.js:937
+#: packages/admin/src/pages/PageCustomCode.js:961
 #: packages/admin/src/pages/PageDashboard.js:390
 msgid "Active"
 msgstr ""
@@ -5821,7 +5856,7 @@ msgstr ""
 
 #: dist/admin/admin.js:6
 #: packages/admin/src/pages/index.js:51
-msgid "Main dashboard overview"
+msgid "Turn on the essentials and see what is active on your site."
 msgstr ""
 
 #: dist/admin/admin.js:6
@@ -5904,38 +5939,52 @@ msgid "Enable dark mode theme for your website"
 msgstr ""
 
 #: dist/admin/admin.js:6
-#: packages/admin/src/pages/PageGlobalEffects.js:908
+#: packages/admin/src/pages/PageGlobalEffects.js:906
+#: packages/admin/src/pages/PageGlobalEffects.js:909
 msgid "Dark Mode Settings"
 msgstr ""
 
 #: dist/admin/admin.js:6
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:36
-#: packages/admin/src/pages/PageGlobalEffects.js:953
-#: packages/admin/src/pages/PageGlobalEffects.js:976
-#: packages/admin/src/pages/PageGlobalEffects.js:984
+#: packages/admin/src/pages/PageGlobalEffects.js:954
+#: packages/admin/src/pages/PageGlobalEffects.js:975
+#: packages/admin/src/pages/PageGlobalEffects.js:978
+#: packages/admin/src/pages/PageGlobalEffects.js:986
 msgid "Skeleton Loading Screen"
 msgstr ""
 
 #: dist/admin/admin.js:6
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:37
-#: packages/admin/src/pages/PageGlobalEffects.js:957
+#: packages/admin/src/pages/PageGlobalEffects.js:958
 msgid "Show skeleton loader while content loads"
+msgstr ""
+
+#: dist/admin/admin.js:6
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:975
+#: packages/admin/src/pages/PageGlobalEffects.js:1043
+#: packages/admin/src/pages/PageGlobalEffects.js:1932
+#: packages/admin/src/pages/PageGlobalEffects.js:2013
+#: packages/admin/src/pages/PageGlobalEffects.js:2554
+#: packages/admin/src/pages/PageGlobalEffects.js:2612
+#, js-format
+msgid "%s settings"
 msgstr ""
 
 #: dist/admin/admin.js:6
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:46
-#: packages/admin/src/pages/PageGlobalEffects.js:1030
+#: packages/admin/src/pages/PageGlobalEffects.js:1032
 msgid "Display preloader animation"
 msgstr ""
 
 #: dist/admin/admin.js:6
 #: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageGlobalEffects.js:585
-#: packages/admin/src/pages/PageGlobalEffects.js:1078
-#: packages/admin/src/pages/PageGlobalEffects.js:2604
+#: packages/admin/src/pages/PageGlobalEffects.js:1080
+#: packages/admin/src/pages/PageGlobalEffects.js:2655
 msgid "Accessibility"
 msgstr ""
 
@@ -5959,7 +6008,7 @@ msgstr ""
 #: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageGlobalEffects.js:579
 #: packages/admin/src/pages/PageGlobalEffects.js:1202
-#: packages/admin/src/pages/PageGlobalEffects.js:2598
+#: packages/admin/src/pages/PageGlobalEffects.js:2649
 msgid "Navigation & Scrolling"
 msgstr ""
 
@@ -5967,7 +6016,7 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:57
 #: packages/admin/src/pages/PageGlobalEffects.js:1223
-#: packages/admin/src/pages/PageGlobalEffects.js:1246
+#: packages/admin/src/pages/PageGlobalEffects.js:1247
 msgid "Back to Top Button"
 msgstr ""
 
@@ -5979,295 +6028,309 @@ msgid "Scroll to top button"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1238
+#: packages/admin/src/pages/PageGlobalEffects.js:1236
+#: packages/admin/src/pages/PageGlobalEffects.js:1239
 msgid "Back to Top Settings"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:64
-#: packages/admin/src/pages/PageGlobalEffects.js:1282
-#: packages/admin/src/pages/PageGlobalEffects.js:1309
+#: packages/admin/src/pages/PageGlobalEffects.js:1283
+#: packages/admin/src/pages/PageGlobalEffects.js:1311
 msgid "Scroll to Bottom Button"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:65
-#: packages/admin/src/pages/PageGlobalEffects.js:1286
+#: packages/admin/src/pages/PageGlobalEffects.js:1287
 msgid "Scroll to bottom button"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1301
+#: packages/admin/src/pages/PageGlobalEffects.js:1300
+#: packages/admin/src/pages/PageGlobalEffects.js:1303
 msgid "Scroll to Bottom Settings"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:73
-#: packages/admin/src/pages/PageGlobalEffects.js:1359
+#: packages/admin/src/pages/PageGlobalEffects.js:1361
 msgid "Keep header fixed on scroll"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageGlobalEffects.js:1373
+#: packages/admin/src/pages/PageGlobalEffects.js:1376
 msgid "Sticky Header Settings"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:79
-#: packages/admin/src/pages/PageGlobalEffects.js:1453
-#: packages/admin/src/pages/PageGlobalEffects.js:1476
+#: packages/admin/src/pages/PageGlobalEffects.js:1456
+#: packages/admin/src/pages/PageGlobalEffects.js:1480
 msgid "Sticky Footer Bar"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:80
-#: packages/admin/src/pages/PageGlobalEffects.js:1454
+#: packages/admin/src/pages/PageGlobalEffects.js:1457
 msgid "Fixed footer at bottom"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1468
+#: packages/admin/src/pages/PageGlobalEffects.js:1469
+#: packages/admin/src/pages/PageGlobalEffects.js:1472
 msgid "Sticky Footer Settings"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:94
-#: packages/admin/src/pages/PageGlobalEffects.js:1568
+#: packages/admin/src/pages/PageGlobalEffects.js:1572
 msgid "Customize scrollbar appearance"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1583
+#: packages/admin/src/pages/PageGlobalEffects.js:1585
+#: packages/admin/src/pages/PageGlobalEffects.js:1588
 msgid "Scrollbar Styler Settings"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:102
-#: packages/admin/src/pages/PageGlobalEffects.js:1647
+#: packages/admin/src/pages/PageGlobalEffects.js:1652
 msgid "Enable smooth scroll behavior"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1662
+#: packages/admin/src/pages/PageGlobalEffects.js:1665
+#: packages/admin/src/pages/PageGlobalEffects.js:1668
 msgid "Smooth Scrolling Settings"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:109
-#: packages/admin/src/pages/PageGlobalEffects.js:1713
-#: packages/admin/src/pages/PageGlobalEffects.js:1741
+#: packages/admin/src/pages/PageGlobalEffects.js:1719
+#: packages/admin/src/pages/PageGlobalEffects.js:1748
 msgid "Section Navigation Highlight"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:110
-#: packages/admin/src/pages/PageGlobalEffects.js:1715
+#: packages/admin/src/pages/PageGlobalEffects.js:1721
 msgid "Highlight navigation links as you scroll through page sections (also known as Scrollspy)"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1733
+#: packages/admin/src/pages/PageGlobalEffects.js:1737
+#: packages/admin/src/pages/PageGlobalEffects.js:1740
 msgid "Section Navigation Highlight Settings"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:86
-#: packages/admin/src/pages/PageGlobalEffects.js:1787
-#: packages/admin/src/pages/PageGlobalEffects.js:1810
+#: packages/admin/src/pages/PageGlobalEffects.js:1794
+#: packages/admin/src/pages/PageGlobalEffects.js:1818
 msgid "Scroll Progress Bar"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:87
-#: packages/admin/src/pages/PageGlobalEffects.js:1788
+#: packages/admin/src/pages/PageGlobalEffects.js:1795
 msgid "Visual scroll progress indicator"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1802
+#: packages/admin/src/pages/PageGlobalEffects.js:1807
+#: packages/admin/src/pages/PageGlobalEffects.js:1810
 msgid "Scroll Progress Settings"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/extensions/editor.js:1
 #: packages/admin/src/pages/PageGlobalEffects.js:580
-#: packages/admin/src/pages/PageGlobalEffects.js:1832
-#: packages/admin/src/pages/PageGlobalEffects.js:2599
+#: packages/admin/src/pages/PageGlobalEffects.js:1840
+#: packages/admin/src/pages/PageGlobalEffects.js:2650
 #: packages/extensions/src/page-control/index.js:40
 msgid "Motion & Animations"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1834
-msgid "Beta"
-msgstr ""
-
-#: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1844
+#: packages/admin/src/pages/PageGlobalEffects.js:1850
 msgid "How Motion & Animations works (Beta)"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1847
+#: packages/admin/src/pages/PageGlobalEffects.js:1853
 msgid "Turn on an animation below, then click the settings icon to choose the effect and which content it applies to. It runs automatically across your site."
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1852
+#: packages/admin/src/pages/PageGlobalEffects.js:1858
 msgid "To switch animations off for one page or block, use the controls in the block editor (page sidebar, or a block's settings)."
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1857
+#: packages/admin/src/pages/PageGlobalEffects.js:1863
 msgid "Motion & Animations is currently in beta — behavior and options may change in upcoming releases."
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:124
-#: packages/admin/src/pages/PageGlobalEffects.js:1877
+#: packages/admin/src/pages/PageGlobalEffects.js:1883
 msgid "Set one reveal style once — it applies smoothly to your content across every page"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1911
+#: packages/admin/src/pages/PageGlobalEffects.js:1917
 msgid "block types"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:134
-#: packages/admin/src/pages/PageGlobalEffects.js:1961
-#: packages/admin/src/pages/PageGlobalEffects.js:2008
+#: packages/admin/src/pages/PageGlobalEffects.js:1968
+#: packages/admin/src/pages/PageGlobalEffects.js:2013
 #: packages/admin/src/pages/PageGlobalEffects.js:2016
+#: packages/admin/src/pages/PageGlobalEffects.js:2024
 msgid "Scroll-Linked Effects"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:135
-#: packages/admin/src/pages/PageGlobalEffects.js:1965
+#: packages/admin/src/pages/PageGlobalEffects.js:1972
 msgid "Parallax drift and scroll-progress scrub for the elements you target"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:1988
+#: packages/admin/src/pages/PageGlobalEffects.js:1995
 msgid "Not active yet — open the settings and add at least one target CSS selector."
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageGlobalEffects.js:581
-#: packages/admin/src/pages/PageGlobalEffects.js:2050
-#: packages/admin/src/pages/PageGlobalEffects.js:2600
+#: packages/admin/src/pages/PageGlobalEffects.js:2058
+#: packages/admin/src/pages/PageGlobalEffects.js:2651
 msgid "Seasonal Effects"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:2125
+#: packages/admin/src/pages/PageGlobalEffects.js:2133
 msgid "Configure"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:2135
+#: packages/admin/src/pages/PageGlobalEffects.js:2143
 msgid "Pro feature"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageGlobalEffects.js:582
-#: packages/admin/src/pages/PageGlobalEffects.js:2167
-#: packages/admin/src/pages/PageGlobalEffects.js:2601
+#: packages/admin/src/pages/PageGlobalEffects.js:2175
+#: packages/admin/src/pages/PageGlobalEffects.js:2652
 msgid "Content Protection"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:150
-#: packages/admin/src/pages/PageGlobalEffects.js:2193
+#: packages/admin/src/pages/PageGlobalEffects.js:2201
 msgid "Prevent right-click context menu"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:157
-#: packages/admin/src/pages/PageGlobalEffects.js:2236
+#: packages/admin/src/pages/PageGlobalEffects.js:2244
 msgid "Prevent text copying"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:163
-#: packages/admin/src/pages/PageGlobalEffects.js:2327
-#: packages/admin/src/pages/PageGlobalEffects.js:2332
+#: packages/admin/src/pages/PageGlobalEffects.js:2335
+#: packages/admin/src/pages/PageGlobalEffects.js:2340
 msgid "Disable Inspect"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:164
-#: packages/admin/src/pages/PageGlobalEffects.js:2328
+#: packages/admin/src/pages/PageGlobalEffects.js:2336
 msgid "Disable developer tools"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:170
-#: packages/admin/src/pages/PageGlobalEffects.js:2389
-#: packages/admin/src/pages/PageGlobalEffects.js:2394
+#: packages/admin/src/pages/PageGlobalEffects.js:2397
+#: packages/admin/src/pages/PageGlobalEffects.js:2402
 msgid "Disable Image Drag"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:171
-#: packages/admin/src/pages/PageGlobalEffects.js:2390
+#: packages/admin/src/pages/PageGlobalEffects.js:2398
 msgid "Prevent image dragging"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:177
-#: packages/admin/src/pages/PageGlobalEffects.js:2448
-#: packages/admin/src/pages/PageGlobalEffects.js:2458
+#: packages/admin/src/pages/PageGlobalEffects.js:2456
+#: packages/admin/src/pages/PageGlobalEffects.js:2466
 msgid "Hide Admin Bar on Frontend"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/data/featureIndex.js:178
-#: packages/admin/src/pages/PageGlobalEffects.js:2450
+#: packages/admin/src/pages/PageGlobalEffects.js:2458
 msgid "Hide WordPress admin bar for logged-in users"
 msgstr ""
 
 #: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:2503
+msgid "Not visible yet — open the settings and add your WhatsApp number."
+msgstr ""
+
+#: dist/admin/admin.js:7
+#: packages/admin/src/pages/PageGlobalEffects.js:2517
+msgid "Not visible yet — open the settings and set an end date, or choose an evergreen timer."
+msgstr ""
+
+#: dist/admin/admin.js:7
 #: packages/admin/src/pages/PageGlobalEffects.js:584
-#: packages/admin/src/pages/PageGlobalEffects.js:2534
-#: packages/admin/src/pages/PageGlobalEffects.js:2603
+#: packages/admin/src/pages/PageGlobalEffects.js:2584
+#: packages/admin/src/pages/PageGlobalEffects.js:2654
 msgid "Site Access Modes"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:2615
+#: packages/admin/src/pages/PageGlobalEffects.js:2666
 msgid "Site Enhancements are turned off"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:2616
+#: packages/admin/src/pages/PageGlobalEffects.js:2667
 msgid "Nothing below is active on your site yet. Turn on the master switch, or enable any individual effect and it will turn on automatically."
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:2624
+#: packages/admin/src/pages/PageGlobalEffects.js:2675
 msgid "Enable site-wide effects"
 msgstr ""
 
@@ -6302,14 +6365,14 @@ msgid "Cannot reset this tab"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageGlobalEffects.js:2651
+#: packages/admin/src/pages/PageGlobalEffects.js:2702
 #, js-format
 msgid "Reset “%s” to defaults"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: packages/admin/src/pages/index.js:57
-msgid "Configure global animation effects"
+msgid "Accessibility, appearance, motion and site-wide tools. Switch each one on, then fine-tune it."
 msgstr ""
 
 #: dist/admin/admin.js:7
@@ -6374,7 +6437,7 @@ msgstr ""
 
 #: dist/admin/admin.js:7
 #: packages/admin/src/pages/index.js:63
-msgid "Block editor (Gutenberg) extensions"
+msgid "Animations, tooltips, visibility rules and links for individual blocks."
 msgstr ""
 
 #: dist/admin/admin.js:7
@@ -6400,7 +6463,7 @@ msgstr ""
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageCustomCode.js:471
-#: packages/admin/src/pages/PageCustomCode.js:910
+#: packages/admin/src/pages/PageCustomCode.js:934
 msgid "Location"
 msgstr ""
 
@@ -6490,91 +6553,102 @@ msgid "Add custom HTML, CSS, JavaScript and PHP to your site — site verificati
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageCustomCode.js:666
+#: packages/admin/src/pages/PageCustomCode.js:664
+#: packages/admin/src/pages/PageCustomCode.js:667
 msgid "Snippet output enabled"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageCustomCode.js:674
+#: packages/admin/src/pages/PageCustomCode.js:676
 msgid "Refresh"
 msgstr ""
 
 #: dist/admin/admin.js:7
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:681
-#: packages/admin/src/pages/PageCustomCode.js:797
+#: packages/admin/src/pages/PageCustomCode.js:684
+#: packages/admin/src/pages/PageCustomCode.js:821
 msgid "Add Snippet"
 msgstr ""
 
 #: dist/admin/admin.js:7
-#: packages/admin/src/pages/PageCustomCode.js:694
+#: packages/admin/src/pages/PageCustomCode.js:697
 msgid "Free plan snippet limit reached"
 msgstr ""
 
 #. translators: %d: free plan snippet limit.
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:700
+#: packages/admin/src/pages/PageCustomCode.js:703
 #, js-format
 msgid "The free plan includes up to %d snippets. Upgrade to Pro to add unlimited snippets."
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:733
-msgid "No snippets yet. Add your first one."
+#: packages/admin/src/pages/PageCustomCode.js:743
+msgid "No snippets yet"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:796
+#: packages/admin/src/pages/PageCustomCode.js:746
+msgid "Add a verification tag, a tracking pixel, or your own CSS and JavaScript — each snippet can run on the pages you choose."
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageCustomCode.js:759
+msgid "Add your first snippet"
+msgstr ""
+
+#: dist/admin/admin.js:8
+#: packages/admin/src/pages/PageCustomCode.js:820
 msgid "Edit Snippet"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:830
+#: packages/admin/src/pages/PageCustomCode.js:854
 msgid "Snippet & Code"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:833
+#: packages/admin/src/pages/PageCustomCode.js:857
 msgid "Snippet name"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:836
+#: packages/admin/src/pages/PageCustomCode.js:860
 msgid "e.g. Google Analytics, Custom header CSS…"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:846
+#: packages/admin/src/pages/PageCustomCode.js:870
 msgid "Code type"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:861
+#: packages/admin/src/pages/PageCustomCode.js:885
 msgid "PHP snippets execute only when Pro is active."
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:875
+#: packages/admin/src/pages/PageCustomCode.js:899
 msgid "PHP editing is disabled on this site (insufficient capability or file editing is locked)."
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:882
+#: packages/admin/src/pages/PageCustomCode.js:906
 msgid "Code"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:923
+#: packages/admin/src/pages/PageCustomCode.js:947
 msgid "Priority"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:938
+#: packages/admin/src/pages/PageCustomCode.js:962
 msgid "Turn this snippet on or off"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:959
+#: packages/admin/src/pages/PageCustomCode.js:983
 msgid "Conditional Logic"
 msgstr ""
 
@@ -6589,7 +6663,7 @@ msgid "Could not save snippet."
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/pages/PageCustomCode.js:1038
+#: packages/admin/src/pages/PageCustomCode.js:1062
 msgid "Save Snippet"
 msgstr ""
 
@@ -6828,7 +6902,7 @@ msgstr ""
 #: dist/admin/admin.js:8
 #: packages/admin/src/pages/PageSystemInfo.js:70
 #, js-format
-msgid "Max Execution Time: %ss"
+msgid "Max Execution Time: %s"
 msgstr ""
 
 #: dist/admin/admin.js:8
@@ -6995,7 +7069,7 @@ msgstr ""
 
 #: dist/admin/admin.js:8
 #: packages/admin/src/pages/index.js:89
-msgid "System diagnostic information"
+msgid "Your WordPress and server details. Copy them when you contact support."
 msgstr ""
 
 #: dist/admin/admin.js:8
@@ -7115,22 +7189,22 @@ msgid "Search features (/)"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/index.js:266
+#: packages/admin/src/index.js:271
 msgid "Leave a Review"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/index.js:279
+#: packages/admin/src/index.js:284
 msgid "Support"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/index.js:290
+#: packages/admin/src/index.js:295
 msgid "More options"
 msgstr ""
 
 #: dist/admin/admin.js:8
-#: packages/admin/src/index.js:300
+#: packages/admin/src/index.js:305
 msgid "Pro active"
 msgstr ""
 

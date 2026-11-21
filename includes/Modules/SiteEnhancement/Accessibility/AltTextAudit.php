@@ -124,9 +124,19 @@ class AltTextAudit {
             ];
         }
 
+        // How many images the library holds at all, so an empty library isn't
+        // reported as "every image has alt text".
+        $library_total = 0;
+        foreach ((array) wp_count_attachments('image') as $mime => $count) {
+            if (0 === strpos((string) $mime, 'image/')) {
+                $library_total += (int) $count;
+            }
+        }
+
         return rest_ensure_response([
-            'items'      => $items,
-            'total'      => (int) $query->found_posts,
+            'items'        => $items,
+            'libraryTotal' => $library_total,
+            'total'        => (int) $query->found_posts,
             'totalPages' => (int) $query->max_num_pages,
             'page'       => $page,
         ]);

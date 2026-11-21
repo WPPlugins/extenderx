@@ -20,6 +20,50 @@ if (!defined('ABSPATH')) {
 class SiteModeFullPage {
     use Singleton;
 
+    /** @var string Admin-bar label for the active mode, '' when none. */
+    private $active_label = '';
+
+    /**
+     * Remind logged-in owners that a site mode is on. They bypass the
+     * takeover and see the normal site, so without this it is easy to forget
+     * that every visitor is getting the maintenance / coming-soon page.
+     *
+     * @param string $label Short label, e.g. "Maintenance mode on".
+     */
+    public function add_admin_bar_notice(string $label): void {
+        if ('' !== $this->active_label) {
+            return; // One reminder is enough; Maintenance wins (registered first).
+        }
+        $this->active_label = $label;
+
+        add_action('admin_bar_menu', [$this, 'render_admin_bar_notice'], 100);
+        add_action('wp_head', [$this, 'print_admin_bar_style']);
+        add_action('admin_head', [$this, 'print_admin_bar_style']);
+    }
+
+    /**
+     * @param \WP_Admin_Bar $admin_bar
+     */
+    public function render_admin_bar_notice($admin_bar): void {
+        if (!current_user_can('manage_options')) {
+            return;
+        }
+
+        $admin_bar->add_node([
+            'id'     => 'extenderx-site-mode',
+            'parent' => 'top-secondary',
+            'title'  => esc_html($this->active_label),
+            'href'   => admin_url('admin.php?page=extenderx#global-effects?tab=site-modes'),
+        ]);
+    }
+
+    public function print_admin_bar_style(): void {
+        if (!is_admin_bar_showing() || !current_user_can('manage_options')) {
+            return;
+        }
+        echo '<style id="extenderx-site-mode-admin-bar">#wpadminbar #wp-admin-bar-extenderx-site-mode > .ab-item{background:#b32d2e;color:#fff}#wpadminbar #wp-admin-bar-extenderx-site-mode:hover > .ab-item{background:#8a2424;color:#fff}</style>';
+    }
+
     /**
      * Emit the full-page document as the entire HTTP response and stop execution.
      *

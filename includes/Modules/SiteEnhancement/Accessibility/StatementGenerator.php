@@ -3,6 +3,7 @@
 namespace WPXERO\ExtenderX\Modules\SiteEnhancement\Accessibility;
 
 use WPXERO\ExtenderX\Traits\Singleton;
+use WPXERO\ExtenderX\Core\SettingsCache;
 use WP_REST_Request;
 use WP_REST_Response;
 use WP_Error;
@@ -127,6 +128,43 @@ class StatementGenerator {
     }
 
     /**
+     * List items for the tools that are actually switched on.
+     *
+     * The statement used to list the toolbar, the skip link and focus outlines
+     * whatever the settings, so a published statement could describe tools
+     * the site doesn't have.
+     *
+     * @return string `<li>` markup.
+     */
+    private static function tool_list_items(): string {
+        $cache = SettingsCache::instance();
+        $on    = static function (string $tool) use ($cache): bool {
+            return (bool) $cache->get_setting('global.enabled', true)
+                && (bool) $cache->get_setting('global.accessibility.enabled', true)
+                && (bool) $cache->get_setting('global.accessibility.' . $tool . '.enabled', false);
+        };
+
+        $items = [];
+        if ($on('toolbar')) {
+            $items[] = esc_html__(
+                'A toolbar that lets you change text size, contrast and colours, and pause motion.',
+                'extenderx'
+            );
+        }
+        if ($on('skip_link')) {
+            $items[] = esc_html__('A link that lets keyboard users skip straight to the main content.', 'extenderx');
+        }
+        if ($on('focus_outlines')) {
+            $items[] = esc_html__('A visible outline showing which element the keyboard is on.', 'extenderx');
+        }
+        if (!$items) {
+            $items[] = esc_html__('List the accessibility tools or features your site offers, or remove this section.', 'extenderx');
+        }
+
+        return '<li>' . implode('</li><li>', $items) . '</li>';
+    }
+
+    /**
      * The default statement body.
      *
      * Written as prompts for the owner to complete rather than assertions on
@@ -144,11 +182,7 @@ class StatementGenerator {
             . '<!-- wp:heading --><h2>%2$s</h2><!-- /wp:heading -->'
             . '<!-- wp:paragraph --><p>%3$s</p><!-- /wp:paragraph -->'
             . '<!-- wp:heading --><h2>%4$s</h2><!-- /wp:heading -->'
-            . '<!-- wp:list --><ul>'
-            . '<li>%5$s</li>'
-            . '<li>%6$s</li>'
-            . '<li>%7$s</li>'
-            . '</ul><!-- /wp:list -->'
+            . '<!-- wp:list --><ul>%5$s</ul><!-- /wp:list -->'
             . '<!-- wp:heading --><h2>%8$s</h2><!-- /wp:heading -->'
             . '<!-- wp:paragraph --><p>%9$s</p><!-- /wp:paragraph -->'
             . '<!-- wp:heading --><h2>%10$s</h2><!-- /wp:heading -->'
@@ -167,12 +201,9 @@ class StatementGenerator {
                 'extenderx'
             ),
             esc_html__('Tools available on this site', 'extenderx'),
-            esc_html__(
-                'A toolbar that lets you change text size, contrast and colours, and pause motion.',
-                'extenderx'
-            ),
-            esc_html__('A link that lets keyboard users skip straight to the main content.', 'extenderx'),
-            esc_html__('A visible outline showing which element the keyboard is on.', 'extenderx'),
+            self::tool_list_items(),
+            '', // %6$s and %7$s were fixed list items; kept so later numbers don't shift.
+            '',
             esc_html__('Known limitations', 'extenderx'),
             esc_html__(
                 'List anything you know is not yet accessible, and when you expect to address it. Being specific here is more useful to visitors than a general assurance.',

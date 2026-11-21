@@ -125,11 +125,17 @@ class Enqueue {
                 ]
             );
 
+            // The asset hash only tracks admin.js, which doesn't change when a
+            // build only touches styles — so CSS fixes stayed cached. Add the
+            // stylesheet's own mtime.
+            $style_file = XERO_EXTENDERX_DIR_PATH . 'dist/admin/style-admin.css';
+            $style_ver  = $admin_assets['version'] . (file_exists($style_file) ? '.' . filemtime($style_file) : '');
+
             wp_enqueue_style(
                 'extenderx-admin',
                 XERO_EXTENDERX_DIST_URL . 'admin/style-admin.css',
                 [],
-                $admin_assets['version']
+                $style_ver
             );
         }
     }
