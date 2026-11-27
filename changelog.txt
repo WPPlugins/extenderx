@@ -1,3 +1,13 @@
+= 1.11.2 – November 27, 2026 =
+* Fix: Setting Sticky Header Scroll Offset to 0 px now makes the header stick from the first pixel of scroll. Before, it behaved like 100 px and the admin slider jumped back to 100.
+* Fix: The same 0 value is now respected by Floating CTA Scroll Offset, Scrollspy Offset, Back to Top and Scroll to Bottom Scroll Speed (0 jumps instantly), and Dark Mode Transition Speed (0 switches instantly).
+* Fix: Sticky Header's Animation setting now works. "None" pins the header without any animation, and "Fade In" fades instead of sliding. Before, every choice slid the header in.
+* Fix: Sticky Header no longer disappears and slides back in when it sticks while still on screen (for example with a small Scroll Offset). The entrance animation now plays only for a header that had scrolled out of view.
+* Fix: Page content no longer jumps up by the header's height when Sticky Header switches on.
+* Fix: Sticky Header's "Show on mobile" setting is now respected on small screens.
+* Improved: Sticky Header applies straight away when a page loads already scrolled down, without waiting for the next scroll.
+* Improved: Sticky Header's entrance animation is skipped for visitors who ask their device to reduce motion.
+
 = 1.11.1 – November 21, 2026 =
 * Fix: With the accessibility toolbar on, the Dark Mode switch, Back to Top, Scroll to Bottom, Floating CTA and WhatsApp buttons were hidden underneath its button. They now stack above it.
 * Fix: The toolbar's "Pause animations" option and the Seizure-safe profile now also stop the seasonal effects (snow, leaves, hearts and the rest), not only CSS animations.

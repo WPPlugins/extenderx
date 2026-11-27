@@ -107,7 +107,9 @@ class StickyHeader {
             'scrollOffset'      => intval($this->settings['scroll_offset']),
             'hideOnScrollDown'  => (bool)$this->settings['hide_on_scroll_down'],
             'shrinkOnScroll'    => (bool)$this->settings['shrink_on_scroll'],
-            'animation'         => sanitize_text_field($this->settings['animation']),
+            'animation'         => in_array($this->settings['animation'], ['slide-down', 'fade', 'none'], true)
+                ? $this->settings['animation']
+                : 'slide-down',
             'showOnMobile'      => (bool)$this->settings['show_on_mobile'],
         ]);
     }

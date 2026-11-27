@@ -1,5 +1,5 @@
 === ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools ===
-Version: 1.11.1
+Version: 1.11.2
 Author: WPXERO
 Author URI: https://wpxero.com
 Donate link: https://wpxero.com/plugins/extenderx/pricing
@@ -7,7 +7,7 @@ Contributors: wpxero
 Tags: accessibility, accessibility toolbar, accessibility widget, a11y, wcag
 Requires at least: 6.2
 Tested up to: 7.1
-Stable tag: 1.11.1
+Stable tag: 1.11.2
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -335,6 +335,16 @@ Click **Upgrade to Pro** inside the ExtenderX dashboard, or visit [wpxero.com/pl
 
 == Changelog ==
 
+= 1.11.2 – November 27, 2026 =
+* Fix: Setting Sticky Header Scroll Offset to 0 px now makes the header stick from the first pixel of scroll. Before, it behaved like 100 px and the admin slider jumped back to 100.
+* Fix: The same 0 value is now respected by Floating CTA Scroll Offset, Scrollspy Offset, Back to Top and Scroll to Bottom Scroll Speed (0 jumps instantly), and Dark Mode Transition Speed (0 switches instantly).
+* Fix: Sticky Header's Animation setting now works. "None" pins the header without any animation, and "Fade In" fades instead of sliding. Before, every choice slid the header in.
+* Fix: Sticky Header no longer disappears and slides back in when it sticks while still on screen (for example with a small Scroll Offset). The entrance animation now plays only for a header that had scrolled out of view.
+* Fix: Page content no longer jumps up by the header's height when Sticky Header switches on.
+* Fix: Sticky Header's "Show on mobile" setting is now respected on small screens.
+* Improved: Sticky Header applies straight away when a page loads already scrolled down, without waiting for the next scroll.
+* Improved: Sticky Header's entrance animation is skipped for visitors who ask their device to reduce motion.
+
 = 1.11.1 – November 21, 2026 =
 * Fix: With the accessibility toolbar on, the Dark Mode switch, Back to Top, Scroll to Bottom, Floating CTA and WhatsApp buttons were hidden underneath its button. They now stack above it.
 * Fix: The toolbar's "Pause animations" option and the Seizure-safe profile now also stop the seasonal effects (snow, leaves, hearts and the rest), not only CSS animations.
@@ -456,6 +466,9 @@ Click **Upgrade to Pro** inside the ExtenderX dashboard, or visit [wpxero.com/pl
 Older versions: see [changelog.txt](https://plugins.svn.wordpress.org/extenderx/trunk/changelog.txt).
 
 == Upgrade Notice ==
+
+= 1.11.2 =
+Fixes Sticky Header: a Scroll Offset of 0 now sticks from the first pixel, the Animation setting (None / Fade In / Slide Down) is honoured, and the header no longer flashes or makes the page jump when it sticks.
 
 = 1.11.1 =
 Fixes floating buttons hidden under the accessibility toolbar, block animations missing from the editor, and Particle Background blocking clicks; "Pause animations" now stops seasonal effects and copy protection no longer blocks form fields.
