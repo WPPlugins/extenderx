@@ -4,6 +4,7 @@ namespace WPXERO\ExtenderX\Modules\SiteEnhancement\UIEnhancements;
 
 use WPXERO\ExtenderX\Traits\Singleton;
 use WPXERO\ExtenderX\Core\SettingsCache;
+use WPXERO\ExtenderX\Core\ProFeatures;
 
 if (!defined('ABSPATH')) {
     exit;
@@ -12,8 +13,40 @@ if (!defined('ABSPATH')) {
 class StickyHeader {
     use Singleton;
 
+    private const PRO_FEATURE_KEY = 'sticky_header_advanced';
+
+    /**
+     * Settings behind the dashboard's Style, Behavior and Visibility Pro
+     * locks. Without a licence they fall back to their defaults here, so the
+     * front end matches what the dashboard shows. Stored values are kept and
+     * apply again once the licence is active.
+     */
+    private const PRO_KEYS = [
+        // Style
+        'bg_opacity',
+        'shadow',
+        'blur_background',
+        // Behavior
+        'hide_on_scroll_down',
+        'shrink_on_scroll',
+        'animation',
+        'overlay_on_front_page',
+        'overlay_text_color',
+        // Visibility
+        'show_on_mobile',
+        'show_on_tablet',
+        'show_on_desktop',
+        'show_on_post_types',
+        'page_filter_mode',
+        'exclude_page_ids',
+        'exclude_post_ids',
+        'exclude_url_patterns',
+        'visible_to_roles',
+    ];
+
     private $settings = [];
     private $settings_cache;
+    private $is_pro = false;
     private $default_settings = [
         'selector'              => 'auto',
         'custom_selector'       => '',
@@ -26,11 +59,14 @@ class StickyHeader {
         'z_index'               => 9999,
         'hide_on_scroll_down'   => false,
         'shrink_on_scroll'      => false,
+        'overlay_on_front_page' => false,
+        'overlay_text_color'    => '#ffffff',
         'blur_background'       => true,
         'show_on_mobile'        => true,
         'show_on_tablet'        => true,
         'show_on_desktop'       => true,
         'show_on_post_types'    => [],
+        'page_filter_mode'      => 'exclude',
         'exclude_page_ids'      => [],
         'exclude_post_ids'      => [],
         'exclude_url_patterns'  => [],
@@ -39,6 +75,7 @@ class StickyHeader {
 
     public function __construct() {
         $this->settings_cache = SettingsCache::instance();
+        $this->is_pro         = ProFeatures::instance()->can_use_premium_feature(self::PRO_FEATURE_KEY);
         $this->load_settings();
         add_action('wp_enqueue_scripts', [$this, 'enqueue_assets']);
     }
@@ -46,6 +83,13 @@ class StickyHeader {
     private function load_settings() {
         $stored = $this->settings_cache->get_setting('global.ui_enhancements.sticky_header', []);
         $this->settings = wp_parse_args($stored, $this->default_settings);
+
+        if (!$this->is_pro) {
+            $this->settings = array_merge(
+                $this->settings,
+                array_intersect_key($this->default_settings, array_flip(self::PRO_KEYS))
+            );
+        }
     }
 
     private function should_apply_on_current_page() {
@@ -111,6 +155,9 @@ class StickyHeader {
                 ? $this->settings['animation']
                 : 'slide-down',
             'showOnMobile'      => (bool)$this->settings['show_on_mobile'],
+            // Pro (reset by load_settings() without a licence): the header
+            // sits over the content from page load, on the front page only.
+            'overlay'           => !empty($this->settings['overlay_on_front_page']) && is_front_page(),
         ]);
     }
 
@@ -158,6 +205,17 @@ class StickyHeader {
 
         if (!$show_mobile) {
             $css .= "@media (max-width: 768px) { .xero-sticky-header { position: relative !important; } }";
+        }
+
+        // Overlay mode: while the header is still transparent over the hero
+        // (overlay class, not yet .xero-sticky-header) use the "text colour
+        // at top" so the logo and menu stay readable. Buttons keep their own
+        // colours, and links inside the opened mobile menu (its own panel and
+        // background) are left alone.
+        if (!empty($this->settings['overlay_on_front_page'])) {
+            $overlay_color = sanitize_hex_color((string) $this->settings['overlay_text_color']) ?: '#ffffff';
+            $top           = '.xero-sticky-overlay:not(.xero-sticky-header)';
+            $css .= "{$top}, {$top} a:not(.wp-block-button__link):not(.wp-element-button):not(.is-menu-open *), {$top} .wp-block-navigation__responsive-container-open { color: {$overlay_color} !important; }";
         }
 
         return $css;

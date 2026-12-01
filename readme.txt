@@ -1,5 +1,5 @@
 === ExtenderX – Accessibility Toolbar, Dark Mode & Site Tools ===
-Version: 1.11.2
+Version: 1.12.0
 Author: WPXERO
 Author URI: https://wpxero.com
 Donate link: https://wpxero.com/plugins/extenderx/pricing
@@ -7,7 +7,7 @@ Contributors: wpxero
 Tags: accessibility, accessibility toolbar, accessibility widget, a11y, wcag
 Requires at least: 6.2
 Tested up to: 7.1
-Stable tag: 1.11.2
+Stable tag: 1.12.0
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -335,6 +335,10 @@ Click **Upgrade to Pro** inside the ExtenderX dashboard, or visit [wpxero.com/pl
 
 == Changelog ==
 
+= 1.12.0 – December 1, 2026 =
+* New (Pro): Sticky Header can overlay the front page. Turn on "Overlay header on front page" and, when the homepage opens with a full-width hero image or cover section, the header sits over it from the start. It stays transparent until visitors scroll past the Scroll Offset, then takes on its background. A new "Text colour at top" keeps the logo and menu readable over the hero. Homepages without a hero, and all other pages, keep the normal sticky header.
+* Fix: Sticky Header's Pro options (background opacity, shadow, blur, behaviour and visibility rules) now need an active Pro licence, as the dashboard shows. Without one they fall back to their defaults; your saved choices return when the licence is active.
+
 = 1.11.2 – November 27, 2026 =
 * Fix: Setting Sticky Header Scroll Offset to 0 px now makes the header stick from the first pixel of scroll. Before, it behaved like 100 px and the admin slider jumped back to 100.
 * Fix: The same 0 value is now respected by Floating CTA Scroll Offset, Scrollspy Offset, Back to Top and Scroll to Bottom Scroll Speed (0 jumps instantly), and Dark Mode Transition Speed (0 switches instantly).
@@ -466,6 +470,9 @@ Click **Upgrade to Pro** inside the ExtenderX dashboard, or visit [wpxero.com/pl
 Older versions: see [changelog.txt](https://plugins.svn.wordpress.org/extenderx/trunk/changelog.txt).
 
 == Upgrade Notice ==
+
+= 1.12.0 =
+Adds an Overlay Header mode for homepages with a full-width hero (Pro). Sticky Header's Pro style, behaviour and visibility options now need an active Pro licence.
 
 = 1.11.2 =
 Fixes Sticky Header: a Scroll Offset of 0 now sticks from the first pixel, the Animation setting (None / Fade In / Slide Down) is honoured, and the header no longer flashes or makes the page jump when it sticks.

@@ -207,6 +207,14 @@ class ProFeatures {
             'category' => 'ui_enhancements',
             'type' => 'premium'
         ],
+        // Sticky Header itself is free; its Style, Behavior (incl. front-page
+        // overlay) and Visibility options are premium. Enforced in
+        // StickyHeader::load_settings().
+        'sticky_header_advanced' => [
+            'title' => 'Sticky Header — Advanced',
+            'category' => 'ui_enhancements',
+            'type' => 'premium'
+        ],
         // Premium counterpart of the FREE Back to Top feature — same options,
         // scrolls the other way.
         'scroll_to_bottom' => [

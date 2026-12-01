@@ -1,3 +1,7 @@
+= 1.12.0 – December 1, 2026 =
+* New (Pro): Sticky Header can overlay the front page. Turn on "Overlay header on front page" and, when the homepage opens with a full-width hero image or cover section, the header sits over it from the start. It stays transparent until visitors scroll past the Scroll Offset, then takes on its background. A new "Text colour at top" keeps the logo and menu readable over the hero. Homepages without a hero, and all other pages, keep the normal sticky header.
+* Fix: Sticky Header's Pro options (background opacity, shadow, blur, behaviour and visibility rules) now need an active Pro licence, as the dashboard shows. Without one they fall back to their defaults; your saved choices return when the licence is active.
+
 = 1.11.2 – November 27, 2026 =
 * Fix: Setting Sticky Header Scroll Offset to 0 px now makes the header stick from the first pixel of scroll. Before, it behaved like 100 px and the admin slider jumped back to 100.
 * Fix: The same 0 value is now respected by Floating CTA Scroll Offset, Scrollspy Offset, Back to Top and Scroll to Bottom Scroll Speed (0 jumps instantly), and Dark Mode Transition Speed (0 switches instantly).
